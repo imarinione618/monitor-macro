@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "updatedAt": "2026-11-26T15:01:11.712Z",
- "lastAttemptAt": "2026-11-28T15:01:05.562Z",
+ "lastAttemptAt": "2026-11-29T15:01:06.221Z",
  "surtidor": {
   "lastHistoricoAt": "2026-11-22T15:00:56.018Z",
   "lastVigentesAt": "2026-11-26T15:01:11.712Z",
@@ -13,7 +13,8 @@
  "eess": {
   "lastVigenteAt": "2026-11-22T15:00:56.018Z",
   "lastAnnualAt": "2026-11-06T17:03:26.197Z",
-  "lastPeriod": "2026-10"
+  "lastPeriod": "2026-10",
+  "error": "fetch failed"
  },
  "series": {
   "combustibles.surtidor.super.nacional": {
@@ -94,7 +95,8 @@
    "lastDate": "2026-10",
    "lastValue": 2179.11847036751,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
-   "stale": false
+   "stale": true,
+   "error": "fetch failed"
   },
   "combustibles.eess.super.caba": {
    "count": 130,
@@ -102,7 +104,8 @@
    "lastDate": "2026-10",
    "lastValue": 2152.2245269236323,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
-   "stale": false
+   "stale": true,
+   "error": "fetch failed"
   },
   "combustibles.eess.premium.nacional": {
    "count": 130,
@@ -110,7 +113,8 @@
    "lastDate": "2026-10",
    "lastValue": 2426.05302833412,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
-   "stale": false
+   "stale": true,
+   "error": "fetch failed"
   },
   "combustibles.eess.premium.caba": {
    "count": 130,
@@ -118,7 +122,8 @@
    "lastDate": "2026-10",
    "lastValue": 2436.214553318445,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
-   "stale": false
+   "stale": true,
+   "error": "fetch failed"
   },
   "combustibles.eess.gasoil_g2.nacional": {
    "count": 130,
@@ -126,7 +131,8 @@
    "lastDate": "2026-10",
    "lastValue": 2419.8312034190158,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
-   "stale": false
+   "stale": true,
+   "error": "fetch failed"
   },
   "combustibles.eess.gasoil_g2.caba": {
    "count": 130,
@@ -134,7 +140,8 @@
    "lastDate": "2026-10",
    "lastValue": 2310.3453919880585,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
-   "stale": false
+   "stale": true,
+   "error": "fetch failed"
   },
   "combustibles.eess.gasoil_g3.nacional": {
    "count": 130,
@@ -142,7 +149,8 @@
    "lastDate": "2026-10",
    "lastValue": 2654.9488659829312,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
-   "stale": false
+   "stale": true,
+   "error": "fetch failed"
   },
   "combustibles.eess.gasoil_g3.caba": {
    "count": 130,
@@ -150,7 +158,8 @@
    "lastDate": "2026-10",
    "lastValue": 2611.5305536210835,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
-   "stale": false
+   "stale": true,
+   "error": "fetch failed"
   }
  }
 }
