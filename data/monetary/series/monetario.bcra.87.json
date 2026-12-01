@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/87",
   "methodology": "Plazo fijo totales + Inversiones a plazo constante + Inv. con opción de cancelación anticipada + Inv. con renovación por plazo determinado -Depositos CEDROS- Plazo fijo con clausula Cer (UVA)- Inv. UVA con opción de cancelación anticipada UVA sector público - Inv.UVA con opción de canc anticipada Sector privado",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-11-24"
+  "lastDate": "2026-11-25"
  },
  "observations": [
   {
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 96559619.189
+   "value": 96561567.189
   },
   {
    "date": "2026-11-02",
@@ -23432,7 +23432,7 @@
   },
   {
    "date": "2026-11-18",
-   "value": 98263745.163
+   "value": 98262043.163
   },
   {
    "date": "2026-11-19",
@@ -23444,9 +23444,13 @@
   },
   {
    "date": "2026-11-24",
-   "value": 97803856.388
+   "value": 97806290.388
+  },
+  {
+   "date": "2026-11-25",
+   "value": 97484404.085
   }
  ],
- "retrievedAt": "2026-11-30T15:00:53.416Z",
+ "retrievedAt": "2026-12-01T13:39:39.298Z",
  "stale": false
 }

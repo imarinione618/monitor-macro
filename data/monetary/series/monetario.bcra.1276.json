@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1276",
   "methodology": "Préstamos de efectivo comprendidos en las definiciones de las cuentas: adelantos en cuenta corriente, otros adelantos, documentos a sola firma, documentos descontados, documentos comprados, hipotecarios, prendarios, personales, o a titulares del sistema de tarjetas de crédito, créditos documentarios y otros préstamos.  Las operaciones corresponden a moneda local, asociadas a cuentas SISCEN N°:  44 a 54. Para conocer la correspondencia conceptual entre las cuentas del sistema SISCEN y las definidas en el plan de cuentas mínimo vigente, se recomiendo consultar la tabla SISCEN-T0010 CORRESPONDENCIA DE CUENTAS, disponible en http://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Tabt0010.xlsla página web del BCRA",
   "firstDate": "1996-04-01",
-  "lastDate": "2026-11-25",
+  "lastDate": "2026-11-26",
   "regimeNotes": [
    "Cobertura distinta de los préstamos privados netos de intereses documentados del Informe Monetario Diario; no sumar ni formar ratios cruzados sin conciliación."
   ]
@@ -30127,7 +30127,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 116066291
+   "value": 116095832
   },
   {
    "date": "2026-11-02",
@@ -30143,49 +30143,53 @@
   },
   {
    "date": "2026-11-05",
-   "value": 116136229
+   "value": 116142269
   },
   {
    "date": "2026-11-11",
-   "value": 115216669
+   "value": 115224680
   },
   {
    "date": "2026-11-12",
-   "value": 116256262
+   "value": 116286285
   },
   {
    "date": "2026-11-13",
-   "value": 115438512
+   "value": 115463534
   },
   {
    "date": "2026-11-16",
-   "value": 115875550
+   "value": 115902746
   },
   {
    "date": "2026-11-17",
-   "value": 116185825
+   "value": 116213253
   },
   {
    "date": "2026-11-18",
-   "value": 116081256
+   "value": 116107152
   },
   {
    "date": "2026-11-19",
-   "value": 115917947
+   "value": 116017593
   },
   {
    "date": "2026-11-20",
-   "value": 116387300
+   "value": 116413342
   },
   {
    "date": "2026-11-24",
-   "value": 117165561
+   "value": 117151842
   },
   {
    "date": "2026-11-25",
-   "value": 117949771
+   "value": 117940300
+  },
+  {
+   "date": "2026-11-26",
+   "value": 118490322
   }
  ],
- "retrievedAt": "2026-11-30T15:00:53.416Z",
+ "retrievedAt": "2026-12-01T13:39:39.298Z",
  "stale": false
 }

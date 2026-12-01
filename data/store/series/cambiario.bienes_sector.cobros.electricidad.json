@@ -1141,8 +1141,8 @@
  "meta": {
   "firstPeriod": "2003-01",
   "lastPeriod": "2026-08",
-  "retrievedAt": "2026-11-30T15:00:51.699Z",
-  "runId": "20261130T150006Z-f137",
+  "retrievedAt": "2026-12-01T13:39:37.392Z",
+  "runId": "20261201T133852Z-b7ee",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/184/distribution/184.1/download/cobros-pagos-bienes-sectorial.csv",
   "publishedAt": null,
   "stale": false
