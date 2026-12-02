@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/113",
   "methodology": "Préstamos de efectivo garantizados con prenda con registro o desplazamiento -inclusive la recibida por endoso-. Incluye los préstamos instrumentados de acuerdo con el \"Manual de originación y administración de préstamos prendarios sobre automotores - Estandarización de préstamos prendarios sobre automotores\".",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-11-25"
+  "lastDate": "2026-11-26"
  },
  "observations": [
   {
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 6770699
+   "value": 6769933
   },
   {
    "date": "2026-11-02",
@@ -23428,7 +23428,7 @@
   },
   {
    "date": "2026-11-17",
-   "value": 6703602
+   "value": 6707966
   },
   {
    "date": "2026-11-18",
@@ -23440,7 +23440,7 @@
   },
   {
    "date": "2026-11-20",
-   "value": 6748684
+   "value": 6747960
   },
   {
    "date": "2026-11-24",
@@ -23448,9 +23448,13 @@
   },
   {
    "date": "2026-11-25",
-   "value": 6747787
+   "value": 6747844
+  },
+  {
+   "date": "2026-11-26",
+   "value": 6767120
   }
  ],
- "retrievedAt": "2026-12-01T15:00:13.587Z",
+ "retrievedAt": "2026-12-02T15:00:58.980Z",
  "stale": false
 }

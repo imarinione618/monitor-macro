@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/100",
   "methodology": "Suma de total depósitos en efectivo (incluye Certificados de depósitos reprogramados) del sector privado no financiero en entidades financieras.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-11-25"
+  "lastDate": "2026-11-26"
  },
  "observations": [
   {
@@ -23300,7 +23300,7 @@
   },
   {
    "date": "2026-09-28",
-   "value": 122986220
+   "value": 122987383
   },
   {
    "date": "2026-09-29",
@@ -23308,7 +23308,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 128705598
+   "value": 128705623
   },
   {
    "date": "2026-10-01",
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 130154963
+   "value": 130148437
   },
   {
    "date": "2026-11-02",
@@ -23428,19 +23428,19 @@
   },
   {
    "date": "2026-11-17",
-   "value": 126374837
+   "value": 126378945
   },
   {
    "date": "2026-11-18",
-   "value": 126409538
+   "value": 126407224
   },
   {
    "date": "2026-11-19",
-   "value": 126323081
+   "value": 126324957
   },
   {
    "date": "2026-11-20",
-   "value": 126835292
+   "value": 126822075
   },
   {
    "date": "2026-11-24",
@@ -23448,9 +23448,13 @@
   },
   {
    "date": "2026-11-25",
-   "value": 127283778
+   "value": 127293562
+  },
+  {
+   "date": "2026-11-26",
+   "value": 127304909
   }
  ],
- "retrievedAt": "2026-12-01T15:00:13.587Z",
+ "retrievedAt": "2026-12-02T15:00:58.980Z",
  "stale": false
 }

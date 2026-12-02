@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1232",
   "methodology": "Agregado monetario que comprende circulante en poder del público (billetes y monedas y cheques cancelatorios en pesos) más cuentas corrientes en pesos de los sectores público y privado no financieros. En 2003 y 2004 también incluye cuasimonedas.",
   "firstDate": "2003-01-02",
-  "lastDate": "2026-11-25",
+  "lastDate": "2026-11-27",
   "monthlyCompanionId": "monetario.bcra.1612"
  },
  "observations": [
@@ -23305,7 +23305,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 62023253.4915
+   "value": 62023266.4915
   },
   {
    "date": "2026-10-01",
@@ -23389,7 +23389,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 62090698.7972
+   "value": 62109454.7972
   },
   {
    "date": "2026-11-02",
@@ -23405,49 +23405,57 @@
   },
   {
    "date": "2026-11-05",
-   "value": 60871997.7015
+   "value": 60881954.7015
   },
   {
    "date": "2026-11-11",
-   "value": 62047490.7015
+   "value": 62054882.7015
   },
   {
    "date": "2026-11-12",
-   "value": 64705320.9715
+   "value": 64712596.9715
   },
   {
    "date": "2026-11-13",
-   "value": 64496003.4385
+   "value": 64503279.4385
   },
   {
    "date": "2026-11-16",
-   "value": 66157513.4383
+   "value": 66163343.4383
   },
   {
    "date": "2026-11-17",
-   "value": 64269172.1599
+   "value": 64274112.1599
   },
   {
    "date": "2026-11-18",
-   "value": 65109343.1609
+   "value": 65105562.1609
   },
   {
    "date": "2026-11-19",
-   "value": 65838314.5207
+   "value": 65828518.5207
   },
   {
    "date": "2026-11-20",
-   "value": 65343628.0207
+   "value": 65326288.0207
   },
   {
    "date": "2026-11-24",
-   "value": 67594364.4981
+   "value": 67617431.4981
   },
   {
    "date": "2026-11-25",
-   "value": 68670372.7478
+   "value": 68740030.7478
+  },
+  {
+   "date": "2026-11-26",
+   "value": 69081033.0678
+  },
+  {
+   "date": "2026-11-27",
+   "value": 67563320.0279
   }
  ],
- "retrievedAt": "2026-12-01T15:00:13.587Z",
+ "retrievedAt": "2026-12-02T15:00:58.980Z",
  "stale": false
 }

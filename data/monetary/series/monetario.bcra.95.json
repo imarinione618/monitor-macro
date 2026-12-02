@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/95",
   "methodology": "Depósitos de efectivo constituidos bajo el sistema de caja de ahorros. Incluye depósitos de efectivo en cuentas de ahorro vinculado a préstamos, en cuentas especiales para círculos cerrados, en la cuenta Fondo de desempleo, en cuentas abiertas bajo el sistema de usuras pupilares, en cuentas especiales para la acreditación de remuneraciones, en cuentas corrientes especiales para personas jurídicas y en las Cuentas especiales a las que se refiere la Ley 27.260 - Régimen de 27.260 - Régimen de sinceramiento fiscal – LIBRO II - Título I – Artículo 38, inciso c), Art. 41 y Art. 42, incisos b) y c) y Art. 41 y Art. 44 y Ley 27.613.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-11-25"
+  "lastDate": "2026-11-26"
  },
  "observations": [
   {
@@ -23300,7 +23300,7 @@
   },
   {
    "date": "2026-09-28",
-   "value": 29047079
+   "value": 29048243
   },
   {
    "date": "2026-09-29",
@@ -23308,7 +23308,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 33164363
+   "value": 33164365
   },
   {
    "date": "2026-10-01",
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 33569351
+   "value": 33574810
   },
   {
    "date": "2026-11-02",
@@ -23428,11 +23428,11 @@
   },
   {
    "date": "2026-11-17",
-   "value": 29443167
+   "value": 29443175
   },
   {
    "date": "2026-11-18",
-   "value": 29956083
+   "value": 29956093
   },
   {
    "date": "2026-11-19",
@@ -23440,7 +23440,7 @@
   },
   {
    "date": "2026-11-20",
-   "value": 29481070
+   "value": 29501405
   },
   {
    "date": "2026-11-24",
@@ -23448,9 +23448,13 @@
   },
   {
    "date": "2026-11-25",
-   "value": 29300384
+   "value": 29300596
+  },
+  {
+   "date": "2026-11-26",
+   "value": 29389832
   }
  ],
- "retrievedAt": "2026-12-01T15:00:13.587Z",
+ "retrievedAt": "2026-12-02T15:00:58.980Z",
  "stale": false
 }

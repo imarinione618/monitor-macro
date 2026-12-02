@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/116",
   "methodology": "Préstamos de efectivo no comprendidos en las definiciones de las cuentas: adelantos en cuenta corriente, otros adelantos, documentos a sola firma, documentos descontados, documentos comprados, hipotecarios, prendarios, personales, o a titulares del sistema de tarjetas de crédito. Incluye créditos documentarios. Neto de intereses documentados.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-11-25"
+  "lastDate": "2026-11-26"
  },
  "observations": [
   {
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 7740930
+   "value": 7730671
   },
   {
    "date": "2026-11-02",
@@ -23428,11 +23428,11 @@
   },
   {
    "date": "2026-11-17",
-   "value": 7624407
+   "value": 7626588
   },
   {
    "date": "2026-11-18",
-   "value": 7530629
+   "value": 7532798
   },
   {
    "date": "2026-11-19",
@@ -23448,9 +23448,13 @@
   },
   {
    "date": "2026-11-25",
-   "value": 7536589
+   "value": 7538951
+  },
+  {
+   "date": "2026-11-26",
+   "value": 7523748
   }
  ],
- "retrievedAt": "2026-12-01T15:00:13.587Z",
+ "retrievedAt": "2026-12-02T15:00:58.980Z",
  "stale": false
 }

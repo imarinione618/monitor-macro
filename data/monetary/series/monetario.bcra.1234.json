@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1234",
   "methodology": "Agregado monetario amplio, comprende circulante en poder del público más total de depósitos en pesos de los sectores público y privado no financieros. En 2003 y 2004 también incluye cuasimonedas.",
   "firstDate": "2003-01-02",
-  "lastDate": "2026-11-25",
+  "lastDate": "2026-11-27",
   "monthlyCompanionId": "monetario.bcra.1624"
  },
  "observations": [
@@ -23297,7 +23297,7 @@
   },
   {
    "date": "2026-09-28",
-   "value": 191681020.7384
+   "value": 191682183.7384
   },
   {
    "date": "2026-09-29",
@@ -23305,7 +23305,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 194015580.4915
+   "value": 194015605.4915
   },
   {
    "date": "2026-10-01",
@@ -23389,7 +23389,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 198271459.7972
+   "value": 198190719.7972
   },
   {
    "date": "2026-11-02",
@@ -23405,49 +23405,57 @@
   },
   {
    "date": "2026-11-05",
-   "value": 196929343.7015
+   "value": 196953657.7015
   },
   {
    "date": "2026-11-11",
-   "value": 194195291.7015
+   "value": 194175508.7015
   },
   {
    "date": "2026-11-12",
-   "value": 196519144.9715
+   "value": 196498042.9715
   },
   {
    "date": "2026-11-13",
-   "value": 197910660.4385
+   "value": 197889561.4385
   },
   {
    "date": "2026-11-16",
-   "value": 198124035.4383
+   "value": 198098927.4383
   },
   {
    "date": "2026-11-17",
-   "value": 199099126.1599
+   "value": 199064359.1599
   },
   {
    "date": "2026-11-18",
-   "value": 199289857.1609
+   "value": 199269122.1609
   },
   {
    "date": "2026-11-19",
-   "value": 200487187.5207
+   "value": 200463024.5207
   },
   {
    "date": "2026-11-20",
-   "value": 200356627.0207
+   "value": 200329548.0207
   },
   {
    "date": "2026-11-24",
-   "value": 200549154.4981
+   "value": 200548065.4981
   },
   {
    "date": "2026-11-25",
-   "value": 201621384.7478
+   "value": 201955820.7478
+  },
+  {
+   "date": "2026-11-26",
+   "value": 204293611.0678
+  },
+  {
+   "date": "2026-11-27",
+   "value": 204998276.0279
   }
  ],
- "retrievedAt": "2026-12-01T15:00:13.587Z",
+ "retrievedAt": "2026-12-02T15:00:58.980Z",
  "stale": false
 }

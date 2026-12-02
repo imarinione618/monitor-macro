@@ -387,7 +387,7 @@
   },
   {
    "period": "2025-01",
-   "value": 270234.27721231
+   "value": 270234.27721230994
   },
   {
    "period": "2025-02",
@@ -403,7 +403,7 @@
   },
   {
    "period": "2025-05",
-   "value": 313733.3766658201
+   "value": 313733.37666582013
   },
   {
    "period": "2025-06",
@@ -459,18 +459,22 @@
   },
   {
    "period": "2026-07",
-   "value": 401070.1046733849
+   "value": 401070.10467338504
   },
   {
    "period": "2026-08",
    "value": 395434.49258982996
+  },
+  {
+   "period": "2026-09",
+   "value": 371934.29137812
   }
  ],
  "meta": {
   "firstPeriod": "2017-01",
-  "lastPeriod": "2026-08",
-  "retrievedAt": "2026-12-01T15:00:09.317Z",
-  "runId": "20261201T150005Z-ff3c",
+  "lastPeriod": "2026-09",
+  "retrievedAt": "2026-12-02T15:00:54.365Z",
+  "runId": "20261202T150009Z-fe77",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/456/distribution/456.1/download/ventas-totales-autoservicios-mayoristas.csv",
   "publishedAt": null,
   "stale": false

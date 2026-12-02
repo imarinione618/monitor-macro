@@ -375,7 +375,7 @@
   },
   {
    "period": "2024-10",
-   "value": 1698369.9617121704
+   "value": 1698369.9617121706
   },
   {
    "period": "2024-11",
@@ -387,7 +387,7 @@
   },
   {
    "period": "2025-01",
-   "value": 1870036.1868914308
+   "value": 1870036.186891431
   },
   {
    "period": "2025-02",
@@ -427,7 +427,7 @@
   },
   {
    "period": "2025-11",
-   "value": 2211322.3096716497
+   "value": 2211322.30967165
   },
   {
    "period": "2025-12",
@@ -439,11 +439,11 @@
   },
   {
    "period": "2026-02",
-   "value": 2213838.9486110797
+   "value": 2213838.94861108
   },
   {
    "period": "2026-03",
-   "value": 2463630.4746245104
+   "value": 2463630.4746245113
   },
   {
    "period": "2026-04",
@@ -463,14 +463,18 @@
   },
   {
    "period": "2026-08",
-   "value": 2616930.1212044084
+   "value": 2616930.121204408
+  },
+  {
+   "period": "2026-09",
+   "value": 2453750.417411711
   }
  ],
  "meta": {
   "firstPeriod": "2017-01",
-  "lastPeriod": "2026-08",
-  "retrievedAt": "2026-12-01T15:00:09.226Z",
-  "runId": "20261201T150005Z-ff3c",
+  "lastPeriod": "2026-09",
+  "retrievedAt": "2026-12-02T15:00:54.110Z",
+  "runId": "20261202T150009Z-fe77",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/455/distribution/455.1/download/ventas-totales-supermercados-2.csv",
   "publishedAt": null,
   "stale": false
