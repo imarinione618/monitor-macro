@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/154",
   "methodology": "Stock de pases concertados por el BCRA hasta el 14 de julio de 2025.",
   "firstDate": "2004-05-28",
-  "lastDate": "2026-11-30",
+  "lastDate": "2026-12-01",
   "eligibleInstrument": false,
   "balanceSide": "asset",
   "issuer": "BCRA",
@@ -22063,8 +22063,12 @@
   {
    "date": "2026-11-30",
    "value": 0
+  },
+  {
+   "date": "2026-12-01",
+   "value": 0
   }
  ],
- "retrievedAt": "2026-12-02T15:00:58.980Z",
+ "retrievedAt": "2026-12-03T15:01:06.523Z",
  "stale": false
 }

@@ -1,609 +1,609 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-02T15:01:09.600Z",
- "lastAttemptAt": "2026-12-02T15:01:09.600Z",
+ "updatedAt": "2026-12-03T15:01:17.388Z",
+ "lastAttemptAt": "2026-12-03T15:01:17.388Z",
  "lastFullAt": "2026-11-04T18:27:45.092Z",
  "series": {
   "monetario.bcra.44": {
-   "count": 520,
+   "count": 521,
    "firstDate": "2024-10-01",
-   "lastDate": "2026-11-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-12-01",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.7": {
-   "count": 6810,
+   "count": 6811,
    "firstDate": "1999-01-04",
-   "lastDate": "2026-11-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-12-01",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1196": {
-   "count": 2160,
+   "count": 2161,
    "firstDate": "2018-01-02",
-   "lastDate": "2026-11-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-12-01",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.12": {
-   "count": 9663,
+   "count": 9664,
    "firstDate": "1985-08-26",
-   "lastDate": "2026-11-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-12-01",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.13": {
-   "count": 4360,
+   "count": 4361,
    "firstDate": "2009-01-02",
-   "lastDate": "2026-11-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-12-01",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.14": {
-   "count": 3992,
+   "count": 3993,
    "firstDate": "2010-07-01",
-   "lastDate": "2026-11-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-12-01",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.11": {
-   "count": 6820,
+   "count": 6821,
    "firstDate": "1999-01-05",
-   "lastDate": "2026-11-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-12-01",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.160": {
    "count": 2329,
    "firstDate": "2015-12-16",
    "lastDate": "2025-07-10",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1215": {
    "count": 271,
    "firstDate": "2002-01-31",
    "lastDate": "2026-10-31",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1216": {
    "count": 401,
    "firstDate": "1993-06-30",
    "lastDate": "2026-10-31",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1217": {
    "count": 401,
    "firstDate": "1993-06-30",
    "lastDate": "2026-10-31",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1218": {
    "count": 401,
    "firstDate": "1993-06-30",
    "lastDate": "2026-10-31",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1219": {
    "count": 298,
    "firstDate": "2002-01-31",
    "lastDate": "2026-10-31",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.100": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.94": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.95": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.96": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.97": {
-   "count": 5836,
+   "count": 5837,
    "firstDate": "2003-01-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.98": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.99": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.108": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1565": {
-   "count": 6607,
+   "count": 6608,
    "firstDate": "1999-12-30",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1569": {
-   "count": 6607,
+   "count": 6608,
    "firstDate": "1999-12-30",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1571": {
-   "count": 6607,
+   "count": 6608,
    "firstDate": "1999-12-30",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1586": {
-   "count": 6607,
+   "count": 6608,
    "firstDate": "1999-12-30",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.117": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.110": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.111": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.112": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.113": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.114": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.115": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.116": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.125": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.118": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.119": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.120": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.121": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.122": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.123": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.124": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.91": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.85": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.86": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.87": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.88": {
-   "count": 5836,
+   "count": 5837,
    "firstDate": "2003-01-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.89": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.107": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2002-12-31",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1229": {
    "count": 5858,
    "firstDate": "2003-01-02",
    "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1230": {
    "count": 5858,
    "firstDate": "2003-01-02",
    "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1231": {
    "count": 5858,
    "firstDate": "2003-01-02",
    "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1457": {
-   "count": 7606,
+   "count": 7607,
    "firstDate": "1996-01-02",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1461": {
-   "count": 6607,
+   "count": 6608,
    "firstDate": "1999-12-30",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1495": {
-   "count": 6607,
+   "count": 6608,
    "firstDate": "1999-12-30",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1499": {
-   "count": 6607,
+   "count": 6608,
    "firstDate": "1999-12-30",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1501": {
-   "count": 6607,
+   "count": 6608,
    "firstDate": "1999-12-30",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1314": {
-   "count": 7542,
+   "count": 7543,
    "firstDate": "1996-04-01",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1328": {
-   "count": 7542,
+   "count": 7543,
    "firstDate": "1996-04-01",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1276": {
-   "count": 7542,
+   "count": 7543,
    "firstDate": "1996-04-01",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1297": {
-   "count": 7542,
+   "count": 7543,
    "firstDate": "1996-04-01",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.15": {
-   "count": 7607,
+   "count": 7608,
    "firstDate": "1996-01-02",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.17": {
-   "count": 7607,
+   "count": 7608,
    "firstDate": "1996-01-02",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.18": {
-   "count": 10541,
+   "count": 10542,
    "firstDate": "1984-03-01",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.19": {
-   "count": 6255,
+   "count": 6256,
    "firstDate": "2001-06-01",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.69": {
-   "count": 5858,
+   "count": 5859,
    "firstDate": "2003-01-02",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1248": {
-   "count": 7607,
+   "count": 7608,
    "firstDate": "1996-01-02",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1232": {
    "count": 5858,
    "firstDate": "2003-01-02",
    "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1233": {
    "count": 5858,
    "firstDate": "2003-01-02",
    "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1234": {
    "count": 5858,
    "firstDate": "2003-01-02",
    "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1239": {
-   "count": 2405,
+   "count": 2406,
    "firstDate": "2017-01-02",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.197": {
-   "count": 1433,
+   "count": 1434,
    "firstDate": "2021-01-04",
-   "lastDate": "2026-11-26",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-27",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.152": {
-   "count": 5509,
+   "count": 5510,
    "firstDate": "2004-05-28",
-   "lastDate": "2026-11-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-12-01",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.154": {
-   "count": 5509,
+   "count": 5510,
    "firstDate": "2004-05-28",
-   "lastDate": "2026-11-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-12-01",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.155": {
-   "count": 2153,
+   "count": 2154,
    "firstDate": "2018-01-11",
-   "lastDate": "2026-11-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-12-01",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.156": {
-   "count": 5859,
+   "count": 5860,
    "firstDate": "2003-01-02",
-   "lastDate": "2026-11-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-12-01",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1258": {
-   "count": 6057,
+   "count": 6058,
    "firstDate": "2002-03-15",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1260": {
-   "count": 2159,
+   "count": 2160,
    "firstDate": "2018-01-02",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1262": {
-   "count": 7607,
+   "count": 7608,
    "firstDate": "1996-01-02",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1263": {
-   "count": 7605,
+   "count": 7606,
    "firstDate": "1996-01-02",
-   "lastDate": "2026-11-27",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-11-30",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.196": {
    "count": 240,
    "firstDate": "2024-07-17",
    "lastDate": "2025-07-11",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1606": {
    "count": 1036,
    "firstDate": "1940-06-30",
    "lastDate": "2026-09-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1612": {
    "count": 1036,
    "firstDate": "1940-06-30",
    "lastDate": "2026-09-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1618": {
    "count": 1036,
    "firstDate": "1940-06-30",
    "lastDate": "2026-09-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.1624": {
    "count": 1036,
    "firstDate": "1940-06-30",
    "lastDate": "2026-09-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.bcra.198": {
-   "count": 333,
+   "count": 334,
    "firstDate": "2025-07-15",
-   "lastDate": "2026-11-30",
-   "retrievedAt": "2026-12-02T15:00:58.980Z",
+   "lastDate": "2026-12-01",
+   "retrievedAt": "2026-12-03T15:01:06.523Z",
    "stale": false
   },
   "monetario.a3.caucion": {
-   "count": 496,
+   "count": 497,
    "firstDate": "2024-11-07",
-   "lastDate": "2026-12-01",
-   "retrievedAt": "2026-12-02T15:01:09.600Z",
+   "lastDate": "2026-12-02",
+   "retrievedAt": "2026-12-03T15:01:17.388Z",
    "stale": false
   }
  }

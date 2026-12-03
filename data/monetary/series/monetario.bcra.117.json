@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/117",
   "methodology": "Suma del total de préstamos en efectivo otorgados al sector privado no financiero por las entidades financieras, neto de intereses documentados.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-11-26"
+  "lastDate": "2026-11-27"
  },
  "observations": [
   {
@@ -23392,69 +23392,73 @@
   },
   {
    "date": "2026-10-30",
-   "value": 110983629
+   "value": 110990000
   },
   {
    "date": "2026-11-02",
-   "value": 110273774
+   "value": 110276078
   },
   {
    "date": "2026-11-03",
-   "value": 110485616
+   "value": 110487920
   },
   {
    "date": "2026-11-04",
-   "value": 109895090
+   "value": 109892812
   },
   {
    "date": "2026-11-05",
-   "value": 109790437
+   "value": 109788157
   },
   {
    "date": "2026-11-11",
-   "value": 108991670
+   "value": 108989385
   },
   {
    "date": "2026-11-12",
-   "value": 110227828
+   "value": 110225542
   },
   {
    "date": "2026-11-13",
-   "value": 109554361
+   "value": 109552073
   },
   {
    "date": "2026-11-16",
-   "value": 109707187
+   "value": 109704898
   },
   {
    "date": "2026-11-17",
-   "value": 110037354
+   "value": 110035062
   },
   {
    "date": "2026-11-18",
-   "value": 110243288
+   "value": 110240985
   },
   {
    "date": "2026-11-19",
-   "value": 110327738
+   "value": 110325062
   },
   {
    "date": "2026-11-20",
-   "value": 110788946
+   "value": 110785683
   },
   {
    "date": "2026-11-24",
-   "value": 111329953
+   "value": 111559939
   },
   {
    "date": "2026-11-25",
-   "value": 112088376
+   "value": 112087869
   },
   {
    "date": "2026-11-26",
-   "value": 112475305
+   "value": 112477824
+  },
+  {
+   "date": "2026-11-27",
+   "value": 112946144
   }
  ],
- "retrievedAt": "2026-12-02T15:00:58.980Z",
+ "retrievedAt": "2026-12-03T15:01:06.523Z",
  "stale": false
 }

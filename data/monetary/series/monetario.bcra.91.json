@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/91",
   "methodology": "Suma de total depósitos en efectivo (incluye Certificados de depósitos reprogramados), neto del Uso de Fondo Unificado de Cuentas Oficiales.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-11-26"
+  "lastDate": "2026-11-27"
  },
  "observations": [
   {
@@ -23180,23 +23180,23 @@
   },
   {
    "date": "2026-08-14",
-   "value": 156811735
+   "value": 156836099
   },
   {
    "date": "2026-08-18",
-   "value": 155333797
+   "value": 155348275
   },
   {
    "date": "2026-08-19",
-   "value": 157002117
+   "value": 157017210
   },
   {
    "date": "2026-08-20",
-   "value": 158299636
+   "value": 158313027
   },
   {
    "date": "2026-08-21",
-   "value": 158977653
+   "value": 158987518
   },
   {
    "date": "2026-08-24",
@@ -23392,69 +23392,73 @@
   },
   {
    "date": "2026-10-30",
-   "value": 171298926
+   "value": 171572533
   },
   {
    "date": "2026-11-02",
-   "value": 168973254
+   "value": 168975568
   },
   {
    "date": "2026-11-03",
-   "value": 168717105
+   "value": 168719418
   },
   {
    "date": "2026-11-04",
-   "value": 168820592
+   "value": 168818544
   },
   {
    "date": "2026-11-05",
-   "value": 169831112
+   "value": 169829063
   },
   {
    "date": "2026-11-11",
-   "value": 167139991
+   "value": 167137942
   },
   {
    "date": "2026-11-12",
-   "value": 169364259
+   "value": 169362211
   },
   {
    "date": "2026-11-13",
-   "value": 170627168
+   "value": 170625119
   },
   {
    "date": "2026-11-16",
-   "value": 170767065
+   "value": 170765017
   },
   {
    "date": "2026-11-17",
-   "value": 171785155
+   "value": 171783107
   },
   {
    "date": "2026-11-18",
-   "value": 171976441
+   "value": 171974392
   },
   {
    "date": "2026-11-19",
-   "value": 173139028
+   "value": 173136980
   },
   {
    "date": "2026-11-20",
-   "value": 172963937
+   "value": 172988128
   },
   {
    "date": "2026-11-24",
-   "value": 173134447
+   "value": 173110100
   },
   {
    "date": "2026-11-25",
-   "value": 174550417
+   "value": 174534163
   },
   {
    "date": "2026-11-26",
-   "value": 176859060
+   "value": 176840531
+  },
+  {
+   "date": "2026-11-27",
+   "value": 177507678
   }
  ],
- "retrievedAt": "2026-12-02T15:00:58.980Z",
+ "retrievedAt": "2026-12-03T15:01:06.523Z",
  "stale": false
 }

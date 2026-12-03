@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/94",
   "methodology": "Depósitos de efectivo constituidos bajo la forma de cuenta corriente bancaria.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-11-26"
+  "lastDate": "2026-11-27"
  },
  "observations": [
   {
@@ -23180,23 +23180,23 @@
   },
   {
    "date": "2026-08-14",
-   "value": 21348737
+   "value": 21349284
   },
   {
    "date": "2026-08-18",
-   "value": 22135536
+   "value": 22136084
   },
   {
    "date": "2026-08-19",
-   "value": 21816631
+   "value": 21817175
   },
   {
    "date": "2026-08-20",
-   "value": 21649851
+   "value": 21651222
   },
   {
    "date": "2026-08-21",
-   "value": 21366443
+   "value": 21361193
   },
   {
    "date": "2026-08-24",
@@ -23392,69 +23392,73 @@
   },
   {
    "date": "2026-10-30",
-   "value": 22123985
+   "value": 22144019
   },
   {
    "date": "2026-11-02",
-   "value": 22091779
+   "value": 22094078
   },
   {
    "date": "2026-11-03",
-   "value": 21838088
+   "value": 21840386
   },
   {
    "date": "2026-11-04",
-   "value": 22045401
+   "value": 22046338
   },
   {
    "date": "2026-11-05",
-   "value": 22365786
+   "value": 22366722
   },
   {
    "date": "2026-11-11",
-   "value": 23265568
+   "value": 23266505
   },
   {
    "date": "2026-11-12",
-   "value": 24139382
+   "value": 24140319
   },
   {
    "date": "2026-11-13",
-   "value": 22822519
+   "value": 22823455
   },
   {
    "date": "2026-11-16",
-   "value": 22509133
+   "value": 22510070
   },
   {
    "date": "2026-11-17",
-   "value": 22291516
+   "value": 22292453
   },
   {
    "date": "2026-11-18",
-   "value": 22179079
+   "value": 22180015
   },
   {
    "date": "2026-11-19",
-   "value": 22139901
+   "value": 22140837
   },
   {
    "date": "2026-11-20",
-   "value": 21991958
+   "value": 22020699
   },
   {
    "date": "2026-11-24",
-   "value": 23245050
+   "value": 23220793
   },
   {
    "date": "2026-11-25",
-   "value": 23421905
+   "value": 23414889
   },
   {
    "date": "2026-11-26",
-   "value": 23397447
+   "value": 23311072
+  },
+  {
+   "date": "2026-11-27",
+   "value": 23060279
   }
  ],
- "retrievedAt": "2026-12-02T15:00:58.980Z",
+ "retrievedAt": "2026-12-03T15:01:06.523Z",
  "stale": false
 }

@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/86",
   "methodology": "Depósitos de efectivo constituidos bajo el sistema de caja de ahorros. Incluye depósitos de efectivo en cuentas de ahorro vinculado a préstamos, en cuentas especiales para círculos cerrados, en la cuenta Fondo de desempleo, en cuentas abiertas bajo el sistema de usuras pupilares, en cuentas especiales para la acreditación de remuneraciones, en cuentas corrientes especiales para personas jurídicas y en las Cuentas especiales a las que se refiere la Ley 27.260 - Régimen de 27.260 - Régimen de sinceramiento fiscal – LIBRO II - Título I – Artículo 38, inciso c), Art. 41 y Art. 42, incisos b) y c) y Art. 41 y Art. 44 y Ley 27.613.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-11-26"
+  "lastDate": "2026-11-27"
  },
  "observations": [
   {
@@ -23184,19 +23184,19 @@
   },
   {
    "date": "2026-08-18",
-   "value": 28666841
+   "value": 28666842
   },
   {
    "date": "2026-08-19",
-   "value": 28615200
+   "value": 28615201
   },
   {
    "date": "2026-08-20",
-   "value": 29169596
+   "value": 29169595
   },
   {
    "date": "2026-08-21",
-   "value": 28929501
+   "value": 28929520
   },
   {
    "date": "2026-08-24",
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 34399493
+   "value": 34652793
   },
   {
    "date": "2026-11-02",
@@ -23412,7 +23412,7 @@
   },
   {
    "date": "2026-11-11",
-   "value": 31478970
+   "value": 31478969
   },
   {
    "date": "2026-11-12",
@@ -23436,25 +23436,29 @@
   },
   {
    "date": "2026-11-19",
-   "value": 30184006
+   "value": 30184007
   },
   {
    "date": "2026-11-20",
-   "value": 30227844
+   "value": 30233660
   },
   {
    "date": "2026-11-24",
-   "value": 29625810
+   "value": 29640788
   },
   {
    "date": "2026-11-25",
-   "value": 30268037
+   "value": 30263807
   },
   {
    "date": "2026-11-26",
-   "value": 30843075
+   "value": 30908633
+  },
+  {
+   "date": "2026-11-27",
+   "value": 33216161
   }
  ],
- "retrievedAt": "2026-12-02T15:00:58.980Z",
+ "retrievedAt": "2026-12-03T15:01:06.523Z",
  "stale": false
 }

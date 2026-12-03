@@ -533,8 +533,8 @@
  "meta": {
   "firstPeriod": "2015-10",
   "lastPeriod": "2026-09",
-  "retrievedAt": "2026-12-02T15:00:17.988Z",
-  "runId": "20261202T150009Z-fe77",
+  "retrievedAt": "2026-12-03T15:00:24.602Z",
+  "runId": "20261203T150015Z-4422",
   "dataset": "indice_salarios",
   "query": "https://api.indec.gob.ar/v1/indice_salarios?order=clasificador%2Cnivel%2Ccodigo%2Cdescripcion%2Cperiodo%2Canio%2Cmes%2Cindicador%2Ctipo_de_indicador%2Ctipo_de_indicador_descripcion%2Cunidad_de_medida",
   "publishedAt": null,

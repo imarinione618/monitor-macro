@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/88",
   "methodology": "Plazo fijo con clausula CER/UVI Uvas e Inversiones UVA con opción anticipada del sector privado",
   "firstDate": "2003-01-31",
-  "lastDate": "2026-11-26"
+  "lastDate": "2026-11-27"
  },
  "observations": [
   {
@@ -23104,11 +23104,11 @@
   },
   {
    "date": "2026-08-20",
-   "value": 1696637.035
+   "value": 1696566.035
   },
   {
    "date": "2026-08-21",
-   "value": 1706449.917
+   "value": 1706380.917
   },
   {
    "date": "2026-08-24",
@@ -23356,17 +23356,21 @@
   },
   {
    "date": "2026-11-24",
-   "value": 2225711.612
+   "value": 2225637.84
   },
   {
    "date": "2026-11-25",
-   "value": 2130571.915
+   "value": 2130567.915
   },
   {
    "date": "2026-11-26",
-   "value": 2130147.605
+   "value": 2130143.605
+  },
+  {
+   "date": "2026-11-27",
+   "value": 2155035.938
   }
  ],
- "retrievedAt": "2026-12-02T15:00:58.980Z",
+ "retrievedAt": "2026-12-03T15:01:06.523Z",
  "stale": false
 }

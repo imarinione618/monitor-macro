@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1239",
   "methodology": "Medios de pago, comprende circulante en poder del público más depósitos a la vista en pesos del sector privado no financiero. Se calcula como la suma entre billetes y monedas en poder del público, cheques cancelatorios en pesos y cuentas corrientes y cajas de ahorros en pesos del sector privado no financiero. En 2003 y 2004 también incluye cuasimonedas.",
   "firstDate": "2017-01-02",
-  "lastDate": "2026-11-27"
+  "lastDate": "2026-11-30"
  },
  "observations": [
   {
@@ -9364,23 +9364,23 @@
   },
   {
    "date": "2026-08-14",
-   "value": 79387653
+   "value": 79388200
   },
   {
    "date": "2026-08-18",
-   "value": 78558759
+   "value": 78559308
   },
   {
    "date": "2026-08-19",
-   "value": 78158659
+   "value": 78159204
   },
   {
    "date": "2026-08-20",
-   "value": 78377817
+   "value": 78379187
   },
   {
    "date": "2026-08-21",
-   "value": 77776948
+   "value": 77771717
   },
   {
    "date": "2026-08-24",
@@ -9576,73 +9576,77 @@
   },
   {
    "date": "2026-10-30",
-   "value": 84845181
+   "value": 85118515
   },
   {
    "date": "2026-11-02",
-   "value": 84237679
+   "value": 84239978
   },
   {
    "date": "2026-11-03",
-   "value": 84195944
+   "value": 84198242
   },
   {
    "date": "2026-11-04",
-   "value": 85252670
+   "value": 85253607
   },
   {
    "date": "2026-11-05",
-   "value": 86780508
+   "value": 86781444
   },
   {
    "date": "2026-11-11",
-   "value": 84475380
+   "value": 84476316
   },
   {
    "date": "2026-11-12",
-   "value": 85313931
+   "value": 85314868
   },
   {
    "date": "2026-11-13",
-   "value": 84036319
+   "value": 84037255
   },
   {
    "date": "2026-11-16",
-   "value": 82135294
+   "value": 82136231
   },
   {
    "date": "2026-11-17",
-   "value": 81619283
+   "value": 81620220
   },
   {
    "date": "2026-11-18",
-   "value": 81966202
+   "value": 81967138
   },
   {
    "date": "2026-11-19",
-   "value": 81437298
+   "value": 81438235
   },
   {
    "date": "2026-11-20",
-   "value": 81312709
+   "value": 81347266
   },
   {
    "date": "2026-11-24",
-   "value": 81948228
+   "value": 81938949
   },
   {
    "date": "2026-11-25",
-   "value": 82686540
+   "value": 82675294
   },
   {
    "date": "2026-11-26",
-   "value": 82804294
+   "value": 82783479
   },
   {
    "date": "2026-11-27",
-   "value": 85398661
+   "value": 85347344
+  },
+  {
+   "date": "2026-11-30",
+   "value": 88924360
   }
  ],
- "retrievedAt": "2026-12-02T15:00:58.980Z",
+ "retrievedAt": "2026-12-03T15:01:06.523Z",
  "stale": false
 }

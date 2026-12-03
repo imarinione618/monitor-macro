@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1276",
   "methodology": "Préstamos de efectivo comprendidos en las definiciones de las cuentas: adelantos en cuenta corriente, otros adelantos, documentos a sola firma, documentos descontados, documentos comprados, hipotecarios, prendarios, personales, o a titulares del sistema de tarjetas de crédito, créditos documentarios y otros préstamos.  Las operaciones corresponden a moneda local, asociadas a cuentas SISCEN N°:  44 a 54. Para conocer la correspondencia conceptual entre las cuentas del sistema SISCEN y las definidas en el plan de cuentas mínimo vigente, se recomiendo consultar la tabla SISCEN-T0010 CORRESPONDENCIA DE CUENTAS, disponible en http://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Tabt0010.xlsla página web del BCRA",
   "firstDate": "1996-04-01",
-  "lastDate": "2026-11-27",
+  "lastDate": "2026-11-30",
   "regimeNotes": [
    "Cobertura distinta de los préstamos privados netos de intereses documentados del Informe Monetario Diario; no sumar ni formar ratios cruzados sin conciliación."
   ]
@@ -30127,73 +30127,77 @@
   },
   {
    "date": "2026-10-30",
-   "value": 116854148
+   "value": 116857912
   },
   {
    "date": "2026-11-02",
-   "value": 116119765
+   "value": 116122070
   },
   {
    "date": "2026-11-03",
-   "value": 116040517
+   "value": 116042821
   },
   {
    "date": "2026-11-04",
-   "value": 115773608
+   "value": 115771330
   },
   {
    "date": "2026-11-05",
-   "value": 116142269
+   "value": 116139988
   },
   {
    "date": "2026-11-11",
-   "value": 115224680
+   "value": 115222394
   },
   {
    "date": "2026-11-12",
-   "value": 116286285
+   "value": 116283999
   },
   {
    "date": "2026-11-13",
-   "value": 115463534
+   "value": 115461247
   },
   {
    "date": "2026-11-16",
-   "value": 115902746
+   "value": 115900459
   },
   {
    "date": "2026-11-17",
-   "value": 116219713
+   "value": 116217423
   },
   {
    "date": "2026-11-18",
-   "value": 116108230
+   "value": 116105927
   },
   {
    "date": "2026-11-19",
-   "value": 116017513
+   "value": 116014835
   },
   {
    "date": "2026-11-20",
-   "value": 116552116
+   "value": 116548774
   },
   {
    "date": "2026-11-24",
-   "value": 117151842
+   "value": 117384721
   },
   {
    "date": "2026-11-25",
-   "value": 117911870
+   "value": 117911357
   },
   {
    "date": "2026-11-26",
-   "value": 118496326
+   "value": 118498380
   },
   {
    "date": "2026-11-27",
-   "value": 119237861
+   "value": 119236192
+  },
+  {
+   "date": "2026-11-30",
+   "value": 120177081
   }
  ],
- "retrievedAt": "2026-12-02T15:00:58.980Z",
+ "retrievedAt": "2026-12-03T15:01:06.523Z",
  "stale": false
 }
