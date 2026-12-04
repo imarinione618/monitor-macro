@@ -1,20 +1,20 @@
 {
  "schemaVersion": 1,
  "updatedAt": "2026-11-26T15:01:11.712Z",
- "lastAttemptAt": "2026-12-03T15:01:18.945Z",
+ "lastAttemptAt": "2026-12-04T15:06:04.685Z",
  "surtidor": {
   "lastHistoricoAt": "2026-11-22T15:00:56.018Z",
   "lastVigentesAt": "2026-11-26T15:01:11.712Z",
   "lastEventAt": "2026-11-24 08:00",
   "lastDay": "2026-11-23",
   "mode": "vigentes",
-  "error": "fetch failed"
+  "error": "HTTP 404 al descargar precios-en-surtidor-resolucin-3142016.csv"
  },
  "eess": {
   "lastVigenteAt": "2026-11-22T15:00:56.018Z",
   "lastAnnualAt": "2026-11-06T17:03:26.197Z",
   "lastPeriod": "2026-10",
-  "error": "fetch failed"
+  "error": "HTTP 404 al descargar precios-eess-2025-.csv"
  },
  "series": {
   "combustibles.surtidor.super.nacional": {
@@ -24,7 +24,7 @@
    "lastValue": 2239,
    "retrievedAt": "2026-11-26T15:01:11.712Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-en-surtidor-resolucin-3142016.csv"
   },
   "combustibles.surtidor.super.caba": {
    "count": 3249,
@@ -33,7 +33,7 @@
    "lastValue": 2189,
    "retrievedAt": "2026-11-26T15:01:11.712Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-en-surtidor-resolucin-3142016.csv"
   },
   "combustibles.surtidor.premium.nacional": {
    "count": 3249,
@@ -42,7 +42,7 @@
    "lastValue": 2499,
    "retrievedAt": "2026-11-26T15:01:11.712Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-en-surtidor-resolucin-3142016.csv"
   },
   "combustibles.surtidor.premium.caba": {
    "count": 3249,
@@ -51,7 +51,7 @@
    "lastValue": 2489,
    "retrievedAt": "2026-11-26T15:01:11.712Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-en-surtidor-resolucin-3142016.csv"
   },
   "combustibles.surtidor.gasoil_g2.nacional": {
    "count": 3249,
@@ -60,7 +60,7 @@
    "lastValue": 2467,
    "retrievedAt": "2026-11-26T15:01:11.712Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-en-surtidor-resolucin-3142016.csv"
   },
   "combustibles.surtidor.gasoil_g2.caba": {
    "count": 3249,
@@ -69,7 +69,7 @@
    "lastValue": 2379,
    "retrievedAt": "2026-11-26T15:01:11.712Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-en-surtidor-resolucin-3142016.csv"
   },
   "combustibles.surtidor.gasoil_g3.nacional": {
    "count": 3249,
@@ -78,7 +78,7 @@
    "lastValue": 2718,
    "retrievedAt": "2026-11-26T15:01:11.712Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-en-surtidor-resolucin-3142016.csv"
   },
   "combustibles.surtidor.gasoil_g3.caba": {
    "count": 3249,
@@ -87,7 +87,7 @@
    "lastValue": 2689,
    "retrievedAt": "2026-11-26T15:01:11.712Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-en-surtidor-resolucin-3142016.csv"
   },
   "combustibles.eess.super.nacional": {
    "count": 130,
@@ -96,7 +96,7 @@
    "lastValue": 2179.11847036751,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-eess-2025-.csv"
   },
   "combustibles.eess.super.caba": {
    "count": 130,
@@ -105,7 +105,7 @@
    "lastValue": 2152.2245269236323,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-eess-2025-.csv"
   },
   "combustibles.eess.premium.nacional": {
    "count": 130,
@@ -114,7 +114,7 @@
    "lastValue": 2426.05302833412,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-eess-2025-.csv"
   },
   "combustibles.eess.premium.caba": {
    "count": 130,
@@ -123,7 +123,7 @@
    "lastValue": 2436.214553318445,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-eess-2025-.csv"
   },
   "combustibles.eess.gasoil_g2.nacional": {
    "count": 130,
@@ -132,7 +132,7 @@
    "lastValue": 2419.8312034190158,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-eess-2025-.csv"
   },
   "combustibles.eess.gasoil_g2.caba": {
    "count": 130,
@@ -141,7 +141,7 @@
    "lastValue": 2310.3453919880585,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-eess-2025-.csv"
   },
   "combustibles.eess.gasoil_g3.nacional": {
    "count": 130,
@@ -150,7 +150,7 @@
    "lastValue": 2654.9488659829312,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-eess-2025-.csv"
   },
   "combustibles.eess.gasoil_g3.caba": {
    "count": 130,
@@ -159,7 +159,7 @@
    "lastValue": 2611.5305536210835,
    "retrievedAt": "2026-11-22T15:00:56.018Z",
    "stale": true,
-   "error": "fetch failed"
+   "error": "HTTP 404 al descargar precios-eess-2025-.csv"
   }
  }
 }

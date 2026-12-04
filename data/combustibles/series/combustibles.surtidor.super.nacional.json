@@ -16266,5 +16266,5 @@
  ],
  "retrievedAt": "2026-11-26T15:01:11.712Z",
  "stale": true,
- "error": "fetch failed"
+ "error": "HTTP 404 al descargar precios-en-surtidor-resolucin-3142016.csv"
 }

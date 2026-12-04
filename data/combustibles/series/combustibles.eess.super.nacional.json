@@ -665,5 +665,5 @@
  ],
  "retrievedAt": "2026-11-22T15:00:56.018Z",
  "stale": true,
- "error": "fetch failed"
+ "error": "HTTP 404 al descargar precios-eess-2025-.csv"
 }
