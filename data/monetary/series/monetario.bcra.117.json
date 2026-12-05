@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/117",
   "methodology": "Suma del total de préstamos en efectivo otorgados al sector privado no financiero por las entidades financieras, neto de intereses documentados.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-11-27"
+  "lastDate": "2026-12-01"
  },
  "observations": [
   {
@@ -22824,7 +22824,7 @@
   },
   {
    "date": "2026-04-06",
-   "value": 93362497
+   "value": 93435997
   },
   {
    "date": "2026-04-07",
@@ -23392,73 +23392,81 @@
   },
   {
    "date": "2026-10-30",
-   "value": 110990000
+   "value": 110989617
   },
   {
    "date": "2026-11-02",
-   "value": 110276078
+   "value": 110282496
   },
   {
    "date": "2026-11-03",
-   "value": 110487920
+   "value": 110494340
   },
   {
    "date": "2026-11-04",
-   "value": 109892812
+   "value": 109899230
   },
   {
    "date": "2026-11-05",
-   "value": 109788157
+   "value": 109794485
   },
   {
    "date": "2026-11-11",
-   "value": 108989385
+   "value": 108995804
   },
   {
    "date": "2026-11-12",
-   "value": 110225542
+   "value": 110231960
   },
   {
    "date": "2026-11-13",
-   "value": 109552073
+   "value": 109558492
   },
   {
    "date": "2026-11-16",
-   "value": 109704898
+   "value": 109711317
   },
   {
    "date": "2026-11-17",
-   "value": 110035062
+   "value": 110041481
   },
   {
    "date": "2026-11-18",
-   "value": 110240985
+   "value": 110247403
   },
   {
    "date": "2026-11-19",
-   "value": 110325062
+   "value": 110340812
   },
   {
    "date": "2026-11-20",
-   "value": 110785683
+   "value": 110803016
   },
   {
    "date": "2026-11-24",
-   "value": 111559939
+   "value": 111566212
   },
   {
    "date": "2026-11-25",
-   "value": 112087869
+   "value": 112208514
   },
   {
    "date": "2026-11-26",
-   "value": 112477824
+   "value": 112617724
   },
   {
    "date": "2026-11-27",
-   "value": 112946144
+   "value": 112953552
+  },
+  {
+   "date": "2026-11-30",
+   "value": 113545370
+  },
+  {
+   "date": "2026-12-01",
+   "value": 114069083
   }
  ],
- "retrievedAt": "2026-12-04T15:05:50.693Z",
+ "retrievedAt": "2026-12-05T16:23:40.857Z",
  "stale": false
 }

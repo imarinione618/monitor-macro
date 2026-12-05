@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/12",
   "methodology": "Tasa de interés promedio ponderada por montos operados del total de entidades informantes en SISCEN-0002 en el segmento de operaciones de plazo fijo  de 30 días en moneda nacional, informados en las cuentas SISCEN 149 y 152  (plazos fijos transferibles e intransferibles con retribución fija).",
   "firstDate": "1985-08-26",
-  "lastDate": "2026-12-01"
+  "lastDate": "2026-12-03"
  },
  "observations": [
   {
@@ -38677,8 +38677,16 @@
   {
    "date": "2026-12-01",
    "value": 20.86
+  },
+  {
+   "date": "2026-12-02",
+   "value": 20.3
+  },
+  {
+   "date": "2026-12-03",
+   "value": 21.67
   }
  ],
- "retrievedAt": "2026-12-04T15:05:50.693Z",
+ "retrievedAt": "2026-12-05T16:23:40.857Z",
  "stale": false
 }

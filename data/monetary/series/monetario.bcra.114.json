@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/114",
   "methodology": "Préstamos de efectivo acordados a personas físicas sin garantía hipotecaria o prendaria. No incluye los derivados de adelantos en cuenta (corriente u otras a la vista) o de la compra de documentos, ni los instrumentados bajo la modalidad de documentos a sola firma, o documentos descontados o créditos documentarios, ni los saldos deudores por el uso de tarjetas de crédito.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-11-27"
+  "lastDate": "2026-12-01"
  },
  "observations": [
   {
@@ -23396,69 +23396,77 @@
   },
   {
    "date": "2026-11-02",
-   "value": 22525147
+   "value": 22524978
   },
   {
    "date": "2026-11-03",
-   "value": 22539557
+   "value": 22539388
   },
   {
    "date": "2026-11-04",
-   "value": 22558156
+   "value": 22557987
   },
   {
    "date": "2026-11-05",
-   "value": 22530737
+   "value": 22530568
   },
   {
    "date": "2026-11-11",
-   "value": 22544911
+   "value": 22544742
   },
   {
    "date": "2026-11-12",
-   "value": 22560230
+   "value": 22560061
   },
   {
    "date": "2026-11-13",
-   "value": 22576679
+   "value": 22576510
   },
   {
    "date": "2026-11-16",
-   "value": 22634461
+   "value": 22634292
   },
   {
    "date": "2026-11-17",
-   "value": 22661600
+   "value": 22661431
   },
   {
    "date": "2026-11-18",
-   "value": 22708162
+   "value": 22707993
   },
   {
    "date": "2026-11-19",
-   "value": 22745715
+   "value": 22745542
   },
   {
    "date": "2026-11-20",
-   "value": 22791057
+   "value": 22790888
   },
   {
    "date": "2026-11-24",
-   "value": 22843221
+   "value": 22843052
   },
   {
    "date": "2026-11-25",
-   "value": 22832736
+   "value": 22832546
   },
   {
    "date": "2026-11-26",
-   "value": 22933089
+   "value": 22932908
   },
   {
    "date": "2026-11-27",
-   "value": 22925407
+   "value": 22925342
+  },
+  {
+   "date": "2026-11-30",
+   "value": 22873668
+  },
+  {
+   "date": "2026-12-01",
+   "value": 22861081
   }
  ],
- "retrievedAt": "2026-12-04T15:05:50.693Z",
+ "retrievedAt": "2026-12-05T16:23:40.857Z",
  "stale": false
 }

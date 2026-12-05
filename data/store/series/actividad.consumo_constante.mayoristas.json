@@ -473,8 +473,8 @@
  "meta": {
   "firstPeriod": "2017-01",
   "lastPeriod": "2026-09",
-  "retrievedAt": "2026-12-04T15:05:46.792Z",
-  "runId": "20261204T150007Z-5781",
+  "retrievedAt": "2026-12-05T16:23:36.519Z",
+  "runId": "20261205T162247Z-c913",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/456/distribution/456.1/download/ventas-totales-autoservicios-mayoristas.csv",
   "publishedAt": null,
   "stale": false
