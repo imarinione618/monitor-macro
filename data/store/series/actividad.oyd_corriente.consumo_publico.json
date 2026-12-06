@@ -365,8 +365,8 @@
  "meta": {
   "firstPeriod": "2004-Q1",
   "lastPeriod": "2026-Q2",
-  "retrievedAt": "2026-12-05T16:23:36.085Z",
-  "runId": "20261205T162247Z-c913",
+  "retrievedAt": "2026-12-06T15:00:49.260Z",
+  "runId": "20261206T150007Z-a18e",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/4/distribution/4.4/download/oferta-demanda-globales-precios-corrientes-valores-trimestrales-base-2004.csv",
   "publishedAt": null,
   "stale": false
