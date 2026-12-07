@@ -1097,8 +1097,8 @@
  "meta": {
   "firstPeriod": "2004-01",
   "lastPeriod": "2026-09",
-  "retrievedAt": "2026-12-06T15:00:08.149Z",
-  "runId": "20261206T150007Z-a18e",
+  "retrievedAt": "2026-12-07T15:00:06.987Z",
+  "runId": "20261207T150006Z-72b8",
   "dataset": "estimador-mensual-de-actividad-economica-sectores",
   "query": "https://api.indec.gob.ar/v1/estimador-mensual-de-actividad-economica-sectores?order=anio%2Cmes%2Ccodigo%2Cdescripcion%2Cperiodo%2Ctipo_de_indicador",
   "publishedAt": null,
