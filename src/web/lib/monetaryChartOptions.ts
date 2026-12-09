@@ -10,7 +10,8 @@ import { monetaryDate, type MonetaryChartModel } from './monetaryChartModel';
 
 const esc = (text: string) => text.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 
-export function buildMonetaryChartOption({ model, title, theme, exportMode = false, kind = 'line' }: { model: MonetaryChartModel; title: string; theme: ChartTheme; exportMode?: boolean; kind?: 'line' | 'stacked' }): EChartsCoreOption {
+/** `connectGaps`: une cada serie entre sus propias fechas publicadas (solo el trazo; tabla y CSV conservan los vacíos). */
+export function buildMonetaryChartOption({ model, title, theme, exportMode = false, kind = 'line', connectGaps = false }: { model: MonetaryChartModel; title: string; theme: ChartTheme; exportMode?: boolean; kind?: 'line' | 'stacked'; connectGaps?: boolean }): EChartsCoreOption {
   const t = exportMode ? EXPORT_THEME : theme;
   const pad = exportMode ? EXPORT_PAD : 8;
   const fs = exportMode ? EXPORT_FONT.text : 12;
@@ -30,7 +31,7 @@ export function buildMonetaryChartOption({ model, title, theme, exportMode = fal
     yAxis: { type: 'value', scale: !stacked, axisLabel: { color: t.muted, fontSize: fs, formatter: (v: number) => formatNumber(v, Math.abs(v) < 10 ? 1 : 0) }, splitLine: exportMode ? NO_SPLIT_LINE : { lineStyle: { color: t.grid } } },
     series: model.columns.map((c, index) => ({
       id: c.series.def.id, name: c.series.def.shortName, type: stacked ? 'bar' : 'line', stack: stacked ? 'composicion' : undefined, data: c.values,
-      showSymbol: model.periods.length <= 24, symbolSize: exportMode ? EXPORT_MARKS.symbol : 5, connectNulls: false, lineStyle: { width: exportMode ? EXPORT_MARKS.line : 2 },
+      showSymbol: model.periods.length <= 24, symbolSize: exportMode ? EXPORT_MARKS.symbol : 5, connectNulls: connectGaps && !stacked, lineStyle: { width: exportMode ? EXPORT_MARKS.line : 2 },
       itemStyle: { color: t.series[index % t.series.length] }, barMaxWidth: exportMode ? EXPORT_MARKS.barMaxWidth : 24,
     })),
     tooltip: exportMode ? undefined : {

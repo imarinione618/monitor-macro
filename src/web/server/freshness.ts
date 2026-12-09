@@ -2,7 +2,7 @@
  * Frescura por fuente — SOLO SERVIDOR/CLI (lee manifests con node:fs).
  *
  * Cada fuente se actualiza por separado (INDEC, datos.gob.ar e IDECBA en data:refresh;
- * BCRA y A3 en monetary:refresh; Secretaría de Energía en combustibles:refresh), así
+ * BCRA, A3 y ArgentinaDatos en monetary:refresh; Secretaría de Energía en combustibles:refresh), así
  * que una caída de una no debe ocultar que las otras están al día.
  *
  * Fecha informada = la última consulta exitosa a la fuente (la más reciente entre sus
@@ -20,7 +20,7 @@ import { readManifest, storeDir } from '../../core/store';
 import { readMonetaryManifest } from '../../monetary/store';
 
 export interface SourceFreshness {
-  key: 'indec' | 'datosgob' | 'idecba' | 'bcra' | 'a3' | 'energia';
+  key: 'indec' | 'datosgob' | 'idecba' | 'bcra' | 'a3' | 'argentinadatos' | 'energia';
   label: string;
   /** Última consulta exitosa a la fuente (ISO) o null si no hay datos. */
   updatedAt: string | null;
@@ -70,6 +70,7 @@ export function getSourceFreshness(): SourceFreshness[] {
     const part = ([id, s]: [string, { retrievedAt: string; stale: boolean }]): Part => ({ name: id, at: s.retrievedAt || null, ok: !s.stale });
     out.push(summarize('bcra', 'BCRA', entries.filter(([id]) => id.startsWith('monetario.bcra.')).map(part)));
     out.push(summarize('a3', 'A3 Mercados', entries.filter(([id]) => id.startsWith('monetario.a3.')).map(part)));
+    out.push(summarize('argentinadatos', 'ArgentinaDatos', entries.filter(([id]) => id.startsWith('monetario.ad.')).map(part)));
   }
 
   const fuel = safe(() => readFuelManifest());

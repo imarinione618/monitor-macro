@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-09T15:01:17.163Z",
- "lastAttemptAt": "2026-12-09T15:01:17.163Z",
+ "updatedAt": "2026-12-09T18:34:16.994Z",
+ "lastAttemptAt": "2026-12-09T18:34:16.994Z",
  "lastFullAt": "2026-12-05T16:23:40.857Z",
  "series": {
   "monetario.bcra.44": {
@@ -603,7 +603,28 @@
    "count": 499,
    "firstDate": "2024-11-07",
    "lastDate": "2026-12-04",
-   "retrievedAt": "2026-12-09T15:01:17.163Z",
+   "retrievedAt": "2026-12-09T18:34:12.286Z",
+   "stale": false
+  },
+  "monetario.bcra.5": {
+   "count": 6066,
+   "firstDate": "2002-03-04",
+   "lastDate": "2026-12-04",
+   "retrievedAt": "2026-12-09T18:34:08.427Z",
+   "stale": false
+  },
+  "monetario.bcra.itcrm": {
+   "count": 10881,
+   "firstDate": "1997-01-01",
+   "lastDate": "2026-10-16",
+   "retrievedAt": "2026-12-09T18:34:15.439Z",
+   "stale": false
+  },
+  "monetario.ad.ccl": {
+   "count": 3138,
+   "firstDate": "2013-01-02",
+   "lastDate": "2026-12-04",
+   "retrievedAt": "2026-12-09T18:34:16.994Z",
    "stale": false
   }
  }

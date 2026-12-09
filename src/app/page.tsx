@@ -7,11 +7,13 @@ import { StoreProblem } from '@/web/components/StateMessages';
 import { formatDateTimeAR } from '@/web/lib/format';
 import { getClientSeries, getStoreState } from '@/web/server/store';
 import { readMonetaryStore } from '@/monetary/store';
+import { getFxCards } from '@/web/server/fx';
+import { monetaryDate } from '@/web/lib/monetaryChartModel';
 
 // Sitio estático: se genera con los datos del store al momento del build (npm run build).
 export const dynamic = 'force-static';
 
-const TOPIC_HREF: Record<Topic, string> = { actividad: '/actividad', laboral: '/laboral', precios: '/precios', comex: '/comercio', cambiario: '/cambiario', fiscal: '/fiscal' };
+const TOPIC_HREF: Record<Topic, string> = { actividad: '/actividad', laboral: '/laboral', precios: '/precios', comex: '/comercio', cambiario: '/cambiario/balance', fiscal: '/fiscal' };
 
 export default function ResumenPage() {
   const state = getStoreState();
@@ -22,6 +24,7 @@ export default function ResumenPage() {
   const stale = cards.filter((c) => c.s.stale);
   const run = state.manifest?.lastRun;
   const monetary = readMonetaryStore().series.filter(s => [44, 7, 15].includes(s.def.bcraId));
+  const fx = getFxCards();
 
   return (
     <>
@@ -69,6 +72,20 @@ export default function ResumenPage() {
         </div>
       </section>
 
+      {fx.length > 0 && (
+        <section aria-label="Tipo de cambio" className="block">
+          <h2>Cambiario</h2>
+          <div className="kpi-grid">
+            {fx.map(c => <article key={c.id} className="kpi"><Link href="/cambiario" className="kpi-link">
+              <h3 className="kpi-name">{c.label}</h3>
+              <p className="kpi-value">{c.value === null ? 'Sin datos' : `${c.value.toLocaleString('es-AR', { minimumFractionDigits: c.decimals, maximumFractionDigits: c.decimals })}${c.unit === '%' ? ' %' : ''}`}</p>
+              <p className="kpi-label">{c.unit === '%' ? 'CCL / A3500 − 1' : c.unit} · {c.date ? monetaryDate(c.date) : 'sin fecha'}</p>
+              <p className="kpi-foot">{c.org} · Consultado: {formatDateTimeAR(c.retrievedAt)}{c.stale ? ' · Datos anteriores' : ''}</p>
+            </Link></article>)}
+          </div>
+        </section>
+      )}
+
       <section className="panel">
         <h2>Secciones</h2>
         <ul className="topic-links">
@@ -77,6 +94,9 @@ export default function ResumenPage() {
               <Link href={TOPIC_HREF[t]}>{TOPIC_LABELS[t]}</Link>
             </li>
           ))}
+          <li>
+            <Link href="/cambiario">Cambiario: tipo de cambio nominal y real, brecha con el CCL</Link>
+          </li>
           <li>
             <Link href="/monetario">Monetario: tasas, depósitos, préstamos y agregados</Link>
           </li>

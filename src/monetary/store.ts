@@ -3,10 +3,11 @@ import path from 'node:path';
 import { writeJsonAtomic } from '../core/store';
 import { MONETARY_CATALOG } from './catalog';
 import { CAUCION_DEF } from './caucionDef';
+import { CCL_DEF, ITCRM_DEF } from './fxDefs';
 import type { MonetaryManifest, MonetarySeries, MonetaryStore } from './types';
 
-/** IDs almacenables: series BCRA y la caución A3. Evita rutas arbitrarias. */
-const MONETARY_ID = /^monetario\.(bcra\.\d+|a3\.caucion)$/;
+/** IDs almacenables: series BCRA, ITCRM (planilla BCRA), caución A3 y CCL (ArgentinaDatos). Evita rutas arbitrarias. */
+const MONETARY_ID = /^monetario\.(bcra\.\d+|bcra\.itcrm|a3\.caucion|ad\.ccl)$/;
 
 export function monetaryStoreDir(): string { return path.resolve(process.env.MONETARY_STORE_DIR || 'data/monetary'); }
 export function readMonetaryManifest(dir = monetaryStoreDir()): MonetaryManifest | null {
@@ -27,7 +28,7 @@ export function readMonetaryStore(dir = monetaryStoreDir()): MonetaryStore {
   const errors: string[] = [];
   let updatedAt: string | null = null;
   try { updatedAt = readMonetaryManifest(dir)?.updatedAt ?? null; } catch { errors.push('Manifest monetario ilegible'); }
-  for (const def of [...MONETARY_CATALOG, CAUCION_DEF]) {
+  for (const def of [...MONETARY_CATALOG, CAUCION_DEF, ITCRM_DEF, CCL_DEF]) {
     try { const stored = readMonetarySeries(def.id, dir); if (stored) series.push({ ...stored, def: { ...def, firstDate: stored.def.firstDate, lastDate: stored.def.lastDate } }); }
     catch { errors.push(`No se pudo leer ${def.shortName}`); }
   }

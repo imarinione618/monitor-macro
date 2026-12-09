@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-11-17_
+_Última actualización: 2026-12-09_
 
 ## Operativo y verificado contra servicios reales
 
@@ -8,7 +8,7 @@ _Última actualización: 2026-11-17_
 |---|---|
 | **Ingesta API INDEC** | 14 datasets. 142 series (137 de la API + 5 derivadas); 3 series del IPI minero incorporadas y verificadas el 2026-11-04. |
 | **Google Sheets** | 4 documentos creados en Mi unidad (OAuth de usuario). Idempotencia, preservación de pestañas y gráficos manuales y propagación de revisiones verificadas en los documentos reales. |
-| **Dashboard** | Sitio estático (`out/`) con datos reales; 7 secciones, incluida Monetario con tres pestañas; subruta y escaneo de secretos OK. Publicación mediante GitHub Pages. |
+| **Dashboard** | Sitio estático (`out/`) con datos reales; secciones con pestañas en Monetario (tres) y Cambiario (tipo de cambio y balance cambiario); subruta y escaneo de secretos OK. Publicación mediante GitHub Pages. |
 | **BCRA / Monetario** | 85 series oficiales, 440.224 observaciones reales; ingesta y catálogo independientes de Sheets. Incluye Otros198 y cálculos con componentes vigentes para resúmenes discontinuados en mayo. |
 | **Validación** | Más de 50 cifras contrastadas con informes del INDEC y con variaciones publicadas por la API: coinciden dentro del redondeo. Hallazgos A1, A3, A4 y B2 corregidos; A2 documentado. Ver `docs/validacion.md`. |
 | **Pruebas** | 663 pruebas aprobadas y 6 omitidas en CI (run 41902449530, 2026-11-04): core, ingest, monetary, sheets, web, validation; build estático y TypeScript OK. |
@@ -99,6 +99,24 @@ Publicación inicial completada el 2026-11-04:
 - Monetario → Variables Monetarias: «Estacionalidad de la demanda de dinero». Barras por mes calendario con la **variación % mensual real promedio del M2 privado** (cálculo propio BCRA 17 + 69 + 94 + 95), deflactado por el IPC nacional del INDEC.
 - Controles: últimos 3 / 5 / 10 años (los N valores más recientes de cada mes), todos, o rango de años Desde/Hasta; saldo promedio mensual o de fin de mes; año de comparación (por defecto el último). Tabla, CSV, PNG y SVG.
 - Usa `prepareSeries` (misma lógica de Monetario: meses parciales excluidos, sin imputar). Historia real desde ene-2017 (el IPC base dic-2016 no permite antes): nov y dic promedian 9 años con «últimos 10». Implementación: `src/web/lib/moneySeasonality.ts`, `src/web/components/MoneySeasonalityPanel.tsx`; pruebas en `tests/web/money-seasonality.test.ts`.
+
+### Cambiario → Tipo de cambio — 2026-12-09
+
+- El menú «Balance cambiario» pasa a llamarse **Cambiario** y tiene dos pestañas (subrutas): **Tipo de cambio** (`/cambiario`, nueva) y **Balance cambiario** (`/cambiario/balance`, mismo contenido que antes). El Resumen suma tarjetas de Cambiario. **Solo dashboard**, nada en Sheets.
+- Series nuevas en `data/monetary`, dentro de `monetary:refresh` (tarea diaria, sin cambios en scripts):
+  - A3500: serie 5 de la API BCRA v4, desde 2002. 6.066 obs.
+  - ITCRM diario: planilla `ITCRMSerie.xlsx` del BCRA, desde 1997. 10.881 obs.; último dato: 16/10/2026.
+  - CCL (venta): API de ArgentinaDatos, desde 2013. 3.138 obs.
+  - `-- --solo-externas` actualiza solo caución, ITCRM y CCL.
+- Gráficos:
+  - Nominal: A3500 y CCL.
+  - Brecha CCL/oficial: %, cambios en p.p.
+  - ITCRM.
+  - **ITCRM a precios de hoy, base oficial y base CCL**: ancla en el último ITCRM con A3500. Hoy 16/10/2026: 1.514,57 (oficial) y 1.620,50 (CCL).
+  - Todos con diaria/mensual, CSV, PNG y SVG. El Laboratorio incluye las 3 series y las 3 derivadas. ArgentinaDatos aparece como fuente en el encabezado.
+- **Hallazgo de datos:** desde el 08/09/2026 ArgentinaDatos fecha cada cotización un día después. Lo confirman la correlación de su «mayorista» con el A3500 del día anterior y que sus cotizaciones cambien los sábados. Se corrige asignando cada fila al día anterior, y el refresh avisa si el patrón desaparece. También se descartan fines de semana y repeticiones exactas (feriados): no se arrastran valores. Detalle en [cambiario-tipo-de-cambio](cambiario-tipo-de-cambio.md).
+- Refactor: `refreshCaucion` usa el actualizador genérico `src/monetary/standalone.ts`, compartido con ITCRM y CCL. Monetario excluye las series `fx` (su HTML no crece). `/cambiario` pesa ~1 MB.
+- Validación: 1.704 pruebas aprobadas (nuevas en `tests/monetary/fx.test.ts`). TypeScript y build estático OK. Páginas renderizadas en Edge headless e inspeccionadas.
 
 ## Actualización programada
 - **Incidente BCRA 2026-11-20/24 (corregido el 24/11):** `monetary:refresh` falló todos los días desde el 20/11 (último dato BCRA: 17-19/11; la tarea terminó con código 4) por dos cambios de la API v4 en el catálogo `/monetarias`:

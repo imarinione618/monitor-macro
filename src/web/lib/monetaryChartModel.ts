@@ -18,11 +18,11 @@ export interface MonetaryChartModel {
 export const SECTOR_LABELS = { private: 'Sector privado', public: 'Sector público', total: 'Total', bcra: 'BCRA', other: 'Otra cobertura' };
 export const TRANSFORM_LABELS = { level: 'Nivel', pct_mom: 'Variación mensual (%)', pct_yoy: 'Variación interanual (%)', absolute_mom: 'Cambio mensual de saldo', change_pp: 'Cambio en puntos porcentuales', change_bp: 'Cambio en puntos básicos', base100: 'Índice base 100' };
 
-/** Fuente según proveedores presentes: BCRA, A3 Mercados o ambos. */
+/** Fuente según proveedores presentes: BCRA, A3 Mercados y ArgentinaDatos (los cálculos propios declaran los de sus componentes). */
 export function monetarySourceLabel(series: Pick<MonetarySeries, 'def'>[]): string {
-  const a3 = series.some(s => s.def.provider === 'A3');
-  const bcra = series.some(s => (s.def.provider ?? 'BCRA') === 'BCRA');
-  return `Fuente: one618 en base a ${[bcra ? 'BCRA' : '', a3 ? 'A3 Mercados' : ''].filter(Boolean).join(' y ')}`;
+  const providers = new Set(series.flatMap(s => s.def.sourceProviders ?? [s.def.provider ?? 'BCRA']));
+  const names = ([['BCRA', 'BCRA'], ['A3', 'A3 Mercados'], ['ArgentinaDatos', 'ArgentinaDatos']] as const).filter(([key]) => providers.has(key)).map(([, label]) => label);
+  return `Fuente: one618 en base a ${names.length > 1 ? `${names.slice(0, -1).join(', ')} y ${names.at(-1)}` : names[0] ?? 'BCRA'}`;
 }
 
 export function monetaryDate(period: string): string {
@@ -41,9 +41,11 @@ export function buildMonetaryChartModel(series: MonetarySeries[], options: Monet
   }
   const unit = options.transform === 'base100' ? 'Índice base 100' : options.transform === 'change_pp' ? 'Puntos porcentuales' : options.transform === 'change_bp' ? 'Puntos básicos' : options.transform.startsWith('pct_') ? '%' : series[0]?.def.unit ?? '';
   const currencies = [...new Set(series.map(s => s.def.currency).filter(Boolean))].join(', ');
-  const sectors = [...new Set(series.map(s => SECTOR_LABELS[s.def.sector]))].join(', ');
+  // Tipo de cambio (fx): sin sector ni «valores nominales» (no son saldos).
+  const fx = series.length > 0 && series.every(s => s.def.group === 'fx');
+  const sectors = fx ? '' : [...new Set(series.map(s => SECTOR_LABELS[s.def.sector]))].join(', ');
   const base = options.basePeriod ?? ipc.filter(p => p.value !== null).at(-1)?.period;
-  const price = options.valueMode === 'real' ? `Pesos constantes de ${base ? monetaryDate(base) : 'mes sin IPC'}` : series.some(s => s.def.kind === 'stock') && unit !== '%' ? 'Valores nominales' : '';
+  const price = options.valueMode === 'real' ? `Pesos constantes de ${base ? monetaryDate(base) : 'mes sin IPC'}` : !fx && series.some(s => s.def.kind === 'stock') && unit !== '%' ? 'Valores nominales' : '';
   const ratio = series.some(s => s.def.category === 'ratio');
   const frequency = options.frequency === 'D' ? 'Diaria' : options.monthlyMode === 'close' ? ratio ? 'Ratio al cierre mensual común' : 'Cierre mensual' : ratio ? 'Promedio de ratios diarios' : 'Promedio mensual';
   const range = periods.length ? `${monetaryDate(periods[0]!)}–${monetaryDate(periods.at(-1)!)}` : 'Sin observaciones';

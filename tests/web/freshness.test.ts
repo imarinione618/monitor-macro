@@ -39,6 +39,8 @@ describe('frescura por fuente', () => {
       series: {
         'monetario.bcra.7': { count: 1, firstDate: null, lastDate: null, retrievedAt: NEW, stale: false },
         'monetario.a3.caucion': { count: 1, firstDate: null, lastDate: null, retrievedAt: OLD, stale: true },
+        'monetario.bcra.itcrm': { count: 1, firstDate: null, lastDate: null, retrievedAt: NEW, stale: false },
+        'monetario.ad.ccl': { count: 1, firstDate: null, lastDate: null, retrievedAt: NEW, stale: false },
       },
     });
     write(path.join(root, 'fuel'), {
@@ -54,6 +56,8 @@ describe('frescura por fuente', () => {
     expect(by.indec!.failed).toHaveLength(requiredDatasets().length);
     expect(by.bcra).toMatchObject({ ok: true, updatedAt: NEW });
     expect(by.a3).toMatchObject({ ok: false, updatedAt: OLD, failed: ['monetario.a3.caucion'] });
+    expect(by.bcra!.total).toBe(2); // el ITCRM (planilla) cuenta como BCRA
+    expect(by.argentinadatos).toMatchObject({ ok: true, updatedAt: NEW, label: 'ArgentinaDatos' });
     expect(by.energia).toMatchObject({ ok: true, updatedAt: NEW });
   });
 

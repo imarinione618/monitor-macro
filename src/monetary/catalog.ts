@@ -1962,7 +1962,30 @@ export const MONETARY_CATALOG: MonetaryDef[] = [
     "firstDate": "1940-06-30",
     "lastDate": "2026-08-31",
     "monthlyConvention": "close"
-  }
+  },
+  // Sección Cambiario (grupo fx). Verificado contra la API BCRA v4.0 el 2026-12-09.
+  {
+    id: 'monetario.bcra.5',
+    bcraId: 5,
+    name: 'Tipo de cambio mayorista de referencia',
+    shortName: 'A3500 (mayorista)',
+    group: 'fx',
+    category: 'tc_nominal',
+    currency: null,
+    sector: 'other',
+    unit: 'ARS por USD',
+    scale: 1,
+    originalUnit: 'Pesos argentinos por dólar estadounidense',
+    rawScale: 1,
+    kind: 'stock',
+    frequency: 'D',
+    convention: 'Pesos por dólar; valor diario de referencia (Comunicación A 3500)',
+    coverage: 'Mercado libre de cambios, segmento mayorista',
+    sourceUrl: 'https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/5',
+    methodology: 'Tipo de cambio de referencia que publica el BCRA según la Comunicación A 3500, representativo del segmento mayorista del mercado de cambios. Solo días hábiles.',
+    firstDate: '2002-03-04',
+    lastDate: '2026-12-04',
+  },
 ];
 
 export const MONETARY_BY_ID = new Map(MONETARY_CATALOG.map(def => [def.id, def]));

@@ -78,7 +78,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         </main>
         <footer className="site-footer wrap">
           <p>
-            Fuentes: INDEC — Catálogo API-INDEC; BCRA — Estadísticas monetarias API v4. Período de referencia ≠ fecha de publicación ≠ fecha de consulta. Las transformaciones (variaciones, acumulados,
+            Fuentes: INDEC — Catálogo API-INDEC; BCRA — Estadísticas monetarias API v4 e ITCRM; ArgentinaDatos — dólar contado con liquidación. Período de referencia ≠ fecha de publicación ≠ fecha de consulta. Las transformaciones (variaciones, acumulados,
             bases) son cálculos propios sobre los valores oficiales.
           </p>
         </footer>

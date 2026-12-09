@@ -1,13 +1,16 @@
 /** Contratos BCRA separados del registro INDEC y de las sincronizaciones Sheets. */
 export interface MonetaryDef {
   id: string;
-  /** ID de la API BCRA. 0 = cálculo propio; -1 = serie de otra fuente (ver `provider`). */
+  /** ID de la API BCRA. 0 = cálculo propio; -1 = serie de otra fuente o archivo (ver `provider`). */
   bcraId: number;
   /** Proveedor de la serie. Ausente = BCRA. */
-  provider?: 'BCRA' | 'A3';
+  provider?: 'BCRA' | 'A3' | 'ArgentinaDatos';
+  /** Cálculos propios: proveedores de sus componentes (para la línea de fuente). */
+  sourceProviders?: NonNullable<MonetaryDef['provider']>[];
   name: string;
   shortName: string;
-  group: 'passive_rates' | 'active_rates' | 'policy_rates' | 'market_rates' | 'deposits' | 'loans' | 'base' | 'instruments' | 'aggregates';
+  /** `fx` = tipo de cambio (sección Cambiario); no se muestra en Monetario. */
+  group: 'passive_rates' | 'active_rates' | 'policy_rates' | 'market_rates' | 'deposits' | 'loans' | 'base' | 'instruments' | 'aggregates' | 'fx';
   category: string;
   currency: 'ARS' | 'USD' | null;
   sector: 'private' | 'public' | 'total' | 'bcra' | 'other';
