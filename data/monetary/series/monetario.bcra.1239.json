@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1239",
   "methodology": "Medios de pago, comprende circulante en poder del público más depósitos a la vista en pesos del sector privado no financiero. Se calcula como la suma entre billetes y monedas en poder del público, cheques cancelatorios en pesos y cuentas corrientes y cajas de ahorros en pesos del sector privado no financiero. En 2003 y 2004 también incluye cuasimonedas.",
   "firstDate": "2017-01-02",
-  "lastDate": "2026-12-02"
+  "lastDate": "2026-12-03"
  },
  "observations": [
   {
@@ -9628,7 +9628,7 @@
   },
   {
    "date": "2026-11-24",
-   "value": 81938948
+   "value": 81938210
   },
   {
    "date": "2026-11-25",
@@ -9636,11 +9636,11 @@
   },
   {
    "date": "2026-11-26",
-   "value": 82762601
+   "value": 82763846
   },
   {
    "date": "2026-11-27",
-   "value": 85345956
+   "value": 85335872
   },
   {
    "date": "2026-11-30",
@@ -9648,13 +9648,17 @@
   },
   {
    "date": "2026-12-01",
-   "value": 87897406
+   "value": 87910359
   },
   {
    "date": "2026-12-02",
-   "value": 87859180
+   "value": 87890273
+  },
+  {
+   "date": "2026-12-03",
+   "value": 88128397
   }
  ],
- "retrievedAt": "2026-12-09T15:01:04.774Z",
+ "retrievedAt": "2026-12-10T15:01:26.282Z",
  "stale": false
 }

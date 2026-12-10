@@ -228,14 +228,18 @@
   {
    "period": "2026-10",
    "value": 2669.52
+  },
+  {
+   "period": "2026-11",
+   "value": 2717.15
   }
  ],
  "meta": {
   "firstPeriod": "2022-02",
-  "lastPeriod": "2026-10",
-  "retrievedAt": "2026-12-09T15:00:59.259Z",
-  "runId": "20261209T150011Z-bba9",
-  "query": "https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/09/IPCBA_base_2021100-Nivel_general_empalme.xlsx",
+  "lastPeriod": "2026-11",
+  "retrievedAt": "2026-12-10T15:01:20.032Z",
+  "runId": "20261210T150025Z-9110",
+  "query": "https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/10/IPCBA_base_2021100-Nivel_general_empalme.xlsx",
   "publishedAt": null,
   "stale": false
  }

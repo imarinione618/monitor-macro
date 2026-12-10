@@ -387,7 +387,7 @@
   },
   {
    "period": "2025-01",
-   "value": 133.03709044244852
+   "value": 133.0438351475898
   },
   {
    "period": "2025-02",
@@ -435,19 +435,19 @@
   },
   {
    "period": "2026-01",
-   "value": 140.67954206427515
+   "value": 140.6869844975345
   },
   {
    "period": "2026-02",
-   "value": 129.4842686971785
+   "value": 129.48430264137198
   },
   {
    "period": "2026-03",
-   "value": 147.00208681768694
+   "value": 147.0021900129905
   },
   {
    "period": "2026-04",
-   "value": 142.90693486317517
+   "value": 142.90697005859624
   },
   {
    "period": "2026-05",
@@ -455,26 +455,30 @@
   },
   {
    "period": "2026-06",
-   "value": 149.0491233410349
+   "value": 149.01437479827572
   },
   {
    "period": "2026-07",
-   "value": 146.35353542440873
+   "value": 145.96803086223403
   },
   {
    "period": "2026-08",
-   "value": 149.5546206227392
+   "value": 149.40103448115943
   },
   {
    "period": "2026-09",
-   "value": 146.16982490802445
+   "value": 145.85886070938514
+  },
+  {
+   "period": "2026-10",
+   "value": 153.49756689661135
   }
  ],
  "meta": {
   "firstPeriod": "2017-01",
-  "lastPeriod": "2026-09",
-  "retrievedAt": "2026-12-09T15:00:20.332Z",
-  "runId": "20261209T150011Z-bba9",
+  "lastPeriod": "2026-10",
+  "retrievedAt": "2026-12-10T15:00:34.511Z",
+  "runId": "20261210T150025Z-9110",
   "dataset": "ipi_minero",
   "query": "https://api.indec.gob.ar/v1/ipi_minero?tipo_de_indicador=eq.%C3%8Dndice&order=periodo%2Canio%2Cmes%2Cindicador%2Ccuadro_web%2Ccodigo_ClaNAE_2010%2Ccodigo_CPC_2_1%2Cserie%2Cdescripcion%2Ctipo_de_indicador%2Cunidad_de_medida",
   "publishedAt": null,

@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/156",
   "methodology": "Stock de LEBAC en valor nominal, stock de LEGAR y LEMIN expresado en pesos según el Tipo de Cambio de Referencia)",
   "firstDate": "2003-01-02",
-  "lastDate": "2026-12-03",
+  "lastDate": "2026-12-04",
   "eligibleInstrument": false,
   "balanceSide": "liability",
   "issuer": "BCRA",
@@ -23475,8 +23475,12 @@
   {
    "date": "2026-12-03",
    "value": 223433.3476
+  },
+  {
+   "date": "2026-12-04",
+   "value": 222123.1421
   }
  ],
- "retrievedAt": "2026-12-09T15:01:04.774Z",
+ "retrievedAt": "2026-12-10T15:01:26.282Z",
  "stale": false
 }

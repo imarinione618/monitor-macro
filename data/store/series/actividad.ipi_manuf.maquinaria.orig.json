@@ -507,22 +507,26 @@
   },
   {
    "period": "2026-07",
-   "value": 114.98419227777336
+   "value": 115.05502810529052
   },
   {
    "period": "2026-08",
-   "value": 111.44171673293748
+   "value": 111.9019423889671
   },
   {
    "period": "2026-09",
-   "value": 120.37952884189741
+   "value": 121.87978668200226
+  },
+  {
+   "period": "2026-10",
+   "value": 113.82245466550066
   }
  ],
  "meta": {
   "firstPeriod": "2016-01",
-  "lastPeriod": "2026-09",
-  "retrievedAt": "2026-12-09T15:00:14.680Z",
-  "runId": "20261209T150011Z-bba9",
+  "lastPeriod": "2026-10",
+  "retrievedAt": "2026-12-10T15:00:29.549Z",
+  "runId": "20261210T150025Z-9110",
   "dataset": "ipi_manufacturero",
   "query": "https://api.indec.gob.ar/v1/ipi_manufacturero?tipo_de_indicador=eq.%C3%8Dndice&order=periodo%2Cindicador%2Ccuadro_web%2Ccodigo_CLaNAE_2004%2Cdescripcion%2Cserie%2Ctipo_de_indicador",
   "publishedAt": null,

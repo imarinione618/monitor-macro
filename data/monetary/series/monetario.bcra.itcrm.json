@@ -22,7 +22,7 @@
   "firstDate": "1997-01-01",
   "lastDate": "2026-10-16",
   "regimeNotes": [
-   "ITCRM: datos provisorios. En los meses sin IPC publicado el BCRA usa la inflación esperada del REM, por eso los últimos valores se revisan."
+   "Datos provisorios. En los meses sin IPC publicado el BCRA usa la inflación esperada del REM, por eso los últimos valores se revisan."
   ]
  },
  "observations": [
@@ -43551,6 +43551,6 @@
    "value": 85.42167258639056
   }
  ],
- "retrievedAt": "2026-12-09T18:34:15.439Z",
+ "retrievedAt": "2026-12-10T15:01:37.200Z",
  "stale": false
 }
