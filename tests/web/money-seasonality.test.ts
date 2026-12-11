@@ -43,9 +43,9 @@ describe('estacionalidad de la demanda de dinero', () => {
     expect(csv.startsWith('﻿mes;Promedio 2026 (%)')).toBe(true);
     expect(csv).toContain('Ene;26,01;1;2026;26,01');
     expect(csv).toContain('Dic;;0;;');
-    const svg = renderSvgString(exportSeasonalityOption({ model: m, avgLabel: 'Promedio 2026', exportMeta: { title: 'Estacionalidad', subtitle: 'Var. % mensual real', source: 'Fuente: one618 en base a BCRA e INDEC.' } }));
+    const svg = renderSvgString(exportSeasonalityOption({ model: m, avgLabel: 'Promedio 2026', exportMeta: { title: 'Estacionalidad', subtitle: 'Var. % mensual real', source: 'Fuente: Consultatio Asset Management en base a BCRA e INDEC.' } }));
     expect(svg).toContain('Estacionalidad');
-    expect(svg).toContain('Fuente: one618 en base a BCRA e INDEC.');
+    expect(svg).toContain('Fuente: Consultatio Asset Management en base a BCRA e INDEC.');
   });
 
   it('variación real = (1 + nominal) / (1 + inflación) − 1 y excluye el mes parcial', () => {

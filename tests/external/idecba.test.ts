@@ -43,7 +43,7 @@ function assertWellFormed(series: Observation[]) {
 describe('utilidades', () => {
   it('constantes de fuente', () => {
     expect(IDECBA_SOURCE_LABEL).toBe('IDECBA (Instituto de Estadística y Censos de la Ciudad de Buenos Aires)');
-    expect(IDECBA_CHART_SOURCE).toBe('Fuente: one618 en base a IDECBA.');
+    expect(IDECBA_CHART_SOURCE).toBe('Fuente: Consultatio Asset Management en base a IDECBA.');
   });
 
   it('meses en español', () => {

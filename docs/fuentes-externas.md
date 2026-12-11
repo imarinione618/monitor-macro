@@ -61,4 +61,4 @@ _Incorporado el 2026-11-06. Todo lo de este documento es **solo dashboard**: nad
 
 ## Formato de fuente de todos los gráficos
 
-`Fuente: one618 en base a <organismos>.` (p. ej. «INDEC», «Secretaría de Hacienda y INDEC», «BCRA y A3 Mercados»). Implementación: `sourceLineFor` en `src/web/lib/meta.ts`.
+`Fuente: Consultatio Asset Management en base a <organismos>.` (p. ej. «INDEC», «Secretaría de Hacienda y INDEC», «BCRA y A3 Mercados»). Implementación: `SOURCE_PREFIX` en `src/core/source.ts` y `sourceLineFor` en `src/web/lib/meta.ts`.

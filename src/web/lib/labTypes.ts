@@ -11,7 +11,7 @@ export interface LabSeriesMeta {
   unit: string;
   frequency: LabFrequency;
   nature: LabNature;
-  /** Organismo para «Fuente: one618 en base a …». */
+  /** Organismo para «Fuente: Consultatio Asset Management en base a …». */
   org: string;
   start: string | null;
   end: string | null;

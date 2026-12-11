@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { formatPeriodLong } from '@/core/periods';
+import { SOURCE_PREFIX } from '@/core/source';
 import { SERIES } from '@/core/registry';
 import { ChartPanel } from '@/web/components/ChartPanel';
 import { PageIntro } from '@/web/components/PageIntro';
@@ -133,7 +134,7 @@ export default function BalanceCambiarioPage() {
         </div>
         <p className="muted small">
           Datos consultados el {formatDateTimeAR(resumen[0]?.retrievedAt)}. Cuenta corriente + cuenta capital y financiera + concepto no informado = variación de
-          reservas por transacciones. Acumulados y sumas móviles: cálculo propio; nulos si falta algún mes del tramo. Fuente: one618 en base a BCRA.
+          reservas por transacciones. Acumulados y sumas móviles: cálculo propio; nulos si falta algún mes del tramo. {SOURCE_PREFIX} BCRA.
         </p>
       </section>
 

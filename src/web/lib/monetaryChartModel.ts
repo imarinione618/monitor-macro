@@ -1,3 +1,4 @@
+import { SOURCE_PREFIX } from '@/core/source';
 import { prepareComposition, prepareSeries } from '@/monetary/analytics';
 import type { MonetarySeries } from '@/monetary/types';
 import { CSV_BOM, CSV_SEP, csvNumber } from './csv';
@@ -22,7 +23,7 @@ export const TRANSFORM_LABELS = { level: 'Nivel', pct_mom: 'Variación mensual (
 export function monetarySourceLabel(series: Pick<MonetarySeries, 'def'>[]): string {
   const providers = new Set(series.flatMap(s => s.def.sourceProviders ?? [s.def.provider ?? 'BCRA']));
   const names = ([['BCRA', 'BCRA'], ['A3', 'A3 Mercados'], ['ArgentinaDatos', 'ArgentinaDatos']] as const).filter(([key]) => providers.has(key)).map(([, label]) => label);
-  return `Fuente: one618 en base a ${names.length > 1 ? `${names.slice(0, -1).join(', ')} y ${names.at(-1)}` : names[0] ?? 'BCRA'}`;
+  return `${SOURCE_PREFIX} ${names.length > 1 ? `${names.slice(0, -1).join(', ')} y ${names.at(-1)}` : names[0] ?? 'BCRA'}`;
 }
 
 export function monetaryDate(period: string): string {

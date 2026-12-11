@@ -2,6 +2,7 @@
  * Textos de fuente, notas y avisos que acompañan a cada gráfico (pantalla y exportación).
  */
 import { formatPeriodShort } from '@/core/periods';
+import { SOURCE_PREFIX } from '@/core/source';
 import type { TransformId } from '@/core/types';
 import { formatDateTimeAR } from './format';
 import type { ClientSeries, SourceRef } from './types';
@@ -24,9 +25,9 @@ export function joinOrgs(orgs: string[]): string {
   return u.length <= 1 ? (u[0] ?? '') : `${u.slice(0, -1).join(', ')} y ${u.at(-1)}`;
 }
 
-/** Formato único de fuente de los gráficos: «Fuente: one618 en base a <organismos>.» */
+/** Formato único de fuente de los gráficos: «<SOURCE_PREFIX> <organismos>.» (ver src/core/source.ts) */
 export function sourceLineFor(orgs: string[]): string {
-  return `Fuente: one618 en base a ${joinOrgs(orgs) || 'datos oficiales'}.`;
+  return `${SOURCE_PREFIX} ${joinOrgs(orgs) || 'datos oficiales'}.`;
 }
 
 export function buildSourceLine(series: ClientSeries[], _transform?: TransformId, extraOrgs: string[] = []): string {

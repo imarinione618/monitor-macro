@@ -8,7 +8,7 @@ import type { Observation, Period, SeriesDef } from '@/core/types';
 export interface SourceRef {
   /** Título del dataset o archivo de origen. */
   title: string;
-  /** Organismo para la línea «Fuente: one618 en base a …» (p.ej. INDEC, Secretaría de Hacienda, IDECBA). */
+  /** Organismo para la línea «Fuente: Consultatio Asset Management en base a …» (p.ej. INDEC, Secretaría de Hacienda, IDECBA). */
   org: string;
   producer?: string;
   methodologyUrl?: string;

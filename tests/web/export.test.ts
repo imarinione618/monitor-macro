@@ -73,7 +73,7 @@ describe('opciones de exportación', () => {
 
   it('nota, fuente (y aviso de datos sintéticos) al pie, en ese orden', () => {
     const foot = opt.graphic?.[0]?.style.text ?? '';
-    expect(foot.split('\n')).toEqual(['Nota: Desestacionalizada · sep-21 a ago-26.', 'Fuente: one618 en base a INDEC.', SYNTHETIC_WARNING]);
+    expect(foot.split('\n')).toEqual(['Nota: Desestacionalizada · sep-21 a ago-26.', 'Fuente: Consultatio Asset Management en base a INDEC.', SYNTHETIC_WARNING]);
   });
 
   it('la opción de pantalla no lleva título (lo pone el HTML) y sí tooltip', () => {
@@ -133,7 +133,7 @@ describe('opciones de exportación', () => {
     expect(svg).toMatch(/IPC — Nivel general por región/);
     expect(svg).toMatch(/Var\. % interanual/);
     expect(svg).toMatch(/Nota: Desestacionalizada/);
-    expect(svg).toMatch(/Fuente: one618 en base a INDEC/);
+    expect(svg).toMatch(/Fuente: Consultatio Asset Management en base a INDEC/);
     expect(svg).toMatch(/#ffffff|#fff\b|rgb\(255,\s*255,\s*255\)/i);
     expect(svg).toMatch(/IPC nacional/); // leyenda
     expectWellFormedAttributes(svg);
@@ -165,11 +165,11 @@ describe('opciones de exportación', () => {
     const snap = buildSnapshotModel(sectors, 'pct_yoy', null, 'actividad.emae.total.orig')!;
     const so = exportSnapshotOption({
       snap,
-      meta: { title: 'EMAE por sectores — último mes', subtitle: `${snap.transformLabel} · Unidad: ${snap.unit}`, source: 'Fuente: one618 en base a INDEC.' },
+      meta: { title: 'EMAE por sectores — último mes', subtitle: `${snap.transformLabel} · Unidad: ${snap.unit}`, source: 'Fuente: Consultatio Asset Management en base a INDEC.' },
     });
     const ssvg = renderSvgString(so);
     expect(ssvg).toMatch(/EMAE por sectores/);
-    expect(ssvg).toMatch(/Fuente: one618 en base a INDEC/);
+    expect(ssvg).toMatch(/Fuente: Consultatio Asset Management en base a INDEC/);
     expectWellFormedAttributes(svg);
     expectWellFormedAttributes(ssvg);
     const dir = process.env.EXPORT_SAMPLE_DIR;

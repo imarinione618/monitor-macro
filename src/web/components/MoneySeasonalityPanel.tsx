@@ -3,6 +3,7 @@
 import { useId, useMemo, useState } from 'react';
 import type { IpcPoint } from '@/monetary/analytics';
 import type { MonetarySeries } from '@/monetary/types';
+import { SOURCE_PREFIX } from '@/core/source';
 import { formatNumber } from '@/web/lib/format';
 import {
   buildSeasonality,
@@ -21,7 +22,7 @@ import { EChart, useChartTheme } from './EChart';
 interface Props { title: string; description?: string; allSeries: MonetarySeries[]; ipc: IpcPoint[]; asOf?: string }
 
 type Preset = '3' | '5' | '10' | 'all' | 'custom';
-const SOURCE = 'Fuente: one618 en base a BCRA e INDEC.';
+const SOURCE = `${SOURCE_PREFIX} BCRA e INDEC.`;
 
 /** Estacionalidad de la demanda de dinero: var. % mensual real promedio del M2 privado por mes calendario. */
 export function MoneySeasonalityPanel({ title, description, allSeries, ipc, asOf }: Props) {

@@ -15,6 +15,7 @@
  * Reglas: faltante = null (nunca 0), valores sin redondear, sin interpolar.
  * Solo servidor/CLI (usa `node:zlib` vía ./xlsx).
  */
+import { SOURCE_PREFIX } from '../core/source';
 import type { Observation, ObservationFlag } from '../core/types';
 import { cellRef, excelSerialToDate, readXlsx, type CellValue, type XlsxSheet, type XlsxWorkbook } from './xlsx';
 
@@ -62,7 +63,7 @@ export interface IdecbaFetchOptions {
 
 export const IDECBA_SOURCE_LABEL = 'IDECBA (Instituto de Estadística y Censos de la Ciudad de Buenos Aires)';
 /** Texto de fuente para gráficos (formato del proyecto). */
-export const IDECBA_CHART_SOURCE = 'Fuente: one618 en base a IDECBA.';
+export const IDECBA_CHART_SOURCE = `${SOURCE_PREFIX} IDECBA.`;
 
 export const IDECBA_SITE = 'https://www.estadisticaciudad.gob.ar';
 export const IDECBA_MEDIA_API = `${IDECBA_SITE}/eyc/wp-json/wp/v2/media`;

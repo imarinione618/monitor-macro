@@ -3,6 +3,7 @@
 import { useId, useMemo, useState } from 'react';
 import type { EChartsCoreOption } from 'echarts/core';
 import type { FuelProduct, FuelScope, FuelSeries } from '@/combustibles/types';
+import { SOURCE_PREFIX } from '@/core/source';
 import { FONT_FAMILY, noteLine } from '@/web/lib/chartOptions';
 import {
   EXPORT_AXIS_NAME_H, EXPORT_FONT, EXPORT_FONT_FAMILY, EXPORT_LEGEND_H, EXPORT_LEGEND_OVERRIDES, EXPORT_MARKS, EXPORT_PAD,
@@ -22,7 +23,7 @@ const PRODUCTS: { value: FuelProduct; label: string }[] = [
 type Kind = 'surtidor' | 'eess';
 type Measure = 'level' | 'pct_yoy';
 type Range = '1y' | '3y' | 'all' | 'custom';
-const SOURCE = 'Fuente: one618 en base a Secretaría de Energía.';
+const SOURCE = `${SOURCE_PREFIX} Secretaría de Energía.`;
 /** Período (AAAA-MM-DD o AAAA-MM) → valor de <input type="date">. */
 const toIso = (p: string | undefined) => (!p ? '' : p.length === 7 ? `${p}-01` : p);
 const toTime = (d: string) => Date.UTC(Number(d.slice(0, 4)), Number(d.slice(5, 7)) - 1, Number(d.length > 7 ? d.slice(8, 10) : 1));

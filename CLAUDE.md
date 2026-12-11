@@ -61,4 +61,4 @@ BCRA (API v4 + planilla ITCRM) + A3 caución + ArgentinaDatos CCL ─▶ src/mon
 - Tipo de cambio (A3500, ITCRM, CCL, brecha, TCRM a precios de hoy; desfase de ArgentinaDatos): `docs/cambiario-tipo-de-cambio.md`.
 - Agregar una serie: `docs/agregar-serie.md`. Fuentes externas, Fiscal, agregados/PIB y Laboratorio: `docs/fuentes-externas.md`.
 - **Google Sheets solo recibe series de la API INDEC** (y derivadas de ellas). Todo lo demás es exclusivo del dashboard.
-- Fuente de gráficos: «Fuente: one618 en base a <organismos>.» (`sourceLineFor`).
+- Fuente de gráficos: «Fuente: Consultatio Asset Management en base a <organismos>.» (`SOURCE_PREFIX` en `src/core/source.ts`, `sourceLineFor`).

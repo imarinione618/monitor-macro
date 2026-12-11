@@ -30,7 +30,7 @@ describe('incidencias del IPC por división', () => {
     expect(at(out[1]!, '2026-02')).toBeLessThan(0);
     expect(out[0]!.observations[0]!.value).toBeNull();
     expect(out.every((s) => s.def.unit === 'p.p.' && s.def.measure === 'incidence')).toBe(true);
-    expect(buildSourceLine(out, 'level')).toBe('Fuente: one618 en base a INDEC.');
+    expect(buildSourceLine(out, 'level')).toBe('Fuente: Consultatio Asset Management en base a INDEC.');
   });
 
   it('cascada: divisiones de mayor a menor, cada una parte del acumulado previo y cierra en la inflación del mes', () => {
@@ -54,7 +54,7 @@ describe('incidencias del IPC por división', () => {
     expect(last.value!).toBeCloseTo(cum, 10);
     const csv = waterfallCsv(model);
     expect(csv).toContain('Inflación del mes;2026-02;');
-    const svg = renderSvgString(exportWaterfallOption({ model, exportMeta: { title: 'Incidencia', subtitle: 'p.p.', source: 'Fuente: one618 en base a INDEC.' } }));
+    const svg = renderSvgString(exportWaterfallOption({ model, exportMeta: { title: 'Incidencia', subtitle: 'p.p.', source: 'Fuente: Consultatio Asset Management en base a INDEC.' } }));
     expect(svg).toContain('Inflación del mes');
   });
 

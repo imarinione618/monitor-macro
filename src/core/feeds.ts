@@ -18,7 +18,7 @@ export interface FeedConfig {
   title: string;
   /** Organismo productor del dato. */
   producer: string;
-  /** Texto para «Fuente: one618 en base a …». */
+  /** Texto para «Fuente: Consultatio Asset Management en base a …». */
   sourceLabel: string;
   frequency: Frequency;
   /** URL del archivo (sspm_csv) o página de referencia. */

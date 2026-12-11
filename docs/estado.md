@@ -53,7 +53,7 @@ Publicación inicial completada el 2026-11-04:
 - **Fiscal (sección nueva):** IMIG base caja, partidas y subtotales, nominal y a precios de hoy (IPC nacional); var. i.a. nominal y real por partida; resultados como diferencia i.a. en niveles reales. Identidades contables exactas en 129 meses; sep-2026 coincide con lo publicado.
 - **Monetario:** BM, M1, M2 y M3 como % del PIB corriente (promedio trimestral ÷ PIB anual móvil) con línea punteada estimada para los trimestres posteriores al último PIB (hoy 2026-T3 completo y 2026-T4 en curso).
 - **Laboratorio (pestaña nueva):** 409 variables (sin combustibles), conversión de frecuencia, deflactado por IPC, transformaciones, escalas, dos ejes, ratios y exportación.
-- **Fuente de todos los gráficos:** «Fuente: one618 en base a …».
+- **Fuente de todos los gráficos:** «Fuente: Consultatio Asset Management en base a …» (desde el 2026-12-11; antes, «one618 en base a»). Se define en `src/core/source.ts`.
 - **Actualización diaria:** `data:refresh` incluye las fuentes externas; se agregó `combustibles:refresh` a la tarea de Windows (`scripts/update.ps1`, código de salida 5 si falla), a `scripts/update.mjs`, al workflow opcional y al disparador de Pages (`data/combustibles/**`).
 - Publicado (commit `12dc979`) y verificado en el sitio el 2026-11-06: las 7 rutas y los JSON del Laboratorio responden 200. El primer deploy cortó por timeout de Pages (`syncing_files`); un run manual nuevo desplegó bien. Ver [despliegue §4](despliegue.md#4-dashboard-publicado-github-pages).
 - Validación: 1274 pruebas aprobadas, TypeScript y build estático con subruta OK; exportaciones de los gráficos nuevos inspeccionadas visualmente. Sitio comprimido ≈13 MB (la página Monetario ya pesaba ~25 MB de HTML antes de estos cambios).
