@@ -580,14 +580,18 @@
   },
   {
    "period": "2026-09",
-   "value": 154.962488504314,
+   "value": 154.962488504314
+  },
+  {
+   "period": "2026-10",
+   "value": 159.74148212203522,
    "flags": [
     "provisorio"
    ]
   },
   {
-   "period": "2026-10",
-   "value": 159.9587091046589,
+   "period": "2026-11",
+   "value": 160.2303073746983,
    "flags": [
     "provisorio"
    ]
@@ -595,10 +599,10 @@
  ],
  "meta": {
   "firstPeriod": "2015-03",
-  "lastPeriod": "2026-10",
-  "retrievedAt": "2026-12-10T15:01:20.414Z",
-  "runId": "20261210T150025Z-9110",
-  "query": "https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/09/EE_indice_actividad_restaurante.xlsx",
+  "lastPeriod": "2026-11",
+  "retrievedAt": "2026-12-11T15:00:54.662Z",
+  "runId": "20261211T150008Z-7e7a",
+  "query": "https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/10/EE_indice_actividad_restaurante.xlsx",
   "publishedAt": null,
   "stale": false
  }

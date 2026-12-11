@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/94",
   "methodology": "Depósitos de efectivo constituidos bajo la forma de cuenta corriente bancaria.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-02"
+  "lastDate": "2026-12-03"
  },
  "observations": [
   {
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 22143978
+   "value": 22143718
   },
   {
    "date": "2026-11-02",
@@ -23448,7 +23448,7 @@
   },
   {
    "date": "2026-11-25",
-   "value": 23386220
+   "value": 23385190
   },
   {
    "date": "2026-11-26",
@@ -23456,21 +23456,25 @@
   },
   {
    "date": "2026-11-27",
-   "value": 22998950
+   "value": 22988266
   },
   {
    "date": "2026-11-30",
-   "value": 24185089
+   "value": 24182733
   },
   {
    "date": "2026-12-01",
-   "value": 23208127
+   "value": 23195753
   },
   {
    "date": "2026-12-02",
-   "value": 22819698
+   "value": 22809245
+  },
+  {
+   "date": "2026-12-03",
+   "value": 23186724
   }
  ],
- "retrievedAt": "2026-12-10T15:01:26.282Z",
+ "retrievedAt": "2026-12-11T15:00:57.681Z",
  "stale": false
 }

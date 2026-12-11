@@ -6984,3 +6984,4 @@
 {"seriesId":"actividad.ipi_minero.total.tc","period":"2026-07","oldValue":145.825812794189,"newValue":146.081360226187,"detectedAt":"2026-12-10T15:00:34.511Z","runId":"20261210T150025Z-9110","kind":"revised"}
 {"seriesId":"actividad.ipi_minero.total.tc","period":"2026-08","oldValue":146.004426801092,"newValue":146.559744951397,"detectedAt":"2026-12-10T15:00:34.511Z","runId":"20261210T150025Z-9110","kind":"revised"}
 {"seriesId":"actividad.ipi_minero.total.tc","period":"2026-09","oldValue":146.05685404202,"newValue":147.079472134505,"detectedAt":"2026-12-10T15:00:34.511Z","runId":"20261210T150025Z-9110","kind":"revised"}
+{"seriesId":"actividad.caba.restaurantes","period":"2026-10","oldValue":159.9587091046589,"newValue":159.74148212203522,"detectedAt":"2026-12-11T15:00:54.662Z","runId":"20261211T150008Z-7e7a","kind":"revised"}

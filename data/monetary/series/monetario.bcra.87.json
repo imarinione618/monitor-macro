@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/87",
   "methodology": "Plazo fijo totales + Inversiones a plazo constante + Inv. con opción de cancelación anticipada + Inv. con renovación por plazo determinado -Depositos CEDROS- Plazo fijo con clausula Cer (UVA)- Inv. UVA con opción de cancelación anticipada UVA sector público - Inv.UVA con opción de canc anticipada Sector privado",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-02"
+  "lastDate": "2026-12-03"
  },
  "observations": [
   {
@@ -22260,91 +22260,91 @@
   },
   {
    "date": "2025-08-29",
-   "value": 65357459.102
+   "value": 65357400.129
   },
   {
    "date": "2025-09-01",
-   "value": 65065472.945
+   "value": 65065413.972
   },
   {
    "date": "2025-09-02",
-   "value": 65380681.832
+   "value": 65380622.859
   },
   {
    "date": "2025-09-03",
-   "value": 65760756.398
+   "value": 65760697.425
   },
   {
    "date": "2025-09-04",
-   "value": 66068721.987
+   "value": 66068663.014
   },
   {
    "date": "2025-09-05",
-   "value": 66488390.732
+   "value": 66488331.759
   },
   {
    "date": "2025-09-08",
-   "value": 65759760.637
+   "value": 65759701.664
   },
   {
    "date": "2025-09-09",
-   "value": 66265241.788
+   "value": 66265182.815
   },
   {
    "date": "2025-09-10",
-   "value": 66162324.998
+   "value": 66162266.025
   },
   {
    "date": "2025-09-11",
-   "value": 66460118.148
+   "value": 66460059.175
   },
   {
    "date": "2025-09-12",
-   "value": 68203855.381
+   "value": 68203796.408
   },
   {
    "date": "2025-09-15",
-   "value": 68334086.527
+   "value": 68334027.554
   },
   {
    "date": "2025-09-16",
-   "value": 69049671.316
+   "value": 69049612.343
   },
   {
    "date": "2025-09-17",
-   "value": 68922596.281
+   "value": 68922537.308
   },
   {
    "date": "2025-09-18",
-   "value": 68624613.979
+   "value": 68624555.006
   },
   {
    "date": "2025-09-19",
-   "value": 68589790.001
+   "value": 68589731.028
   },
   {
    "date": "2025-09-22",
-   "value": 67614441.451
+   "value": 67614382.478
   },
   {
    "date": "2025-09-23",
-   "value": 67832153.009
+   "value": 67832094.036
   },
   {
    "date": "2025-09-24",
-   "value": 68204089.01
+   "value": 68204030.037
   },
   {
    "date": "2025-09-25",
-   "value": 68766424.329
+   "value": 68766365.356
   },
   {
    "date": "2025-09-26",
-   "value": 69464942.303
+   "value": 69464883.33
   },
   {
    "date": "2025-09-29",
-   "value": 68369329.113
+   "value": 68369270.14
   },
   {
    "date": "2025-09-30",
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 96454519.284
+   "value": 96468519.284
   },
   {
    "date": "2026-11-02",
@@ -23448,7 +23448,7 @@
   },
   {
    "date": "2026-11-25",
-   "value": 97487405.085
+   "value": 97486977.085
   },
   {
    "date": "2026-11-26",
@@ -23460,7 +23460,7 @@
   },
   {
    "date": "2026-11-30",
-   "value": 96130798.805
+   "value": 96181448.805
   },
   {
    "date": "2026-12-01",
@@ -23468,9 +23468,13 @@
   },
   {
    "date": "2026-12-02",
-   "value": 96758226.293
+   "value": 96662722.293
+  },
+  {
+   "date": "2026-12-03",
+   "value": 97165499.015
   }
  ],
- "retrievedAt": "2026-12-10T15:01:26.282Z",
+ "retrievedAt": "2026-12-11T15:00:57.681Z",
  "stale": false
 }

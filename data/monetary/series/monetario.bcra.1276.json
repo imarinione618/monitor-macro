@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1276",
   "methodology": "Préstamos de efectivo comprendidos en las definiciones de las cuentas: adelantos en cuenta corriente, otros adelantos, documentos a sola firma, documentos descontados, documentos comprados, hipotecarios, prendarios, personales, o a titulares del sistema de tarjetas de crédito, créditos documentarios y otros préstamos.  Las operaciones corresponden a moneda local, asociadas a cuentas SISCEN N°:  44 a 54. Para conocer la correspondencia conceptual entre las cuentas del sistema SISCEN y las definidas en el plan de cuentas mínimo vigente, se recomiendo consultar la tabla SISCEN-T0010 CORRESPONDENCIA DE CUENTAS, disponible en http://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Tabt0010.xlsla página web del BCRA",
   "firstDate": "1996-04-01",
-  "lastDate": "2026-12-03",
+  "lastDate": "2026-12-04",
   "regimeNotes": [
    "Cobertura distinta de los préstamos privados netos de intereses documentados del Informe Monetario Diario; no sumar ni formar ratios cruzados sin conciliación."
   ]
@@ -30167,7 +30167,7 @@
   },
   {
    "date": "2026-11-18",
-   "value": 116120482
+   "value": 116118913
   },
   {
    "date": "2026-11-19",
@@ -30183,33 +30183,37 @@
   },
   {
    "date": "2026-11-25",
-   "value": 118040957
+   "value": 118040953
   },
   {
    "date": "2026-11-26",
-   "value": 118646506
+   "value": 118646586
   },
   {
    "date": "2026-11-27",
-   "value": 119392853
+   "value": 119390675
   },
   {
    "date": "2026-11-30",
-   "value": 119991306
+   "value": 120232774
   },
   {
    "date": "2026-12-01",
-   "value": 120333830
+   "value": 120333961
   },
   {
    "date": "2026-12-02",
-   "value": 120052520
+   "value": 120028123
   },
   {
    "date": "2026-12-03",
-   "value": 119240797
+   "value": 119235585
+  },
+  {
+   "date": "2026-12-04",
+   "value": 119504211
   }
  ],
- "retrievedAt": "2026-12-10T15:01:26.282Z",
+ "retrievedAt": "2026-12-11T15:00:57.681Z",
  "stale": false
 }
