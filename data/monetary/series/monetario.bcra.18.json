@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/18",
   "methodology": "Saldo de efectivo en billetes y monedas que las entidades financieras mantienen en sus cajas y cajeros automáticos para atender las operaciones diarias con sus clientes. Se expresa en millones de pesos y se publica diariamente con dos días hábiles de rezago.",
   "firstDate": "1984-03-01",
-  "lastDate": "2026-12-04"
+  "lastDate": "2026-12-09"
  },
  "observations": [
   {
@@ -42180,7 +42180,7 @@
   },
   {
    "date": "2026-11-26",
-   "value": 2579277
+   "value": 2579520
   },
   {
    "date": "2026-11-27",
@@ -42192,7 +42192,7 @@
   },
   {
    "date": "2026-12-01",
-   "value": 2682997
+   "value": 2686484
   },
   {
    "date": "2026-12-02",
@@ -42204,9 +42204,13 @@
   },
   {
    "date": "2026-12-04",
-   "value": 2987851
+   "value": 2989402
+  },
+  {
+   "date": "2026-12-09",
+   "value": 3015945
   }
  ],
- "retrievedAt": "2026-12-11T15:00:57.681Z",
+ "retrievedAt": "2026-12-13T15:01:05.407Z",
  "stale": false
 }

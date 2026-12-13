@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/197",
   "methodology": "Circulacion monetaria total - Efectivo en bancos en pesos-vista remunerada de personas jurídicas +Cuentas corrientes en pesos+ Cajas de ahorro en pesos",
   "firstDate": "2021-01-04",
-  "lastDate": "2026-12-03"
+  "lastDate": "2026-12-04"
  },
  "observations": [
   {
@@ -5752,19 +5752,19 @@
   },
   {
    "date": "2026-11-26",
-   "value": 66897763.274
+   "value": 66889250.274
   },
   {
    "date": "2026-11-27",
-   "value": 68752004.618
+   "value": 68749166.083
   },
   {
    "date": "2026-11-30",
-   "value": 72262144.556
+   "value": 72262170.556
   },
   {
    "date": "2026-12-01",
-   "value": 71165236.183
+   "value": 71164459.921
   },
   {
    "date": "2026-12-02",
@@ -5772,9 +5772,13 @@
   },
   {
    "date": "2026-12-03",
-   "value": 71870232.317
+   "value": 71888098.35
+  },
+  {
+   "date": "2026-12-04",
+   "value": 72239076.771
   }
  ],
- "retrievedAt": "2026-12-11T15:00:57.681Z",
+ "retrievedAt": "2026-12-13T15:01:05.407Z",
  "stale": false
 }

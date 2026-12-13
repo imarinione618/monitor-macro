@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/89",
   "methodology": "Depósitos de efectivo en entidades financieras no incluidos en otros rubros. ",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-03"
+  "lastDate": "2026-12-04"
  },
  "observations": [
   {
@@ -23452,7 +23452,7 @@
   },
   {
    "date": "2026-11-26",
-   "value": 3125313
+   "value": 3125301
   },
   {
    "date": "2026-11-27",
@@ -23460,11 +23460,11 @@
   },
   {
    "date": "2026-11-30",
-   "value": 3481130
+   "value": 3481125
   },
   {
    "date": "2026-12-01",
-   "value": 3595393
+   "value": 3582544
   },
   {
    "date": "2026-12-02",
@@ -23472,9 +23472,13 @@
   },
   {
    "date": "2026-12-03",
-   "value": 3458893
+   "value": 3458394
+  },
+  {
+   "date": "2026-12-04",
+   "value": 3976144
   }
  ],
- "retrievedAt": "2026-12-11T15:00:57.681Z",
+ "retrievedAt": "2026-12-13T15:01:05.407Z",
  "stale": false
 }
