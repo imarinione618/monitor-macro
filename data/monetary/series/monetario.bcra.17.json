@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/17",
   "methodology": "Circulación monetaria que no está en poder de las entidades financieras. Se obtiene calculando la diferencia entre la circulación monetaria total difundida diariamente por el BCRA mediante Comunicación “C” y el efectivo en pesos en poder de las entidades financieras",
   "firstDate": "1996-01-02",
-  "lastDate": "2026-12-09"
+  "lastDate": "2026-12-10"
  },
  "observations": [
   {
@@ -30300,7 +30300,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 26623708
+   "value": 26623742
   },
   {
    "date": "2026-10-01",
@@ -30384,7 +30384,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 26891794
+   "value": 26891853
   },
   {
    "date": "2026-11-02",
@@ -30448,7 +30448,7 @@
   },
   {
    "date": "2026-11-27",
-   "value": 27526002
+   "value": 27525696
   },
   {
    "date": "2026-11-30",
@@ -30460,7 +30460,7 @@
   },
   {
    "date": "2026-12-02",
-   "value": 27718812
+   "value": 27712933
   },
   {
    "date": "2026-12-03",
@@ -30468,13 +30468,17 @@
   },
   {
    "date": "2026-12-04",
-   "value": 27842627
+   "value": 27847127
   },
   {
    "date": "2026-12-09",
-   "value": 27988462
+   "value": 27986830
+  },
+  {
+   "date": "2026-12-10",
+   "value": 28036690
   }
  ],
- "retrievedAt": "2026-12-14T15:02:06.913Z",
+ "retrievedAt": "2026-12-15T15:00:58.906Z",
  "stale": false
 }

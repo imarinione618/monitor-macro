@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1233",
   "methodology": "Agregado monetario que comprende circulante en poder del público más cuentas corrientes y cajas de ahorro en pesos de los sectores público y privado no financieros. En 2003 y 2004 también incluye cuasimonedas.",
   "firstDate": "2003-01-02",
-  "lastDate": "2026-12-09",
+  "lastDate": "2026-12-10",
   "monthlyCompanionId": "monetario.bcra.1618"
  },
  "observations": [
@@ -23305,7 +23305,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 96233734.4915
+   "value": 96233768.4915
   },
   {
    "date": "2026-10-01",
@@ -23389,7 +23389,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 96811911.7972
+   "value": 96811970.7972
   },
   {
    "date": "2026-11-02",
@@ -23453,7 +23453,7 @@
   },
   {
    "date": "2026-11-27",
-   "value": 100808006.0279
+   "value": 100784564.0279
   },
   {
    "date": "2026-11-30",
@@ -23461,25 +23461,29 @@
   },
   {
    "date": "2026-12-01",
-   "value": 101163038.2287
+   "value": 101163196.2287
   },
   {
    "date": "2026-12-02",
-   "value": 100487678.2227
+   "value": 100483680.2227
   },
   {
    "date": "2026-12-03",
-   "value": 100333221.4806
+   "value": 100339197.4806
   },
   {
    "date": "2026-12-04",
-   "value": 100358928.7685
+   "value": 100330347.7685
   },
   {
    "date": "2026-12-09",
-   "value": 96827287.7686
+   "value": 96845820.7686
+  },
+  {
+   "date": "2026-12-10",
+   "value": 99246279.9686
   }
  ],
- "retrievedAt": "2026-12-14T15:02:06.913Z",
+ "retrievedAt": "2026-12-15T15:00:58.906Z",
  "stale": false
 }

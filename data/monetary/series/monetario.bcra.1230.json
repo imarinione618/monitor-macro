@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1230",
   "methodology": "Saldo de depósitos constituidos bajo la forma de cuentas corrientes y cajas de ahorros.",
   "firstDate": "2003-01-02",
-  "lastDate": "2026-12-09"
+  "lastDate": "2026-12-10"
  },
  "observations": [
   {
@@ -23472,13 +23472,17 @@
   },
   {
    "date": "2026-12-04",
-   "value": 13968868
+   "value": 13969897
   },
   {
    "date": "2026-12-09",
-   "value": 13736849
+   "value": 13738559
+  },
+  {
+   "date": "2026-12-10",
+   "value": 15888928
   }
  ],
- "retrievedAt": "2026-12-14T15:02:06.913Z",
+ "retrievedAt": "2026-12-15T15:00:58.906Z",
  "stale": false
 }

@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/124",
   "methodology": "Préstamos de efectivo no comprendidos en las definiciones de las cuentas: adelantos en cuenta corriente, otros adelantos, documentos a sola firma, documentos descontados, documentos comprados, hipotecarios, prendarios, personales, o a titulares del sistema de tarjetas de crédito. Incluye créditos documentarios. Neto de intereses documentados.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-04"
+  "lastDate": "2026-12-09"
  },
  "observations": [
   {
@@ -23312,163 +23312,163 @@
   },
   {
    "date": "2026-10-01",
-   "value": 3656
+   "value": 3903
   },
   {
    "date": "2026-10-02",
-   "value": 3680
+   "value": 3928
   },
   {
    "date": "2026-10-05",
-   "value": 3675
+   "value": 3923
   },
   {
    "date": "2026-10-06",
-   "value": 3676
+   "value": 3924
   },
   {
    "date": "2026-10-07",
-   "value": 3678
+   "value": 3926
   },
   {
    "date": "2026-10-08",
-   "value": 3557
+   "value": 3805
   },
   {
    "date": "2026-10-09",
-   "value": 3545
+   "value": 3789
   },
   {
    "date": "2026-10-13",
-   "value": 3655
+   "value": 3898
   },
   {
    "date": "2026-10-14",
-   "value": 3668
+   "value": 3912
   },
   {
    "date": "2026-10-15",
-   "value": 3676
+   "value": 3919
   },
   {
    "date": "2026-10-16",
-   "value": 3677
+   "value": 3914
   },
   {
    "date": "2026-10-19",
-   "value": 3669
+   "value": 3908
   },
   {
    "date": "2026-10-20",
-   "value": 3689
+   "value": 3927
   },
   {
    "date": "2026-10-21",
-   "value": 3691
+   "value": 3928
   },
   {
    "date": "2026-10-22",
-   "value": 3704
+   "value": 3941
   },
   {
    "date": "2026-10-23",
-   "value": 3708
+   "value": 3941
   },
   {
    "date": "2026-10-26",
-   "value": 3713
+   "value": 3947
   },
   {
    "date": "2026-10-27",
-   "value": 3717
+   "value": 3951
   },
   {
    "date": "2026-10-28",
-   "value": 3723
+   "value": 3957
   },
   {
    "date": "2026-10-29",
-   "value": 3727
+   "value": 3962
   },
   {
    "date": "2026-10-30",
-   "value": 3967
+   "value": 3970
   },
   {
    "date": "2026-11-02",
-   "value": 3742
+   "value": 3972
   },
   {
    "date": "2026-11-03",
-   "value": 3742
+   "value": 3971
   },
   {
    "date": "2026-11-04",
-   "value": 3743
+   "value": 3972
   },
   {
    "date": "2026-11-05",
-   "value": 3768
+   "value": 3997
   },
   {
    "date": "2026-11-11",
-   "value": 3757
+   "value": 3986
   },
   {
    "date": "2026-11-12",
-   "value": 3750
+   "value": 3978
   },
   {
    "date": "2026-11-13",
-   "value": 3743
+   "value": 3972
   },
   {
    "date": "2026-11-16",
-   "value": 3748
+   "value": 3977
   },
   {
    "date": "2026-11-17",
-   "value": 3752
+   "value": 3981
   },
   {
    "date": "2026-11-18",
-   "value": 3755
+   "value": 3984
   },
   {
    "date": "2026-11-19",
-   "value": 3767
+   "value": 3995
   },
   {
    "date": "2026-11-20",
-   "value": 3769
+   "value": 3998
   },
   {
    "date": "2026-11-24",
-   "value": 3782
+   "value": 4007
   },
   {
    "date": "2026-11-25",
-   "value": 3777
+   "value": 4002
   },
   {
    "date": "2026-11-26",
-   "value": 3795
+   "value": 4020
   },
   {
    "date": "2026-11-27",
-   "value": 3811
+   "value": 4036
   },
   {
    "date": "2026-11-30",
-   "value": 3798
+   "value": 4022
   },
   {
    "date": "2026-12-01",
-   "value": 3838
+   "value": 4063
   },
   {
    "date": "2026-12-02",
-   "value": 3850
+   "value": 4072
   },
   {
    "date": "2026-12-03",
@@ -23477,8 +23477,12 @@
   {
    "date": "2026-12-04",
    "value": 4073
+  },
+  {
+   "date": "2026-12-09",
+   "value": 4048
   }
  ],
- "retrievedAt": "2026-12-14T15:02:06.913Z",
+ "retrievedAt": "2026-12-15T15:00:58.906Z",
  "stale": false
 }
