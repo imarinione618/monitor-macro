@@ -91,8 +91,8 @@
  "meta": {
   "firstPeriod": "2016-S2",
   "lastPeriod": "2026-S1",
-  "retrievedAt": "2026-12-15T15:00:20.127Z",
-  "runId": "20261215T150009Z-e4d1",
+  "retrievedAt": "2026-12-16T15:00:55.175Z",
+  "runId": "20261216T150026Z-19a0",
   "dataset": "pobreza_eph",
   "query": "https://api.indec.gob.ar/v1/pobreza_eph?order=area_geografica_nom%2Cperiodo",
   "publishedAt": null,
