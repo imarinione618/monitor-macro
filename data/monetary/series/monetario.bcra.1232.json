@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1232",
   "methodology": "Agregado monetario que comprende circulante en poder del público (billetes y monedas y cheques cancelatorios en pesos) más cuentas corrientes en pesos de los sectores público y privado no financieros. En 2003 y 2004 también incluye cuasimonedas.",
   "firstDate": "2003-01-02",
-  "lastDate": "2026-12-10",
+  "lastDate": "2026-12-14",
   "monthlyCompanionId": "monetario.bcra.1612"
  },
  "observations": [
@@ -23309,83 +23309,83 @@
   },
   {
    "date": "2026-10-01",
-   "value": 60417997.9236
+   "value": 60418076.9236
   },
   {
    "date": "2026-10-02",
-   "value": 59053716.7625
+   "value": 59053825.7625
   },
   {
    "date": "2026-10-05",
-   "value": 59301187.607
+   "value": 59301390.607
   },
   {
    "date": "2026-10-06",
-   "value": 58857143.6197
+   "value": 58857275.6197
   },
   {
    "date": "2026-10-07",
-   "value": 58294287.6954
+   "value": 58334759.6954
   },
   {
    "date": "2026-10-08",
-   "value": 58345240.6846
+   "value": 58345244.6846
   },
   {
    "date": "2026-10-09",
-   "value": 58007706.0929
+   "value": 58007710.0929
   },
   {
    "date": "2026-10-13",
-   "value": 60803765.6463
+   "value": 60803867.6463
   },
   {
    "date": "2026-10-14",
-   "value": 62606325.162
+   "value": 62606844.162
   },
   {
    "date": "2026-10-15",
-   "value": 62858764.278
+   "value": 62860192.278
   },
   {
    "date": "2026-10-16",
-   "value": 60961037.8416
+   "value": 60963123.8416
   },
   {
    "date": "2026-10-19",
-   "value": 61383491.8416
+   "value": 61417423.8416
   },
   {
    "date": "2026-10-20",
-   "value": 62377468.11
+   "value": 62378770.11
   },
   {
    "date": "2026-10-21",
-   "value": 63174603.008
+   "value": 63175596.008
   },
   {
    "date": "2026-10-22",
-   "value": 62897082.7839
+   "value": 62897180.7839
   },
   {
    "date": "2026-10-23",
-   "value": 62529461.8064
+   "value": 62529723.8064
   },
   {
    "date": "2026-10-26",
-   "value": 63395625.7057
+   "value": 63395738.7057
   },
   {
    "date": "2026-10-27",
-   "value": 63251426.5481
+   "value": 63251025.5481
   },
   {
    "date": "2026-10-28",
-   "value": 63769022.5522
+   "value": 63769349.5522
   },
   {
    "date": "2026-10-29",
-   "value": 64958010.3512
+   "value": 64958037.3512
   },
   {
    "date": "2026-10-30",
@@ -23457,33 +23457,41 @@
   },
   {
    "date": "2026-11-30",
-   "value": 67795423.6739
+   "value": 67800953.6739
   },
   {
    "date": "2026-12-01",
-   "value": 65671284.2287
+   "value": 65690129.2287
   },
   {
    "date": "2026-12-02",
-   "value": 64966298.2227
+   "value": 64979523.2227
   },
   {
    "date": "2026-12-03",
-   "value": 65304255.4806
+   "value": 65329500.4806
   },
   {
    "date": "2026-12-04",
-   "value": 63541402.7685
+   "value": 63533394.7685
   },
   {
    "date": "2026-12-09",
-   "value": 64014049.7686
+   "value": 64024967.7686
   },
   {
    "date": "2026-12-10",
-   "value": 66721602.9686
+   "value": 66759269.9686
+  },
+  {
+   "date": "2026-12-11",
+   "value": 67083460.0164
+  },
+  {
+   "date": "2026-12-14",
+   "value": 68781944.0164
   }
  ],
- "retrievedAt": "2026-12-15T15:00:58.906Z",
+ "retrievedAt": "2026-12-18T15:11:12.260Z",
  "stale": false
 }

@@ -528,13 +528,17 @@
   {
    "period": "2026-09",
    "value": 8457.14
+  },
+  {
+   "period": "2026-10",
+   "value": 8635.69
   }
  ],
  "meta": {
   "firstPeriod": "2015-10",
-  "lastPeriod": "2026-09",
-  "retrievedAt": "2026-12-16T15:00:53.915Z",
-  "runId": "20261216T150026Z-19a0",
+  "lastPeriod": "2026-10",
+  "retrievedAt": "2026-12-18T15:11:07.798Z",
+  "runId": "20261218T151107Z-5a95",
   "dataset": "indice_salarios",
   "query": "https://api.indec.gob.ar/v1/indice_salarios?order=clasificador%2Cnivel%2Ccodigo%2Cdescripcion%2Cperiodo%2Canio%2Cmes%2Cindicador%2Ctipo_de_indicador%2Ctipo_de_indicador_descripcion%2Cunidad_de_medida",
   "publishedAt": null,

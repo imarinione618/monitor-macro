@@ -39,14 +39,18 @@
   },
   {
    "period": "2026-Q2",
-   "value": -12334.153400793788
+   "value": -12035.550416325452
+  },
+  {
+   "period": "2026-Q3",
+   "value": -15074.294290419552
   }
  ],
  "meta": {
   "firstPeriod": "2024-Q1",
-  "lastPeriod": "2026-Q2",
-  "retrievedAt": "2026-12-16T15:01:31.303Z",
-  "runId": "20261216T150026Z-19a0",
+  "lastPeriod": "2026-Q3",
+  "retrievedAt": "2026-12-18T15:11:08.893Z",
+  "runId": "20261218T151107Z-5a95",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/4/distribution/4.2/download/oferta-demanda-globales-precios-2004-valores-trimestrales-base-2004.csv",
   "publishedAt": null,
   "stale": false

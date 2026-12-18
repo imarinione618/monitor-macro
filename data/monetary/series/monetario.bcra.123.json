@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/123",
   "methodology": "Cuentas del sistema de tarjetas de crédito que arrojen saldo deudor.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-09"
+  "lastDate": "2026-12-14"
  },
  "observations": [
   {
@@ -23320,7 +23320,7 @@
   },
   {
    "date": "2026-10-05",
-   "value": 696
+   "value": 695
   },
   {
    "date": "2026-10-06",
@@ -23372,7 +23372,7 @@
   },
   {
    "date": "2026-10-23",
-   "value": 681
+   "value": 680
   },
   {
    "date": "2026-10-26",
@@ -23472,17 +23472,29 @@
   },
   {
    "date": "2026-12-03",
-   "value": 632
+   "value": 639
   },
   {
    "date": "2026-12-04",
-   "value": 577
+   "value": 589
   },
   {
    "date": "2026-12-09",
-   "value": 505
+   "value": 538
+  },
+  {
+   "date": "2026-12-10",
+   "value": 580
+  },
+  {
+   "date": "2026-12-11",
+   "value": 596
+  },
+  {
+   "date": "2026-12-14",
+   "value": 609
   }
  ],
- "retrievedAt": "2026-12-15T15:00:58.906Z",
+ "retrievedAt": "2026-12-18T15:11:12.260Z",
  "stale": false
 }

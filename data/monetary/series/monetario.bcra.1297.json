@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1297",
   "methodology": "Préstamos de efectivo comprendidos en las definiciones de las cuentas: adelantos en cuenta corriente, otros adelantos, documentos a sola firma, documentos descontados, documentos comprados, hipotecarios, prendarios, personales, o a titulares del sistema de tarjetas de crédito, créditos documentarios y otros préstamos.  Las operaciones corresponden a moneda extranjera, asociadas a cuentas SISCEN N°:  44 a 54. Para conocer la correspondencia conceptual entre las cuentas del sistema SISCEN y las definidas en el plan de cuentas mínimo vigente, se recomiendo consultar la tabla SISCEN-T0010 CORRESPONDENCIA DE CUENTAS, disponible en http://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Tabt0010.xlsla página web del BCRA",
   "firstDate": "1996-04-01",
-  "lastDate": "2026-12-10",
+  "lastDate": "2026-12-15",
   "regimeNotes": [
    "Cobertura distinta de los préstamos privados netos de intereses documentados del Informe Monetario Diario; no sumar ni formar ratios cruzados sin conciliación."
   ]
@@ -29959,87 +29959,87 @@
   },
   {
    "date": "2026-09-01",
-   "value": 25459
+   "value": 25707
   },
   {
    "date": "2026-09-02",
-   "value": 25512
+   "value": 25760
   },
   {
    "date": "2026-09-03",
-   "value": 25522
+   "value": 25770
   },
   {
    "date": "2026-09-04",
-   "value": 25591
+   "value": 25839
   },
   {
    "date": "2026-09-07",
-   "value": 25500
+   "value": 25768
   },
   {
    "date": "2026-09-08",
-   "value": 25614
+   "value": 25862
   },
   {
    "date": "2026-09-09",
-   "value": 25666
+   "value": 25915
   },
   {
    "date": "2026-09-10",
-   "value": 25780
+   "value": 26028
   },
   {
    "date": "2026-09-11",
-   "value": 25832
+   "value": 26080
   },
   {
    "date": "2026-09-14",
-   "value": 25871
+   "value": 26119
   },
   {
    "date": "2026-09-15",
-   "value": 26073
+   "value": 26321
   },
   {
    "date": "2026-09-16",
-   "value": 26126
+   "value": 26374
   },
   {
    "date": "2026-09-17",
-   "value": 26232
+   "value": 26480
   },
   {
    "date": "2026-09-18",
-   "value": 26344
+   "value": 26592
   },
   {
    "date": "2026-09-21",
-   "value": 26369
+   "value": 26618
   },
   {
    "date": "2026-09-22",
-   "value": 26778
+   "value": 27026
   },
   {
    "date": "2026-09-23",
-   "value": 27189
+   "value": 27437
   },
   {
    "date": "2026-09-24",
-   "value": 27573
+   "value": 27821
   },
   {
    "date": "2026-09-25",
-   "value": 27250
+   "value": 27497
   },
   {
    "date": "2026-09-28",
-   "value": 27157
+   "value": 27405
   },
   {
    "date": "2026-09-29",
-   "value": 27296
+   "value": 27544
   },
   {
    "date": "2026-09-30",
@@ -30047,7 +30047,7 @@
   },
   {
    "date": "2026-10-01",
-   "value": 27383
+   "value": 27382
   },
   {
    "date": "2026-10-02",
@@ -30059,7 +30059,7 @@
   },
   {
    "date": "2026-10-06",
-   "value": 26719
+   "value": 26718
   },
   {
    "date": "2026-10-07",
@@ -30195,11 +30195,11 @@
   },
   {
    "date": "2026-11-30",
-   "value": 27147
+   "value": 27148
   },
   {
    "date": "2026-12-01",
-   "value": 27221
+   "value": 27222
   },
   {
    "date": "2026-12-02",
@@ -30207,21 +30207,33 @@
   },
   {
    "date": "2026-12-03",
-   "value": 27018
+   "value": 27138
   },
   {
    "date": "2026-12-04",
-   "value": 26975
+   "value": 27102
   },
   {
    "date": "2026-12-09",
-   "value": 26792
+   "value": 27083
   },
   {
    "date": "2026-12-10",
    "value": 26905
+  },
+  {
+   "date": "2026-12-11",
+   "value": 26824
+  },
+  {
+   "date": "2026-12-14",
+   "value": 26778
+  },
+  {
+   "date": "2026-12-15",
+   "value": 26904
   }
  ],
- "retrievedAt": "2026-12-15T15:00:58.906Z",
+ "retrievedAt": "2026-12-18T15:11:12.260Z",
  "stale": false
 }

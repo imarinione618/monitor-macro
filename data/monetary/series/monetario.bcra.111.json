@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/111",
   "methodology": "Préstamos de efectivo a suscriptores de letras, pagarés, debentures u otros documentos. Incluye préstamos para la prefinanciación y financiación de exportaciones.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-09"
+  "lastDate": "2026-12-14"
  },
  "observations": [
   {
@@ -23312,11 +23312,11 @@
   },
   {
    "date": "2026-10-01",
-   "value": 26260078
+   "value": 26260011
   },
   {
    "date": "2026-10-02",
-   "value": 26303884
+   "value": 26303814
   },
   {
    "date": "2026-10-05",
@@ -23328,71 +23328,71 @@
   },
   {
    "date": "2026-10-07",
-   "value": 26490128
+   "value": 26490106
   },
   {
    "date": "2026-10-08",
-   "value": 26721218
+   "value": 26721217
   },
   {
    "date": "2026-10-09",
-   "value": 26868095
+   "value": 26867944
   },
   {
    "date": "2026-10-13",
-   "value": 27028034
+   "value": 27027885
   },
   {
    "date": "2026-10-14",
-   "value": 26753905
+   "value": 26753883
   },
   {
    "date": "2026-10-15",
-   "value": 26810563
+   "value": 26810558
   },
   {
    "date": "2026-10-16",
-   "value": 26911333
+   "value": 26911323
   },
   {
    "date": "2026-10-19",
-   "value": 26890570
+   "value": 26890215
   },
   {
    "date": "2026-10-20",
-   "value": 26828249
+   "value": 26827902
   },
   {
    "date": "2026-10-21",
-   "value": 26897762
+   "value": 26897411
   },
   {
    "date": "2026-10-22",
-   "value": 26948340
+   "value": 26948336
   },
   {
    "date": "2026-10-23",
-   "value": 27059959
+   "value": 27059953
   },
   {
    "date": "2026-10-26",
-   "value": 27019984
+   "value": 27019950
   },
   {
    "date": "2026-10-27",
-   "value": 26916910
+   "value": 26916905
   },
   {
    "date": "2026-10-28",
-   "value": 27007025
+   "value": 27007005
   },
   {
    "date": "2026-10-29",
-   "value": 27143844
+   "value": 27143836
   },
   {
    "date": "2026-10-30",
-   "value": 27340567
+   "value": 27341285
   },
   {
    "date": "2026-11-02",
@@ -23460,29 +23460,41 @@
   },
   {
    "date": "2026-11-30",
-   "value": 28072936
+   "value": 28073507
   },
   {
    "date": "2026-12-01",
-   "value": 27881183
+   "value": 27881646
   },
   {
    "date": "2026-12-02",
-   "value": 27997494
+   "value": 27997640
   },
   {
    "date": "2026-12-03",
-   "value": 28236928
+   "value": 28239697
   },
   {
    "date": "2026-12-04",
-   "value": 28551544
+   "value": 28552202
   },
   {
    "date": "2026-12-09",
-   "value": 28973682
+   "value": 28962654
+  },
+  {
+   "date": "2026-12-10",
+   "value": 29023079
+  },
+  {
+   "date": "2026-12-11",
+   "value": 29145348
+  },
+  {
+   "date": "2026-12-14",
+   "value": 29262280
   }
  ],
- "retrievedAt": "2026-12-15T15:00:58.906Z",
+ "retrievedAt": "2026-12-18T15:11:12.260Z",
  "stale": false
 }

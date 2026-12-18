@@ -472,13 +472,17 @@
   {
    "period": "2026-09",
    "value": 66.01603440394453
+  },
+  {
+   "period": "2026-10",
+   "value": 65.97690621553927
   }
  ],
  "meta": {
   "firstPeriod": "2016-12",
-  "lastPeriod": "2026-09",
-  "retrievedAt": "2026-12-16T15:00:55.524Z",
-  "runId": "20261216T150026Z-19a0",
+  "lastPeriod": "2026-10",
+  "retrievedAt": "2026-12-18T15:11:07.875Z",
+  "runId": "20261218T151107Z-5a95",
   "publishedAt": null,
   "stale": false
  }

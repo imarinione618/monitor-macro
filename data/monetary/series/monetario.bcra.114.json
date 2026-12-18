@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/114",
   "methodology": "Préstamos de efectivo acordados a personas físicas sin garantía hipotecaria o prendaria. No incluye los derivados de adelantos en cuenta (corriente u otras a la vista) o de la compra de documentos, ni los instrumentados bajo la modalidad de documentos a sola firma, o documentos descontados o créditos documentarios, ni los saldos deudores por el uso de tarjetas de crédito.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-09"
+  "lastDate": "2026-12-14"
  },
  "observations": [
   {
@@ -23312,83 +23312,83 @@
   },
   {
    "date": "2026-10-01",
-   "value": 22122628
+   "value": 22122655
   },
   {
    "date": "2026-10-02",
-   "value": 22143033
+   "value": 22143062
   },
   {
    "date": "2026-10-05",
-   "value": 22186437
+   "value": 22186440
   },
   {
    "date": "2026-10-06",
-   "value": 22168103
+   "value": 22168160
   },
   {
    "date": "2026-10-07",
-   "value": 22191031
+   "value": 22191106
   },
   {
    "date": "2026-10-08",
-   "value": 22234669
+   "value": 22234737
   },
   {
    "date": "2026-10-09",
-   "value": 22291069
+   "value": 22291098
   },
   {
    "date": "2026-10-13",
-   "value": 22260997
+   "value": 22261030
   },
   {
    "date": "2026-10-14",
-   "value": 22294513
+   "value": 22294528
   },
   {
    "date": "2026-10-15",
-   "value": 22304548
+   "value": 22304562
   },
   {
    "date": "2026-10-16",
-   "value": 22343008
+   "value": 22343038
   },
   {
    "date": "2026-10-19",
-   "value": 22402021
+   "value": 22402050
   },
   {
    "date": "2026-10-20",
-   "value": 22434772
+   "value": 22434799
   },
   {
    "date": "2026-10-21",
-   "value": 22448397
+   "value": 22448408
   },
   {
    "date": "2026-10-22",
-   "value": 22471827
+   "value": 22471846
   },
   {
    "date": "2026-10-23",
-   "value": 22469846
+   "value": 22469867
   },
   {
    "date": "2026-10-26",
-   "value": 22517807
+   "value": 22517812
   },
   {
    "date": "2026-10-27",
-   "value": 22531321
+   "value": 22531324
   },
   {
    "date": "2026-10-28",
-   "value": 22585954
+   "value": 22585957
   },
   {
    "date": "2026-10-29",
-   "value": 22578936
+   "value": 22578939
   },
   {
    "date": "2026-10-30",
@@ -23456,33 +23456,45 @@
   },
   {
    "date": "2026-11-27",
-   "value": 22925336
+   "value": 22925546
   },
   {
    "date": "2026-11-30",
-   "value": 22870552
+   "value": 22870761
   },
   {
    "date": "2026-12-01",
-   "value": 22860255
+   "value": 22860464
   },
   {
    "date": "2026-12-02",
-   "value": 22873352
+   "value": 22873561
   },
   {
    "date": "2026-12-03",
-   "value": 22894199
+   "value": 22894403
   },
   {
    "date": "2026-12-04",
-   "value": 22871592
+   "value": 22871731
   },
   {
    "date": "2026-12-09",
-   "value": 22942639
+   "value": 22942838
+  },
+  {
+   "date": "2026-12-10",
+   "value": 22857791
+  },
+  {
+   "date": "2026-12-11",
+   "value": 22889847
+  },
+  {
+   "date": "2026-12-14",
+   "value": 22936123
   }
  ],
- "retrievedAt": "2026-12-15T15:00:58.906Z",
+ "retrievedAt": "2026-12-18T15:11:12.260Z",
  "stale": false
 }

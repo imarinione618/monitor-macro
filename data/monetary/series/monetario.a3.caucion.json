@@ -20,7 +20,7 @@
   "sourceUrl": "https://a3mercados.com.ar/",
   "methodology": "Tasa de referencia diaria de caución en pesos a 1 día hábil publicada por A3 Mercados (índice I.CAUCION): mediana ponderada por volumen de las operaciones del día, redondeada al punto básico. A3 también publica los percentiles 1, 25, 75 y 99 y el volumen operado; acá se almacena solo la tasa de referencia. No es una serie del BCRA.",
   "firstDate": "2024-11-07",
-  "lastDate": "2026-12-14",
+  "lastDate": "2026-12-17",
   "regimeNotes": [
    "Fuente de mercado (A3 Mercados), no BCRA. Picos de volatilidad (p. ej. 102% TNA el 15/10/2025) son valores publicados, no errores de carga."
   ]
@@ -2037,8 +2037,20 @@
   {
    "date": "2026-12-14",
    "value": 24.25
+  },
+  {
+   "date": "2026-12-15",
+   "value": 23.9
+  },
+  {
+   "date": "2026-12-16",
+   "value": 23.5
+  },
+  {
+   "date": "2026-12-17",
+   "value": 22.9
   }
  ],
- "retrievedAt": "2026-12-15T15:01:10.456Z",
+ "retrievedAt": "2026-12-18T15:11:23.024Z",
  "stale": false
 }

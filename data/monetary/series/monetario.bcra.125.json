@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/125",
   "methodology": "Suma del total de préstamos en efectivo otorgados al sector privado no financiero por las entidades financieras, neto de intereses documentados.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-09"
+  "lastDate": "2026-12-14"
  },
  "observations": [
   {
@@ -23224,87 +23224,87 @@
   },
   {
    "date": "2026-09-01",
-   "value": 25154
+   "value": 25401
   },
   {
    "date": "2026-09-02",
-   "value": 25169
+   "value": 25416
   },
   {
    "date": "2026-09-03",
-   "value": 25240
+   "value": 25487
   },
   {
    "date": "2026-09-04",
-   "value": 25228
+   "value": 25476
   },
   {
    "date": "2026-09-07",
-   "value": 25137
+   "value": 25405
   },
   {
    "date": "2026-09-08",
-   "value": 25318
+   "value": 25565
   },
   {
    "date": "2026-09-09",
-   "value": 25382
+   "value": 25630
   },
   {
    "date": "2026-09-10",
-   "value": 25452
+   "value": 25700
   },
   {
    "date": "2026-09-11",
-   "value": 25555
+   "value": 25803
   },
   {
    "date": "2026-09-14",
-   "value": 25607
+   "value": 25855
   },
   {
    "date": "2026-09-15",
-   "value": 25756
+   "value": 26004
   },
   {
    "date": "2026-09-16",
-   "value": 25816
+   "value": 26065
   },
   {
    "date": "2026-09-17",
-   "value": 25940
+   "value": 26189
   },
   {
    "date": "2026-09-18",
-   "value": 25992
-  },
-  {
-   "date": "2026-09-21",
-   "value": 26041
-  },
-  {
-   "date": "2026-09-22",
-   "value": 26121
-  },
-  {
-   "date": "2026-09-23",
-   "value": 26270
-  },
-  {
-   "date": "2026-09-24",
-   "value": 26558
-  },
-  {
-   "date": "2026-09-25",
-   "value": 26314
-  },
-  {
-   "date": "2026-09-28",
    "value": 26240
   },
   {
+   "date": "2026-09-21",
+   "value": 26290
+  },
+  {
+   "date": "2026-09-22",
+   "value": 26369
+  },
+  {
+   "date": "2026-09-23",
+   "value": 26518
+  },
+  {
+   "date": "2026-09-24",
+   "value": 26806
+  },
+  {
+   "date": "2026-09-25",
+   "value": 26562
+  },
+  {
+   "date": "2026-09-28",
+   "value": 26488
+  },
+  {
    "date": "2026-09-29",
-   "value": 26256
+   "value": 26503
   },
   {
    "date": "2026-09-30",
@@ -23320,7 +23320,7 @@
   },
   {
    "date": "2026-10-05",
-   "value": 26288
+   "value": 26287
   },
   {
    "date": "2026-10-06",
@@ -23372,7 +23372,7 @@
   },
   {
    "date": "2026-10-23",
-   "value": 26377
+   "value": 26376
   },
   {
    "date": "2026-10-26",
@@ -23460,11 +23460,11 @@
   },
   {
    "date": "2026-11-30",
-   "value": 26830
+   "value": 26831
   },
   {
    "date": "2026-12-01",
-   "value": 26853
+   "value": 26854
   },
   {
    "date": "2026-12-02",
@@ -23472,17 +23472,29 @@
   },
   {
    "date": "2026-12-03",
-   "value": 26857
+   "value": 26866
   },
   {
    "date": "2026-12-04",
-   "value": 26809
+   "value": 26823
   },
   {
    "date": "2026-12-09",
-   "value": 26630
+   "value": 26663
+  },
+  {
+   "date": "2026-12-10",
+   "value": 26729
+  },
+  {
+   "date": "2026-12-11",
+   "value": 26632
+  },
+  {
+   "date": "2026-12-14",
+   "value": 26566
   }
  ],
- "retrievedAt": "2026-12-15T15:00:58.906Z",
+ "retrievedAt": "2026-12-18T15:11:12.260Z",
  "stale": false
 }

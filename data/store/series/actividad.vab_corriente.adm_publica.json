@@ -359,14 +359,18 @@
   },
   {
    "period": "2026-Q2",
-   "value": 64707459.058371864
+   "value": 65038106.17810278
+  },
+  {
+   "period": "2026-Q3",
+   "value": 66581143.986242495
   }
  ],
  "meta": {
   "firstPeriod": "2004-Q1",
-  "lastPeriod": "2026-Q2",
-  "retrievedAt": "2026-12-16T15:01:32.724Z",
-  "runId": "20261216T150026Z-19a0",
+  "lastPeriod": "2026-Q3",
+  "retrievedAt": "2026-12-18T15:11:09.233Z",
+  "runId": "20261218T151107Z-5a95",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/8/distribution/8.2/download/producto-interno-bruto-precios-corrientes-valores-trimestrales-base-2004.csv",
   "publishedAt": null,
   "stale": false

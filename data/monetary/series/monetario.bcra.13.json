@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/13",
   "methodology": "Tasa de interés promedio ponderada por saldos pactada por el otorgamiento de préstamos a empresas del sector privado, no prestadoras de servicios financieros ni PyMEs, bajo la forma de adelantos en cuenta corriente con acuerdo, de 1 a 7 días de plazo, y de diez millones de pesos o más, en moneda nacional, según lo informado por la totalidad de entidades financieras a través del requerimiento informativo SISCEN-0018 en la cuenta SISCEN 44 (adelantos en cuenta corriente).",
   "firstDate": "2009-01-02",
-  "lastDate": "2026-12-11"
+  "lastDate": "2026-12-16"
  },
  "observations": [
   {
@@ -17464,15 +17464,15 @@
   },
   {
    "date": "2026-12-01",
-   "value": 26.78
+   "value": 26.77
   },
   {
    "date": "2026-12-02",
-   "value": 28.14
+   "value": 28.13
   },
   {
    "date": "2026-12-03",
-   "value": 27.76
+   "value": 27.77
   },
   {
    "date": "2026-12-04",
@@ -17488,9 +17488,21 @@
   },
   {
    "date": "2026-12-11",
+   "value": 29.43
+  },
+  {
+   "date": "2026-12-14",
+   "value": 29.57
+  },
+  {
+   "date": "2026-12-15",
    "value": 29.45
+  },
+  {
+   "date": "2026-12-16",
+   "value": 29.59
   }
  ],
- "retrievedAt": "2026-12-15T15:00:58.906Z",
+ "retrievedAt": "2026-12-18T15:11:12.260Z",
  "stale": false
 }

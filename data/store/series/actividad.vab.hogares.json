@@ -359,14 +359,18 @@
   },
   {
    "period": "2026-Q2",
-   "value": 3857.089642563259
+   "value": 3856.2927560022513
+  },
+  {
+   "period": "2026-Q3",
+   "value": 4080.923026784126
   }
  ],
  "meta": {
   "firstPeriod": "2004-Q1",
-  "lastPeriod": "2026-Q2",
-  "retrievedAt": "2026-12-16T15:01:32.135Z",
-  "runId": "20261216T150026Z-19a0",
+  "lastPeriod": "2026-Q3",
+  "retrievedAt": "2026-12-18T15:11:09.152Z",
+  "runId": "20261218T151107Z-5a95",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/6/distribution/6.2/download/producto-interno-bruto-valores-trimestrales-base-2004.csv",
   "publishedAt": null,
   "stale": false

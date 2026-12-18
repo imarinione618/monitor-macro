@@ -507,11 +507,7 @@
   },
   {
    "period": "2026-05",
-   "value": 1634.9076,
-   "flags": [
-    "provisorio"
-   ],
-   "rawNote": "* Dato provisorio"
+   "value": 1634.9076
   },
   {
    "period": "2026-06",
@@ -523,7 +519,7 @@
   },
   {
    "period": "2026-07",
-   "value": 1712.9685,
+   "value": 1712.9251,
    "flags": [
     "provisorio"
    ],
@@ -531,7 +527,7 @@
   },
   {
    "period": "2026-08",
-   "value": 1759.372,
+   "value": 1759.7368,
    "flags": [
     "provisorio"
    ],
@@ -539,7 +535,7 @@
   },
   {
    "period": "2026-09",
-   "value": 1787.2894,
+   "value": 1783.6047,
    "flags": [
     "provisorio"
    ],
@@ -547,7 +543,15 @@
   },
   {
    "period": "2026-10",
-   "value": 1817.6561,
+   "value": 1814.3932,
+   "flags": [
+    "provisorio"
+   ],
+   "rawNote": "* Dato provisorio"
+  },
+  {
+   "period": "2026-11",
+   "value": 1852.8434,
    "flags": [
     "provisorio"
    ],
@@ -556,9 +560,9 @@
  ],
  "meta": {
   "firstPeriod": "2015-11",
-  "lastPeriod": "2026-10",
-  "retrievedAt": "2026-12-16T15:01:08.531Z",
-  "runId": "20261216T150026Z-19a0",
+  "lastPeriod": "2026-11",
+  "retrievedAt": "2026-12-18T15:11:08.249Z",
+  "runId": "20261218T151107Z-5a95",
   "dataset": "icc_precios_construccion",
   "query": "https://api.indec.gob.ar/v1/icc_precios_construccion?order=indicador%2Ccodigo_apertura%2Ccodigo_CPC_1%2Cclasificador%2Cnivel%2Cdescripcion%2Cperiodo%2Canio%2Cmes%2Ctipo_de_indicador%2Ctipo_de_indicador_descripcion%2Cregion%2Cunidad_de_medida",
   "publishedAt": null,

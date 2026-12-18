@@ -517,8 +517,8 @@
  "meta": {
   "firstPeriod": "2016-04",
   "lastPeriod": "2026-11",
-  "retrievedAt": "2026-12-16T15:01:12.549Z",
-  "runId": "20261216T150026Z-19a0",
+  "retrievedAt": "2026-12-18T15:11:08.330Z",
+  "runId": "20261218T151107Z-5a95",
   "dataset": "valorizacion_canastas_cba_cbt",
   "query": "https://api.indec.gob.ar/v1/valorizacion_canastas_cba_cbt?order=clasificador%2Cnivel%2Ccodigo%2Cdescripcion%2Cperiodo%2Canio%2Cmes%2Cindicador%2Ctipo_de_indicador%2Ctipo_de_indicador_descripcion%2Cregion%2Cunidad_de_medida",
   "publishedAt": null,
