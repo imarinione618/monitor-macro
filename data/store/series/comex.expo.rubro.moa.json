@@ -1959,18 +1959,22 @@
   },
   {
    "period": "2026-10",
-   "value": 2778.8019178499994
+   "value": 2778.7672552099993
+  },
+  {
+   "period": "2026-11",
+   "value": 2792.4946007800004
   }
  ],
  "meta": {
   "firstPeriod": "1986-01",
-  "lastPeriod": "2026-10",
-  "retrievedAt": "2026-12-18T15:11:08.352Z",
-  "runId": "20261218T151107Z-5a95",
+  "lastPeriod": "2026-11",
+  "retrievedAt": "2026-12-19T15:11:02.413Z",
+  "runId": "20261219T151101Z-200d",
   "dataset": "comercio_exterior_exportacion_bienes",
   "query": "https://api.indec.gob.ar/v1/comercio_exterior_exportacion_bienes?select=Anio%2CMes%2CPeriodo%2Crubro_cod%2Csubrubro_cod%2Cpais_cod%2Cvalor_FOB%2Cvalor_FOB_null&Periodo=gte.202412&order=Anio%2CMes%2CPeriodo%2Crubro_cod%2Csubrubro_cod%2Cpais_cod",
   "publishedAt": null,
-  "suppressedRows": 8800,
+  "suppressedRows": 9183,
   "stale": false
  }
 }

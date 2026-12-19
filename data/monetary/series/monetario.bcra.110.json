@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/110",
   "methodology": "Cuentas corrientes abiertas en la entidad que arrojen saldo deudor.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-14"
+  "lastDate": "2026-12-15"
  },
  "observations": [
   {
@@ -23460,7 +23460,7 @@
   },
   {
    "date": "2026-11-30",
-   "value": 11996443
+   "value": 11990921
   },
   {
    "date": "2026-12-01",
@@ -23480,21 +23480,25 @@
   },
   {
    "date": "2026-12-09",
-   "value": 12834303
+   "value": 12838565
   },
   {
    "date": "2026-12-10",
-   "value": 13538385
+   "value": 13550397
   },
   {
    "date": "2026-12-11",
-   "value": 13113819
+   "value": 13115174
   },
   {
    "date": "2026-12-14",
-   "value": 12928464
+   "value": 12911581
+  },
+  {
+   "date": "2026-12-15",
+   "value": 12962349
   }
  ],
- "retrievedAt": "2026-12-18T15:11:12.260Z",
+ "retrievedAt": "2026-12-19T15:11:06.208Z",
  "stale": false
 }

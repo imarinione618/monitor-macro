@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/85",
   "methodology": "Depósitos de efectivo constituidos bajo la forma de cuenta corriente bancaria. Saldo neto de Utilización de Fondos Unificados de Cuentas Oficiales.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-14"
+  "lastDate": "2026-12-15"
  },
  "observations": [
   {
@@ -23056,7 +23056,7 @@
   },
   {
    "date": "2026-06-30",
-   "value": 31917257
+   "value": 31917500
   },
   {
    "date": "2026-07-01",
@@ -23140,7 +23140,7 @@
   },
   {
    "date": "2026-07-31",
-   "value": 33508067
+   "value": 33489027
   },
   {
    "date": "2026-08-03",
@@ -23220,7 +23220,7 @@
   },
   {
    "date": "2026-08-31",
-   "value": 34906989
+   "value": 34906667
   },
   {
    "date": "2026-09-01",
@@ -23308,7 +23308,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 35434094
+   "value": 35434673
   },
   {
    "date": "2026-10-01",
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 35262024
+   "value": 35262457
   },
   {
    "date": "2026-11-02",
@@ -23480,21 +23480,25 @@
   },
   {
    "date": "2026-12-09",
-   "value": 36040433
+   "value": 36039347
   },
   {
    "date": "2026-12-10",
-   "value": 38717167
+   "value": 38698973
   },
   {
    "date": "2026-12-11",
-   "value": 38869225
+   "value": 38871830
   },
   {
    "date": "2026-12-14",
-   "value": 40451733
+   "value": 40483999
+  },
+  {
+   "date": "2026-12-15",
+   "value": 41463857
   }
  ],
- "retrievedAt": "2026-12-18T15:11:12.260Z",
+ "retrievedAt": "2026-12-19T15:11:06.208Z",
  "stale": false
 }

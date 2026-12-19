@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1457",
   "methodology": "Depósitos de efectivo constituidos bajo la forma de cuenta corriente bancaria. . Los depósitos son en moneda local y corresponden al sector público no financiero . Cuentas SISCEN asociadas: 140 . Para conocer la correspondencia conceptual entre las cuentas y atributos del sistema SISCEN y las definidas en el plan de cuentas de las entidades financieras se recomienda consultar la tabla SISCEN-T0010 CORRESPONDENCIA DE CUENTAS, disponible en http://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Tabt0010.xlshttp://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Tabt0010.xls",
   "firstDate": "1996-01-02",
-  "lastDate": "2026-12-15"
+  "lastDate": "2026-12-16"
  },
  "observations": [
   {
@@ -30044,7 +30044,7 @@
   },
   {
    "date": "2026-06-30",
-   "value": 18246867
+   "value": 18246882
   },
   {
    "date": "2026-07-01",
@@ -30128,7 +30128,7 @@
   },
   {
    "date": "2026-07-31",
-   "value": 21895276
+   "value": 21876119
   },
   {
    "date": "2026-08-03",
@@ -30208,7 +30208,7 @@
   },
   {
    "date": "2026-08-31",
-   "value": 23061414
+   "value": 23061420
   },
   {
    "date": "2026-09-01",
@@ -30296,7 +30296,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 23868545
+   "value": 23868548
   },
   {
    "date": "2026-10-01",
@@ -30380,7 +30380,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 24952790
+   "value": 24952791
   },
   {
    "date": "2026-11-02",
@@ -30472,7 +30472,7 @@
   },
   {
    "date": "2026-12-10",
-   "value": 27891439
+   "value": 27891409
   },
   {
    "date": "2026-12-11",
@@ -30480,13 +30480,17 @@
   },
   {
    "date": "2026-12-14",
-   "value": 29622097
+   "value": 29634628
   },
   {
    "date": "2026-12-15",
-   "value": 29218952
+   "value": 29227988
+  },
+  {
+   "date": "2026-12-16",
+   "value": 28184130
   }
  ],
- "retrievedAt": "2026-12-18T15:11:12.260Z",
+ "retrievedAt": "2026-12-19T15:11:06.208Z",
  "stale": false
 }

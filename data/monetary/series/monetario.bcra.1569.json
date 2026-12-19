@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1569",
   "methodology": "Depósitos de efectivo constituidos bajo el sistema de caja de ahorros. Incluye depósitos de efectivo en cuentas de ahorro vinculado a préstamos, en cuentas especiales para círculos cerrados, en la cuenta Fondo de desempleo, en cuentas abiertas bajo el sistema de usuras pupilares, en cuentas especiales para la acreditación de remuneraciones, en cuentas corrientes especiales para personas jurídicas y en las Cuentas especiales a las que se refiere la Ley 27.260 - Régimen de 27.260 - Régimen de sinceramiento fiscal – LIBRO II - Título I – Artículo 38, inciso c), Art. 41 y Art. 42, incisos b) y c) y Art. 41 y Art. 44,  Ley 27.613 y Ley 27.743 . Los depósitos son en moneda extranjera y corresponden al sector privado no financiero . Cuentas SISCEN asociadas: 142 . Para conocer la correspondencia conceptual entre las cuentas y atributos del sistema SISCEN y las definidas en el plan de cuentas de las entidades financieras se recomienda consultar la tabla SISCEN-T0010 CORRESPONDENCIA DE CUENTAS, disponible en http://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Tabt0010.xlshttp://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Tabt0010.xls",
   "firstDate": "1999-12-30",
-  "lastDate": "2026-12-15"
+  "lastDate": "2026-12-16"
  },
  "observations": [
   {
@@ -26300,7 +26300,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 29864
+   "value": 29861
   },
   {
    "date": "2026-10-01",
@@ -26384,7 +26384,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 30171
+   "value": 30168
   },
   {
    "date": "2026-11-02",
@@ -26472,11 +26472,11 @@
   },
   {
    "date": "2026-12-09",
-   "value": 31489
+   "value": 31490
   },
   {
    "date": "2026-12-10",
-   "value": 31498
+   "value": 31499
   },
   {
    "date": "2026-12-11",
@@ -26484,13 +26484,17 @@
   },
   {
    "date": "2026-12-14",
-   "value": 31844
+   "value": 31843
   },
   {
    "date": "2026-12-15",
    "value": 31704
+  },
+  {
+   "date": "2026-12-16",
+   "value": 31779
   }
  ],
- "retrievedAt": "2026-12-18T15:11:12.260Z",
+ "retrievedAt": "2026-12-19T15:11:06.208Z",
  "stale": false
 }

@@ -166,7 +166,11 @@
   },
   {
    "period": "2026-Q2",
-   "value": 16.9,
+   "value": 16.9
+  },
+  {
+   "period": "2026-Q3",
+   "value": 16.2,
    "flags": [
     "provisorio"
    ],
@@ -175,9 +179,9 @@
  ],
  "meta": {
   "firstPeriod": "2016-Q2",
-  "lastPeriod": "2026-Q2",
-  "retrievedAt": "2026-12-18T15:11:07.832Z",
-  "runId": "20261218T151107Z-5a95",
+  "lastPeriod": "2026-Q3",
+  "retrievedAt": "2026-12-19T15:11:01.920Z",
+  "runId": "20261219T151101Z-200d",
   "dataset": "mercado_trabajo_eph",
   "query": "https://api.indec.gob.ar/v1/mercado_trabajo_eph?order=area_geografica_nom%2Cperiodo",
   "publishedAt": null,

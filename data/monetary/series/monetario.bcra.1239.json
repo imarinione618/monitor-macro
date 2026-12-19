@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1239",
   "methodology": "Medios de pago, comprende circulante en poder del público más depósitos a la vista en pesos del sector privado no financiero. Se calcula como la suma entre billetes y monedas en poder del público, cheques cancelatorios en pesos y cuentas corrientes y cajas de ahorros en pesos del sector privado no financiero. En 2003 y 2004 también incluye cuasimonedas.",
   "firstDate": "2017-01-02",
-  "lastDate": "2026-12-15"
+  "lastDate": "2026-12-16"
  },
  "observations": [
   {
@@ -9240,7 +9240,7 @@
   },
   {
    "date": "2026-06-30",
-   "value": 87048652
+   "value": 87048892
   },
   {
    "date": "2026-07-01",
@@ -9324,7 +9324,7 @@
   },
   {
    "date": "2026-07-31",
-   "value": 85410573
+   "value": 85410685
   },
   {
    "date": "2026-08-03",
@@ -9404,7 +9404,7 @@
   },
   {
    "date": "2026-08-31",
-   "value": 84462259
+   "value": 84461929
   },
   {
    "date": "2026-09-01",
@@ -9492,7 +9492,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 84961240
+   "value": 84961817
   },
   {
    "date": "2026-10-01",
@@ -9576,7 +9576,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 85123515
+   "value": 85124072
   },
   {
    "date": "2026-11-02",
@@ -9664,25 +9664,29 @@
   },
   {
    "date": "2026-12-09",
-   "value": 86138225
+   "value": 86116420
   },
   {
    "date": "2026-12-10",
-   "value": 86404776
+   "value": 86356416
   },
   {
    "date": "2026-12-11",
-   "value": 86465792
+   "value": 86425892
   },
   {
    "date": "2026-12-14",
-   "value": 86855189
+   "value": 86833812
   },
   {
    "date": "2026-12-15",
-   "value": 88263259
+   "value": 88043406
+  },
+  {
+   "date": "2026-12-16",
+   "value": 88889597
   }
  ],
- "retrievedAt": "2026-12-18T15:11:12.260Z",
+ "retrievedAt": "2026-12-19T15:11:06.208Z",
  "stale": false
 }

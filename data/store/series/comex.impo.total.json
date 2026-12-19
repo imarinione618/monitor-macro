@@ -1959,14 +1959,18 @@
   },
   {
    "period": "2026-10",
-   "value": 6667.753039829996
+   "value": 6674.611688829996
+  },
+  {
+   "period": "2026-11",
+   "value": 5943.012915730003
   }
  ],
  "meta": {
   "firstPeriod": "1986-01",
-  "lastPeriod": "2026-10",
-  "retrievedAt": "2026-12-18T15:11:08.586Z",
-  "runId": "20261218T151107Z-5a95",
+  "lastPeriod": "2026-11",
+  "retrievedAt": "2026-12-19T15:11:02.654Z",
+  "runId": "20261219T151101Z-200d",
   "dataset": "comercio_exterior_importacion_bienes",
   "query": "https://api.indec.gob.ar/v1/comercio_exterior_importacion_bienes?select=Anio%2CMes%2CPeriodo%2Cuso_economico_cod%2Cgce_cod%2Cpais_cod%2Cvalor_CIF%2Cvalor_CIF_null&Periodo=gte.202412&order=Anio%2CMes%2CPeriodo%2Cuso_economico_cod%2Cgce_cod%2Cpais_cod",
   "publishedAt": null,

@@ -1959,14 +1959,18 @@
   },
   {
    "period": "2026-10",
-   "value": 3393.560891620008
+   "value": 3443.292912070002
+  },
+  {
+   "period": "2026-11",
+   "value": 3258.846660109999
   }
  ],
  "meta": {
   "firstPeriod": "1986-01",
-  "lastPeriod": "2026-10",
-  "retrievedAt": "2026-12-18T15:11:08.586Z",
-  "runId": "20261218T151107Z-5a95",
+  "lastPeriod": "2026-11",
+  "retrievedAt": "2026-12-19T15:11:02.654Z",
+  "runId": "20261219T151101Z-200d",
   "publishedAt": null,
   "stale": false
  }

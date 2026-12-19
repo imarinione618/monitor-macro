@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/94",
   "methodology": "Depósitos de efectivo constituidos bajo la forma de cuenta corriente bancaria.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-14"
+  "lastDate": "2026-12-15"
  },
  "observations": [
   {
@@ -23056,7 +23056,7 @@
   },
   {
    "date": "2026-06-30",
-   "value": 23006341
+   "value": 23006569
   },
   {
    "date": "2026-07-01",
@@ -23140,7 +23140,7 @@
   },
   {
    "date": "2026-07-31",
-   "value": 22446214
+   "value": 22446331
   },
   {
    "date": "2026-08-03",
@@ -23220,7 +23220,7 @@
   },
   {
    "date": "2026-08-31",
-   "value": 22889601
+   "value": 22889273
   },
   {
    "date": "2026-09-01",
@@ -23308,7 +23308,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 23058479
+   "value": 23059055
   },
   {
    "date": "2026-10-01",
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 22143718
+   "value": 22144150
   },
   {
    "date": "2026-11-02",
@@ -23480,21 +23480,25 @@
   },
   {
    "date": "2026-12-09",
-   "value": 23048279
+   "value": 23047193
   },
   {
    "date": "2026-12-10",
-   "value": 23568127
+   "value": 23549963
   },
   {
    "date": "2026-12-11",
-   "value": 23107450
+   "value": 23110055
   },
   {
    "date": "2026-12-14",
-   "value": 23613286
+   "value": 23633021
+  },
+  {
+   "date": "2026-12-15",
+   "value": 24777715
   }
  ],
- "retrievedAt": "2026-12-18T15:11:12.260Z",
+ "retrievedAt": "2026-12-19T15:11:06.208Z",
  "stale": false
 }

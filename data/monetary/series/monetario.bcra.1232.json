@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1232",
   "methodology": "Agregado monetario que comprende circulante en poder del público (billetes y monedas y cheques cancelatorios en pesos) más cuentas corrientes en pesos de los sectores público y privado no financieros. En 2003 y 2004 también incluye cuasimonedas.",
   "firstDate": "2003-01-02",
-  "lastDate": "2026-12-14",
+  "lastDate": "2026-12-16",
   "monthlyCompanionId": "monetario.bcra.1612"
  },
  "observations": [
@@ -23053,7 +23053,7 @@
   },
   {
    "date": "2026-06-30",
-   "value": 57699948.0012
+   "value": 57700191.0012
   },
   {
    "date": "2026-07-01",
@@ -23137,7 +23137,7 @@
   },
   {
    "date": "2026-07-31",
-   "value": 60034065.0444
+   "value": 60015025.0444
   },
   {
    "date": "2026-08-03",
@@ -23217,7 +23217,7 @@
   },
   {
    "date": "2026-08-31",
-   "value": 61429414.9129
+   "value": 61429092.9129
   },
   {
    "date": "2026-09-01",
@@ -23305,7 +23305,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 62057836.4915
+   "value": 62058415.4915
   },
   {
    "date": "2026-10-01",
@@ -23389,7 +23389,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 62153876.7972
+   "value": 62154309.7972
   },
   {
    "date": "2026-11-02",
@@ -23465,33 +23465,41 @@
   },
   {
    "date": "2026-12-02",
-   "value": 64979523.2227
+   "value": 64979509.2227
   },
   {
    "date": "2026-12-03",
-   "value": 65329500.4806
+   "value": 65330262.4806
   },
   {
    "date": "2026-12-04",
-   "value": 63533394.7685
+   "value": 63535114.7685
   },
   {
    "date": "2026-12-09",
-   "value": 64024967.7686
+   "value": 64020975.7686
   },
   {
    "date": "2026-12-10",
-   "value": 66759269.9686
+   "value": 66733807.9686
   },
   {
    "date": "2026-12-11",
-   "value": 67083460.0164
+   "value": 67106492.0164
   },
   {
    "date": "2026-12-14",
-   "value": 68781944.0164
+   "value": 68840841.0164
+  },
+  {
+   "date": "2026-12-15",
+   "value": 69923135.5244
+  },
+  {
+   "date": "2026-12-16",
+   "value": 68427146.6144
   }
  ],
- "retrievedAt": "2026-12-18T15:11:12.260Z",
+ "retrievedAt": "2026-12-19T15:11:06.208Z",
  "stale": false
 }

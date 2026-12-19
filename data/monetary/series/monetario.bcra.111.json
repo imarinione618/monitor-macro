@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/111",
   "methodology": "Préstamos de efectivo a suscriptores de letras, pagarés, debentures u otros documentos. Incluye préstamos para la prefinanciación y financiación de exportaciones.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-14"
+  "lastDate": "2026-12-15"
  },
  "observations": [
   {
@@ -23480,11 +23480,11 @@
   },
   {
    "date": "2026-12-09",
-   "value": 28962654
+   "value": 28962720
   },
   {
    "date": "2026-12-10",
-   "value": 29023079
+   "value": 29023343
   },
   {
    "date": "2026-12-11",
@@ -23492,9 +23492,13 @@
   },
   {
    "date": "2026-12-14",
-   "value": 29262280
+   "value": 29247628
+  },
+  {
+   "date": "2026-12-15",
+   "value": 29274792
   }
  ],
- "retrievedAt": "2026-12-18T15:11:12.260Z",
+ "retrievedAt": "2026-12-19T15:11:06.208Z",
  "stale": false
 }

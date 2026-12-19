@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1233",
   "methodology": "Agregado monetario que comprende circulante en poder del público más cuentas corrientes y cajas de ahorro en pesos de los sectores público y privado no financieros. En 2003 y 2004 también incluye cuasimonedas.",
   "firstDate": "2003-01-02",
-  "lastDate": "2026-12-14",
+  "lastDate": "2026-12-16",
   "monthlyCompanionId": "monetario.bcra.1618"
  },
  "observations": [
@@ -23053,7 +23053,7 @@
   },
   {
    "date": "2026-06-30",
-   "value": 94920986.0012
+   "value": 94921241.0012
   },
   {
    "date": "2026-07-01",
@@ -23137,7 +23137,7 @@
   },
   {
    "date": "2026-07-31",
-   "value": 95273506.0444
+   "value": 95254461.0444
   },
   {
    "date": "2026-08-03",
@@ -23217,7 +23217,7 @@
   },
   {
    "date": "2026-08-31",
-   "value": 95499494.9129
+   "value": 95499170.9129
   },
   {
    "date": "2026-09-01",
@@ -23305,7 +23305,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 96233768.4915
+   "value": 96234348.4915
   },
   {
    "date": "2026-10-01",
@@ -23389,7 +23389,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 96811970.7972
+   "value": 96812528.7972
   },
   {
    "date": "2026-11-02",
@@ -23465,33 +23465,41 @@
   },
   {
    "date": "2026-12-02",
-   "value": 100496905.2227
+   "value": 100496892.2227
   },
   {
    "date": "2026-12-03",
-   "value": 100356936.4806
+   "value": 100357704.4806
   },
   {
    "date": "2026-12-04",
-   "value": 100335622.7685
+   "value": 100337342.7685
   },
   {
    "date": "2026-12-09",
-   "value": 96855937.7686
+   "value": 96833430.7686
   },
   {
    "date": "2026-12-10",
-   "value": 99296621.9686
+   "value": 99240963.9686
   },
   {
    "date": "2026-12-11",
-   "value": 100175066.0164
+   "value": 100155022.0164
   },
   {
    "date": "2026-12-14",
-   "value": 101656593.0164
+   "value": 101667496.0164
+  },
+  {
+   "date": "2026-12-15",
+   "value": 102671246.5244
+  },
+  {
+   "date": "2026-12-16",
+   "value": 102337500.6144
   }
  ],
- "retrievedAt": "2026-12-18T15:11:12.260Z",
+ "retrievedAt": "2026-12-19T15:11:06.208Z",
  "stale": false
 }

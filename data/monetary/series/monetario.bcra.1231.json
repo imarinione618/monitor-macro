@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1231",
   "methodology": "Saldo de depositos constituidos bajo la forma de plazos fijos e inversiones a plazo.",
   "firstDate": "2003-01-02",
-  "lastDate": "2026-12-14"
+  "lastDate": "2026-12-16"
  },
  "observations": [
   {
@@ -23488,9 +23488,17 @@
   },
   {
    "date": "2026-12-14",
-   "value": 25662969
+   "value": 25682949
+  },
+  {
+   "date": "2026-12-15",
+   "value": 25771581
+  },
+  {
+   "date": "2026-12-16",
+   "value": 26241872
   }
  ],
- "retrievedAt": "2026-12-18T15:11:12.260Z",
+ "retrievedAt": "2026-12-19T15:11:06.208Z",
  "stale": false
 }

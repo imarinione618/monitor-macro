@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/96",
   "methodology": "Plazo fijo totales + Inversiones a plazo constante + Inv. con opción de cancelación anticipada + Inv. con renovación por plazo determinado -Depositos CEDROS- Plazo fijo con clausula Cer (UVA)- Inv. UVA con opción de cancelación anticipada UVA sector público - Inv.UVA con opción de canc anticipada Sector privado",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-14"
+  "lastDate": "2026-12-15"
  },
  "observations": [
   {
@@ -23056,7 +23056,7 @@
   },
   {
    "date": "2026-06-30",
-   "value": 63765012.601
+   "value": 63764042.354
   },
   {
    "date": "2026-07-01",
@@ -23140,7 +23140,7 @@
   },
   {
    "date": "2026-07-31",
-   "value": 64991008.111
+   "value": 64990785.888
   },
   {
    "date": "2026-08-03",
@@ -23220,7 +23220,7 @@
   },
   {
    "date": "2026-08-31",
-   "value": 66587840.116
+   "value": 66586682.894
   },
   {
    "date": "2026-09-01",
@@ -23308,7 +23308,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 68831007.84
+   "value": 68829427.618
   },
   {
    "date": "2026-10-01",
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 70983604.284
+   "value": 70981841.061
   },
   {
    "date": "2026-11-02",
@@ -23492,9 +23492,13 @@
   },
   {
    "date": "2026-12-14",
-   "value": 70362732.751
+   "value": 70360585.751
+  },
+  {
+   "date": "2026-12-15",
+   "value": 70879927.242
   }
  ],
- "retrievedAt": "2026-12-18T15:11:12.260Z",
+ "retrievedAt": "2026-12-19T15:11:06.208Z",
  "stale": false
 }

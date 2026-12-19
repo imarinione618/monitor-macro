@@ -7596,3 +7596,15 @@
 {"seriesId":"precios.icc.gastos_generales","period":"2026-08","oldValue":1924.4505,"newValue":1924.7887,"detectedAt":"2026-12-18T15:00:39.264Z","runId":"20261218T150008Z-f424","kind":"revised"}
 {"seriesId":"precios.icc.gastos_generales","period":"2026-09","oldValue":1954.3207,"newValue":1955.8327,"detectedAt":"2026-12-18T15:00:39.264Z","runId":"20261218T150008Z-f424","kind":"revised"}
 {"seriesId":"precios.icc.gastos_generales","period":"2026-10","oldValue":1989.7214,"newValue":1992.0971,"detectedAt":"2026-12-18T15:00:39.264Z","runId":"20261218T150008Z-f424","kind":"revised"}
+{"seriesId":"comex.expo.total","period":"2026-10","oldValue":10061.313931450004,"newValue":10117.904600899998,"detectedAt":"2026-12-19T15:00:39.448Z","runId":"20261219T150007Z-05e4","kind":"revised"}
+{"seriesId":"comex.expo.rubro.pp","period":"2026-10","oldValue":2136.4301894,"newValue":2150.0327406200004,"detectedAt":"2026-12-19T15:00:39.448Z","runId":"20261219T150007Z-05e4","kind":"revised"}
+{"seriesId":"comex.expo.rubro.moa","period":"2026-10","oldValue":2778.8019178499994,"newValue":2778.7672552099993,"detectedAt":"2026-12-19T15:00:39.448Z","runId":"20261219T150007Z-05e4","kind":"revised"}
+{"seriesId":"comex.expo.rubro.moi","period":"2026-10","oldValue":2557.478696140001,"newValue":2562.376583640001,"detectedAt":"2026-12-19T15:00:39.448Z","runId":"20261219T150007Z-05e4","kind":"revised"}
+{"seriesId":"comex.expo.rubro.cye","period":"2026-10","oldValue":1386.18995379,"newValue":1436.2252658799998,"detectedAt":"2026-12-19T15:00:39.448Z","runId":"20261219T150007Z-05e4","kind":"revised"}
+{"seriesId":"comex.expo.rubro.confidencial","period":"2026-10","oldValue":1202.41317427,"newValue":1190.5027555499998,"detectedAt":"2026-12-19T15:00:39.448Z","runId":"20261219T150007Z-05e4","kind":"revised"}
+{"seriesId":"comex.expo.pais.brasil","period":"2026-10","oldValue":1213.6737267399997,"newValue":1224.04729346,"detectedAt":"2026-12-19T15:00:39.448Z","runId":"20261219T150007Z-05e4","kind":"revised"}
+{"seriesId":"comex.expo.pais.china","period":"2026-10","oldValue":1287.1515635300002,"newValue":1298.7292256100002,"detectedAt":"2026-12-19T15:00:39.448Z","runId":"20261219T150007Z-05e4","kind":"revised"}
+{"seriesId":"comex.expo.pais.eeuu","period":"2026-10","oldValue":804.4039934699997,"newValue":807.3674186799998,"detectedAt":"2026-12-19T15:00:39.448Z","runId":"20261219T150007Z-05e4","kind":"revised"}
+{"seriesId":"comex.impo.total","period":"2026-10","oldValue":6667.753039829996,"newValue":6674.611688829996,"detectedAt":"2026-12-19T15:00:51.019Z","runId":"20261219T150007Z-05e4","kind":"revised"}
+{"seriesId":"comex.impo.uso.cyl","period":"2026-10","oldValue":134.15109500999998,"newValue":141.00974401,"detectedAt":"2026-12-19T15:00:51.019Z","runId":"20261219T150007Z-05e4","kind":"revised"}
+{"seriesId":"comex.saldo","period":"2026-10","oldValue":3393.560891620008,"newValue":3443.292912070002,"detectedAt":"2026-12-19T15:01:00.370Z","runId":"20261219T150007Z-05e4","kind":"revised"}

@@ -697,8 +697,8 @@
  "meta": {
   "firstPeriod": "2012-07",
   "lastPeriod": "2026-11",
-  "retrievedAt": "2026-12-18T15:11:10.125Z",
-  "runId": "20261218T151107Z-5a95",
+  "retrievedAt": "2026-12-19T15:11:04.120Z",
+  "runId": "20261219T151101Z-200d",
   "query": "https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/10/IPCBA_base_2021100-Nivel_general_empalme.xlsx",
   "publishedAt": null,
   "stale": false

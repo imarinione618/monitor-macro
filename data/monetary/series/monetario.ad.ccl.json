@@ -20,7 +20,7 @@
   "sourceUrl": "https://argentinadatos.com/",
   "methodology": "API pública de ArgentinaDatos (https://api.argentinadatos.com/v1/cotizaciones/dolares/contadoconliqui). Se usa el precio de venta. Se descartan sábados y domingos y los días en que la fuente repite exactamente la cotización anterior (compra y venta), que son feriados sin operaciones: no se arrastran valores. Desde el 08/09/2026 la fuente fecha cada cotización un día después; se asigna al día anterior (corrección propia).",
   "firstDate": "2013-01-02",
-  "lastDate": "2026-12-16",
+  "lastDate": "2026-12-17",
   "regimeNotes": [
    "Desde el 08/09/2026 ArgentinaDatos publica cada cotización con fecha del día siguiente; se corrige asignándola al día anterior."
   ]
@@ -12565,8 +12565,12 @@
   {
    "date": "2026-12-16",
    "value": 1746.7
+  },
+  {
+   "date": "2026-12-17",
+   "value": 1748.2
   }
  ],
- "retrievedAt": "2026-12-18T15:11:24.847Z",
+ "retrievedAt": "2026-12-19T15:11:18.019Z",
  "stale": false
 }

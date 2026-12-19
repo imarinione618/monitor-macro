@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/107",
   "methodology": "Cta. Cte+Caja de Ahorro+Plazo Fijo+Inv. A plazo constante+Inv. con opción de canc. ant.+Inv. a plazo determinado+Saldo inmobilizado+Cuenta a la vista+Ordenes de Pago+Dep. en garantia+Dep. vinc. Con op. Cambiarias+Otros depositos",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-14"
+  "lastDate": "2026-12-15"
  },
  "observations": [
   {
@@ -23056,7 +23056,7 @@
   },
   {
    "date": "2026-06-30",
-   "value": 42208
+   "value": 42207
   },
   {
    "date": "2026-07-01",
@@ -23308,7 +23308,7 @@
   },
   {
    "date": "2026-09-30",
-   "value": 44756
+   "value": 44752
   },
   {
    "date": "2026-10-01",
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 45885
+   "value": 45882
   },
   {
    "date": "2026-11-02",
@@ -23480,7 +23480,7 @@
   },
   {
    "date": "2026-12-09",
-   "value": 46697
+   "value": 46698
   },
   {
    "date": "2026-12-10",
@@ -23488,13 +23488,17 @@
   },
   {
    "date": "2026-12-11",
-   "value": 46876
+   "value": 46922
   },
   {
    "date": "2026-12-14",
-   "value": 46879
+   "value": 46878
+  },
+  {
+   "date": "2026-12-15",
+   "value": 46893
   }
  ],
- "retrievedAt": "2026-12-18T15:11:12.260Z",
+ "retrievedAt": "2026-12-19T15:11:06.208Z",
  "stale": false
 }
