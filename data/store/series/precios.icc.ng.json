@@ -561,8 +561,8 @@
  "meta": {
   "firstPeriod": "2015-11",
   "lastPeriod": "2026-11",
-  "retrievedAt": "2026-12-19T15:11:02.316Z",
-  "runId": "20261219T151101Z-200d",
+  "retrievedAt": "2026-12-20T15:10:54.985Z",
+  "runId": "20261220T151054Z-d145",
   "dataset": "icc_precios_construccion",
   "query": "https://api.indec.gob.ar/v1/icc_precios_construccion?order=indicador%2Ccodigo_apertura%2Ccodigo_CPC_1%2Cclasificador%2Cnivel%2Cdescripcion%2Cperiodo%2Canio%2Cmes%2Ctipo_de_indicador%2Ctipo_de_indicador_descripcion%2Cregion%2Cunidad_de_medida",
   "publishedAt": null,

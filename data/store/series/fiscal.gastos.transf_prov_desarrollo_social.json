@@ -525,8 +525,8 @@
  "meta": {
   "firstPeriod": "2016-01",
   "lastPeriod": "2026-10",
-  "retrievedAt": "2026-12-19T15:11:03.476Z",
-  "runId": "20261219T151101Z-200d",
+  "retrievedAt": "2026-12-20T15:10:56.347Z",
+  "runId": "20261220T151054Z-d145",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/452/distribution/452.3/download/imig-mensual.csv",
   "publishedAt": null,
   "stale": false
