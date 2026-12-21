@@ -525,8 +525,8 @@
  "meta": {
   "firstPeriod": "2016-01",
   "lastPeriod": "2026-10",
-  "retrievedAt": "2026-12-20T15:10:54.259Z",
-  "runId": "20261220T151054Z-d145",
+  "retrievedAt": "2026-12-21T15:11:03.622Z",
+  "runId": "20261221T151103Z-7b73",
   "dataset": "ipi_manufacturero",
   "query": "https://api.indec.gob.ar/v1/ipi_manufacturero?tipo_de_indicador=eq.%C3%8Dndice&order=periodo%2Cindicador%2Ccuadro_web%2Ccodigo_CLaNAE_2004%2Cdescripcion%2Cserie%2Ctipo_de_indicador",
   "publishedAt": null,

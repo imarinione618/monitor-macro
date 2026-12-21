@@ -433,8 +433,8 @@
  "meta": {
   "firstPeriod": "2018-01",
   "lastPeriod": "2026-11",
-  "retrievedAt": "2026-12-20T15:10:55.081Z",
-  "runId": "20261220T151054Z-d145",
+  "retrievedAt": "2026-12-21T15:11:04.558Z",
+  "runId": "20261221T151103Z-7b73",
   "dataset": "comercio_exterior_exportacion_bienes",
   "query": "https://api.indec.gob.ar/v1/comercio_exterior_exportacion_bienes?select=Anio%2CMes%2CPeriodo%2Crubro_cod%2Csubrubro_cod%2Cpais_cod%2Cvalor_FOB%2Cvalor_FOB_null&Periodo=gte.202412&order=Anio%2CMes%2CPeriodo%2Crubro_cod%2Csubrubro_cod%2Cpais_cod",
   "publishedAt": null,

@@ -485,8 +485,8 @@
  "meta": {
   "firstPeriod": "2016-09",
   "lastPeriod": "2026-08",
-  "retrievedAt": "2026-12-20T15:10:58.049Z",
-  "runId": "20261220T151054Z-d145",
+  "retrievedAt": "2026-12-21T15:11:07.289Z",
+  "runId": "20261221T151103Z-7b73",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/185/distribution/185.1/download/cobros-pagos-bienes-servicios.csv",
   "publishedAt": null,
   "stale": false
