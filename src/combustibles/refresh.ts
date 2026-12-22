@@ -15,12 +15,13 @@
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { acquireLock } from '../ingest/lock';
+import { parsePackageShow, pickSurtidorResources, type CkanResource } from './ckan';
 import { httpLines, type LineReader } from './csv';
 import {
-  EESS_DEFS, EESS_FIRST_YEAR, EESS_PACKAGE_URL, EESS_VIGENTE_RESOURCE_ID, EESS_VIGENTE_URL, RECONCILE_EVERY_DAYS,
-  SURTIDOR_DEFS, SURTIDOR_FIRST_DAY, SURTIDOR_HISTORICO_URL, SURTIDOR_RECOMPUTE_DAYS, SURTIDOR_VIGENTES_URL,
+  EESS_DEFS, EESS_FIRST_YEAR, EESS_LAST_ANNUAL_YEAR, EESS_PACKAGE_URL, EESS_VIGENTE_RESOURCE_IDS, EESS_VIGENTE_URL, RECONCILE_EVERY_DAYS,
+  SURTIDOR_DEFS, SURTIDOR_FIRST_DAY, SURTIDOR_HISTORICO_URL, SURTIDOR_PACKAGE_URL, SURTIDOR_RECOMPUTE_DAYS, SURTIDOR_VIGENTES_URL,
 } from './defs';
-import { EessAccumulator, finalizeEess, pickEessResources, readEessCsv, type CkanResource } from './eess';
+import { EessAccumulator, finalizeEess, pickEessResources, readEessCsv } from './eess';
 import {
   EventBook, addDays, argentinaDay, closedLastDay, computeDaily, decodeState, encodeState, minuteString, readSurtidorCsv, type ReadStats,
 } from './surtidor';
@@ -144,6 +145,30 @@ function markStale(ctx: Context, defs: FuelDef[], message: string): void {
   }
 }
 
+// ── Catálogo CKAN ─────────────────────────────────────────────────────────────────────────────
+
+async function catalog(ctx: Context, url: string, label: string): Promise<CkanResource[]> {
+  return withRetries(ctx, label, async () => {
+    const response = await ctx.fetch(url, { headers: { Accept: 'application/json' }, signal: AbortSignal.timeout(60_000) });
+    if (!response.ok) throw new Error(`${label}: HTTP ${response.status}`);
+    return parsePackageShow(await response.json(), label);
+  });
+}
+
+/** URLs vigentes de los archivos Res. 314 según package_show; si el catálogo no responde, las conocidas. */
+async function surtidorUrls(ctx: Context): Promise<{ vigentes: string; historico: string }> {
+  let resources: CkanResource[];
+  try { resources = await catalog(ctx, SURTIDOR_PACKAGE_URL, 'Catálogo Res. 314'); }
+  catch (error) {
+    ctx.log(`${errorMessage(error)}; se usan las URLs conocidas`);
+    return { vigentes: SURTIDOR_VIGENTES_URL, historico: SURTIDOR_HISTORICO_URL };
+  }
+  const picked = pickSurtidorResources(resources);
+  if (!picked.vigentes) ctx.log('Catálogo Res. 314: no se encontró el recurso de precios vigentes; se usa la URL conocida');
+  if (!picked.historico) ctx.log('Catálogo Res. 314: no se encontró el recurso de precios históricos; se usa la URL conocida');
+  return { vigentes: picked.vigentes?.url ?? SURTIDOR_VIGENTES_URL, historico: picked.historico?.url ?? SURTIDOR_HISTORICO_URL };
+}
+
 // ── Surtidor (Res. 314) ───────────────────────────────────────────────────────────────────────
 
 async function refreshSurtidor(ctx: Context): Promise<CombustiblesRefreshResult['surtidor']> {
@@ -152,6 +177,7 @@ async function refreshSurtidor(ctx: Context): Promise<CombustiblesRefreshResult[
   try { state = readSurtidorState(ctx.dir); } catch (error) { ctx.log(`Surtidor: estado ilegible (${errorMessage(error)}); se reconstruye desde el histórico`); }
   const m = ctx.manifest.surtidor;
   const needHistorico = ctx.full || !state || !m.lastDay || [...previous.values()].some(s => !s) || due(m.lastHistoricoAt, ctx.now);
+  const urls = await surtidorUrls(ctx);
 
   let book: EventBook | null = null;
   let mode: 'historico' | 'vigentes' = 'vigentes';
@@ -160,7 +186,7 @@ async function refreshSurtidor(ctx: Context): Promise<CombustiblesRefreshResult[
     try {
       book = await withRetries(ctx, 'Histórico Res. 314', async () => {
         const b = new EventBook();
-        const stats = await readSurtidorCsv(ctx.readLines(SURTIDOR_HISTORICO_URL), b, ctx.today, 'Histórico Res. 314');
+        const stats = await readSurtidorCsv(ctx.readLines(urls.historico), b, ctx.today, 'Histórico Res. 314');
         ctx.log(`Histórico Res. 314: ${describe(stats)}`);
         if (!stats.used) throw new Error('Histórico Res. 314 sin eventos válidos');
         return b;
@@ -176,14 +202,14 @@ async function refreshSurtidor(ctx: Context): Promise<CombustiblesRefreshResult[
   let vigentesOk = false;
   if (mode === 'historico') {
     try {
-      const stats = await withRetries(ctx, 'Vigentes Res. 314', () => readSurtidorCsv(ctx.readLines(SURTIDOR_VIGENTES_URL), book!, ctx.today, 'Vigentes Res. 314'));
+      const stats = await withRetries(ctx, 'Vigentes Res. 314', () => readSurtidorCsv(ctx.readLines(urls.vigentes), book!, ctx.today, 'Vigentes Res. 314'));
       ctx.log(`Vigentes Res. 314: ${describe(stats)}`);
       vigentesOk = true;
     } catch (error) { ctx.log(`Vigentes Res. 314: ${errorMessage(error)}; se calcula solo con el histórico`); }
   } else {
     book = await withRetries(ctx, 'Vigentes Res. 314', async () => {
       const b = decodeState(state!);
-      const stats = await readSurtidorCsv(ctx.readLines(SURTIDOR_VIGENTES_URL), b, ctx.today, 'Vigentes Res. 314');
+      const stats = await readSurtidorCsv(ctx.readLines(urls.vigentes), b, ctx.today, 'Vigentes Res. 314');
       ctx.log(`Vigentes Res. 314: ${describe(stats)}`);
       return b;
     });
@@ -221,16 +247,6 @@ async function refreshSurtidor(ctx: Context): Promise<CombustiblesRefreshResult[
 
 // ── EESS (Res. 1104) ──────────────────────────────────────────────────────────────────────────
 
-async function eessResources(ctx: Context): Promise<CkanResource[]> {
-  return withRetries(ctx, 'Catálogo Res. 1104', async () => {
-    const response = await ctx.fetch(EESS_PACKAGE_URL, { headers: { Accept: 'application/json' }, signal: AbortSignal.timeout(60_000) });
-    if (!response.ok) throw new Error(`Catálogo Res. 1104: HTTP ${response.status}`);
-    const body = await response.json() as { success?: boolean; result?: { resources?: CkanResource[] } };
-    if (!body.success || !Array.isArray(body.result?.resources)) throw new Error('Catálogo Res. 1104: respuesta inesperada');
-    return body.result!.resources!;
-  });
-}
-
 async function refreshEess(ctx: Context): Promise<CombustiblesRefreshResult['eess']> {
   const previous = new Map(EESS_DEFS.map(def => [def.id, readFuelSeries(def.id, ctx.dir)] as const));
   const m = ctx.manifest.eess;
@@ -241,9 +257,10 @@ async function refreshEess(ctx: Context): Promise<CombustiblesRefreshResult['ees
   }
   const annualNeeded = ctx.full || missing || !m.lastAnnualAt;
   let resources: CkanResource[] | null = null;
-  try { resources = await eessResources(ctx); }
+  try { resources = await catalog(ctx, EESS_PACKAGE_URL, 'Catálogo Res. 1104'); }
   catch (error) { if (annualNeeded) throw error; ctx.log(`${errorMessage(error)}; se usa la URL conocida del archivo vigente`); }
-  const picked = resources ? pickEessResources(resources, EESS_FIRST_YEAR, EESS_VIGENTE_RESOURCE_ID) : { annual: [], vigente: null };
+  const picked = resources ? pickEessResources(resources, EESS_FIRST_YEAR, EESS_VIGENTE_RESOURCE_IDS, EESS_LAST_ANNUAL_YEAR) : { annual: [], vigente: null };
+  if (resources && !picked.vigente) ctx.log('Catálogo Res. 1104: no se encontró el archivo vigente; se usa la URL conocida');
   const vigenteUrl = picked.vigente ?? EESS_VIGENTE_URL;
 
   // El archivo vigente prevalece sobre los anuales en los meses que se superponen (2024/12), y

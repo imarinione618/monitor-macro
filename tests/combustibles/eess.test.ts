@@ -88,7 +88,20 @@ describe('Res. 1104: promedio ponderado por volumen', () => {
       { id: 'd', name: 'Precios EESS 2004 ', url: 'u2004' },
       { id: 'e', name: 'Volumenes en EESS', url: 'vol' },
       { id: 'vig', name: 'Precios EESS desde Diciembre2024', url: 'uvig' },
-    ], 2016, 'vig');
+    ], 2016, ['vig'], 2024);
     expect(picked).toEqual({ annual: [{ year: 2016, url: 'u2016' }, { year: 2017, url: 'u2017' }], vigente: 'uvig' });
+  });
+
+  it('tras la migración del portal el vigente se llama «Precios EESS 2025 » y no se toma como anual', () => {
+    const resources = [
+      { id: 'x2024', name: 'Precios EESS 2024', url: 'u2024' },
+      { id: 'nuevo', name: 'Precios EESS 2025 ', url: 'u2025' },
+      { id: 'x2016', name: 'Precios EESS 2016', url: 'u2016' },
+    ];
+    const expected = { annual: [{ year: 2016, url: 'u2016' }, { year: 2024, url: 'u2024' }], vigente: 'u2025' };
+    expect(pickEessResources(resources, 2016, ['nuevo'], 2024)).toEqual(expected);
+    // Con un ID desconocido se reconoce por ser posterior al último anual cerrado.
+    expect(pickEessResources(resources, 2016, ['otro'], 2024)).toEqual(expected);
+    expect(pickEessResources(resources.slice(0, 1), 2016, ['otro'], 2024)).toEqual({ annual: [{ year: 2024, url: 'u2024' }], vigente: null });
   });
 });

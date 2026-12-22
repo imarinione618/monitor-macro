@@ -9,7 +9,7 @@
   "unit": "ARS por litro",
   "method": "Promedio mensual del precio de surtidor ponderado por volumen vendido, canal «Al público», sobre las declaraciones juradas de cada estación. Se excluyen registros sin movimiento, con volumen ≤ 0 o faltante, precio ≤ 0 o faltante, precios fuera de ±50% de la mediana nacional del mes para el producto y volúmenes mayores a 50 veces la mediana nacional del mes (errores de unidad). n = registros usados; con menos de 3, el valor es null.",
   "source": "Secretaría de Energía, Res. 1104/04 (precios y volúmenes de EESS), datos.energia.gob.ar",
-  "sourceUrl": "http://datos.energia.gob.ar/dataset/precios-eess---resolucion-1104-04"
+  "sourceUrl": "https://datos.energia.gob.ar/dataset/precios-eess---resolucion-1104-04"
  },
  "observations": [
   {
@@ -549,121 +549,125 @@
   },
   {
    "date": "2024-12",
-   "value": 1210.612744626217,
-   "n": 3940
+   "value": 1210.606423044667,
+   "n": 3941
   },
   {
    "date": "2025-01",
-   "value": 1233.6046873626508,
-   "n": 3925
+   "value": 1233.6615779748493,
+   "n": 3927
   },
   {
    "date": "2025-02",
-   "value": 1261.168143824333,
-   "n": 3924
+   "value": 1261.2046327109988,
+   "n": 3926
   },
   {
    "date": "2025-03",
-   "value": 1286.5310492869833,
-   "n": 3930
+   "value": 1286.5756169183396,
+   "n": 3932
   },
   {
    "date": "2025-04",
-   "value": 1308.6217119045027,
-   "n": 3892
+   "value": 1308.669521652148,
+   "n": 3894
   },
   {
    "date": "2025-05",
-   "value": 1281.6271627266306,
-   "n": 3929
+   "value": 1281.6786643149892,
+   "n": 3931
   },
   {
    "date": "2025-06",
-   "value": 1325.5502127826069,
-   "n": 3889
+   "value": 1325.630423134005,
+   "n": 3891
   },
   {
    "date": "2025-07",
-   "value": 1387.4685404278916,
-   "n": 3912
+   "value": 1387.525317334058,
+   "n": 3914
   },
   {
    "date": "2025-08",
-   "value": 1473.1317544016376,
-   "n": 3875
-  },
-  {
-   "date": "2025-09",
-   "value": 1521.770030667356,
-   "n": 3919
-  },
-  {
-   "date": "2025-10",
-   "value": 1563.8464669980974,
-   "n": 3903
-  },
-  {
-   "date": "2025-11",
-   "value": 1695.0883675852847,
-   "n": 3890
-  },
-  {
-   "date": "2025-12",
-   "value": 1746.5600934460138,
-   "n": 3904
-  },
-  {
-   "date": "2026-01",
-   "value": 1757.2911892511413,
-   "n": 3919
-  },
-  {
-   "date": "2026-02",
-   "value": 1823.4690087237807,
-   "n": 3900
-  },
-  {
-   "date": "2026-03",
-   "value": 2207.0438539283105,
-   "n": 3885
-  },
-  {
-   "date": "2026-04",
-   "value": 2226.637258474653,
-   "n": 3893
-  },
-  {
-   "date": "2026-05",
-   "value": 2266.997729128818,
+   "value": 1473.1845669452584,
    "n": 3877
   },
   {
+   "date": "2025-09",
+   "value": 1521.7832525868437,
+   "n": 3922
+  },
+  {
+   "date": "2025-10",
+   "value": 1563.8549143176745,
+   "n": 3906
+  },
+  {
+   "date": "2025-11",
+   "value": 1695.1473468817944,
+   "n": 3894
+  },
+  {
+   "date": "2025-12",
+   "value": 1746.5832815500755,
+   "n": 3908
+  },
+  {
+   "date": "2026-01",
+   "value": 1757.379040992521,
+   "n": 3922
+  },
+  {
+   "date": "2026-02",
+   "value": 1823.5032758097395,
+   "n": 3903
+  },
+  {
+   "date": "2026-03",
+   "value": 2207.2702073559826,
+   "n": 3888
+  },
+  {
+   "date": "2026-04",
+   "value": 2226.6666601349316,
+   "n": 3899
+  },
+  {
+   "date": "2026-05",
+   "value": 2266.519731615586,
+   "n": 3884
+  },
+  {
    "date": "2026-06",
-   "value": 2265.895089184019,
-   "n": 3860
+   "value": 2265.3016232334903,
+   "n": 3868
   },
   {
    "date": "2026-07",
-   "value": 2262.475714904873,
-   "n": 3839
+   "value": 2262.1562213391217,
+   "n": 3853
   },
   {
    "date": "2026-08",
-   "value": 2282.2139705668,
-   "n": 3798
+   "value": 2282.121894191984,
+   "n": 3827
   },
   {
    "date": "2026-09",
-   "value": 2365.8383589876935,
-   "n": 3703
+   "value": 2365.4116396360414,
+   "n": 3764
   },
   {
    "date": "2026-10",
-   "value": 2419.8312034190158,
-   "n": 3295
+   "value": 2418.780534148734,
+   "n": 3636
+  },
+  {
+   "date": "2026-11",
+   "value": 2433.245686719688,
+   "n": 3484
   }
  ],
- "retrievedAt": "2026-11-22T15:00:56.018Z",
- "stale": true,
- "error": "HTTP 404 al descargar precios-eess-2025-.csv"
+ "retrievedAt": "2026-12-22T18:40:13.867Z",
+ "stale": false
 }

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { parseCsvLine } from '../../src/combustibles/csv';
-import { surtidorId } from '../../src/combustibles/defs';
+import { pickSurtidorResources } from '../../src/combustibles/ckan';
+import { SURTIDOR_HISTORICO_RESOURCE_IDS, SURTIDOR_VIGENTES_RESOURCE_IDS, surtidorId } from '../../src/combustibles/defs';
 import {
   EventBook, argentinaDay, closedLastDay, computeDaily, dayNumber, decodeState, encodeState, median, parseVigencia, readSurtidorCsv,
 } from '../../src/combustibles/surtidor';
@@ -188,5 +189,22 @@ describe('estado persistido', () => {
     expect(state.events['1|super']!.split(';')[0]).toBe('2024-04-06 11:00=141');
     const restored = decodeState(JSON.parse(JSON.stringify(state)));
     expect(computeDaily(restored, '2024-05-04', '2024-10-31')).toEqual(computeDaily(full, '2024-05-04', '2024-10-31'));
+  });
+});
+
+describe('pickSurtidorResources', () => {
+  it('elige vigentes e histórico por ID conocido o, si cambió, por nombre', () => {
+    const migrated = [
+      { id: SURTIDOR_VIGENTES_RESOURCE_IDS[0]!, name: 'Precios en Surtidor - Resolución 314/2016', url: 'uvig' },
+      { id: SURTIDOR_HISTORICO_RESOURCE_IDS[0]!, name: 'Precios Historicos', url: 'uhist' },
+    ];
+    expect(pickSurtidorResources(migrated)).toEqual({ vigentes: migrated[0], historico: migrated[1] });
+    const renamed = [
+      { id: 'nuevo-1', name: 'Precios  Históricos ', url: 'h' },
+      { id: 'nuevo-2', name: 'Precios en surtidor - Resolucion 314/2016', url: 'v' },
+      { id: 'nuevo-3', name: 'Shapefile', url: 's' },
+    ];
+    expect(pickSurtidorResources(renamed)).toEqual({ vigentes: renamed[1], historico: renamed[0] });
+    expect(pickSurtidorResources([])).toEqual({ vigentes: null, historico: null });
   });
 });

@@ -7,18 +7,39 @@
  */
 import type { FuelDef, FuelProduct, FuelScope } from './types';
 
-export const SURTIDOR_DATASET_URL = 'http://datos.energia.gob.ar/dataset/precios-en-surtidor';
-export const SURTIDOR_VIGENTES_URL = 'http://datos.energia.gob.ar/dataset/1c181390-5045-475e-94dc-410429be4b17/resource/80ac25de-a44a-4445-9215-090cf55cfda5/download/precios-en-surtidor-resolucin-3142016.csv';
-export const SURTIDOR_HISTORICO_URL = 'http://datos.energia.gob.ar/dataset/1c181390-5045-475e-94dc-410429be4b17/resource/f8dda0d5-2a9f-4d34-b79b-4e63de3995df/download/precios-historicos.csv';
+/*
+ * Las URLs de descarga se resuelven en cada corrida con package_show (por slug del dataset): la
+ * migración del portal (CKAN 2.11, fines de nov-2026) cambió los IDs de dataset y de recurso, y los
+ * archivos ahora llevan un sufijo numérico que cambia con cada carga (…_237.csv). Los recursos se
+ * eligen por ID conocido (el más nuevo primero) y, si no aparece, por nombre. Las URLs fijas son solo
+ * respaldo si el catálogo no responde.
+ */
+export const ENERGIA_CKAN_URL = 'https://datos.energia.gob.ar';
+const packageShow = (id: string) => `${ENERGIA_CKAN_URL}/api/3/action/package_show?id=${id}`;
+
+export const SURTIDOR_PACKAGE_ID = 'precios-en-surtidor';
+export const SURTIDOR_DATASET_URL = `${ENERGIA_CKAN_URL}/dataset/${SURTIDOR_PACKAGE_ID}`;
+export const SURTIDOR_PACKAGE_URL = packageShow(SURTIDOR_PACKAGE_ID);
+/** «Precios en Surtidor - Resolución 314/2016» (vigentes). Antes de la migración: 80ac25de…. */
+export const SURTIDOR_VIGENTES_RESOURCE_IDS = ['3805dd67-4b26-456f-8d9f-261ccd37bb4a', '80ac25de-a44a-4445-9215-090cf55cfda5'];
+/** «Precios Historicos». Antes de la migración: f8dda0d5…. */
+export const SURTIDOR_HISTORICO_RESOURCE_IDS = ['d73d28c3-e8aa-45d6-a98c-ad38df501827', 'f8dda0d5-2a9f-4d34-b79b-4e63de3995df'];
+export const SURTIDOR_VIGENTES_URL = 'https://datos.energia.gob.ar/dataset/ae44cdea-0226-4a9d-8821-b32e719de6af/resource/3805dd67-4b26-456f-8d9f-261ccd37bb4a/download/precios_en_surtidor_resolucion_3142016_237.csv';
+export const SURTIDOR_HISTORICO_URL = 'https://datos.energia.gob.ar/dataset/ae44cdea-0226-4a9d-8821-b32e719de6af/resource/d73d28c3-e8aa-45d6-a98c-ad38df501827/download/precios_historicos_290.csv';
 
 export const EESS_PACKAGE_ID = 'precios-eess---resolucion-1104-04';
-export const EESS_DATASET_URL = `http://datos.energia.gob.ar/dataset/${EESS_PACKAGE_ID}`;
-export const EESS_PACKAGE_URL = `http://datos.energia.gob.ar/api/3/action/package_show?id=${EESS_PACKAGE_ID}`;
-/** Recurso «Precios EESS desde Diciembre2024» (se actualiza mensualmente). */
-export const EESS_VIGENTE_RESOURCE_ID = '3cbdd364-a12c-46b7-b791-dd8e8bcfb32d';
-export const EESS_VIGENTE_URL = 'http://datos.energia.gob.ar/dataset/708f9ab4-829b-4f02-b507-f303c5bc4800/resource/3cbdd364-a12c-46b7-b791-dd8e8bcfb32d/download/precios-eess-2025-.csv';
+export const EESS_DATASET_URL = `${ENERGIA_CKAN_URL}/dataset/${EESS_PACKAGE_ID}`;
+export const EESS_PACKAGE_URL = packageShow(EESS_PACKAGE_ID);
+/**
+ * Archivo vigente (desde 2024/12, se actualiza mensualmente): «Precios EESS 2025 » tras la migración;
+ * antes «Precios EESS desde Diciembre2024» (3cbdd364…).
+ */
+export const EESS_VIGENTE_RESOURCE_IDS = ['8bce8a6b-ace4-47cc-955e-4e8d449da229', '3cbdd364-a12c-46b7-b791-dd8e8bcfb32d'];
+export const EESS_VIGENTE_URL = 'https://datos.energia.gob.ar/dataset/64e4aff8-2dba-454d-82c0-becaeae45a2d/resource/8bce8a6b-ace4-47cc-955e-4e8d449da229/download/precios_eess_2025_155.csv';
 /** Primer año de archivos anuales con columnas y productos consistentes con el resto de la serie. */
 export const EESS_FIRST_YEAR = 2016;
+/** Último archivo anual cerrado; un «Precios EESS AAAA» posterior es el vigente (si no se lo reconoce por ID). */
+export const EESS_LAST_ANNUAL_YEAR = 2024;
 
 /** Primer día calculado de la serie diaria. */
 export const SURTIDOR_FIRST_DAY = '2018-01-01';

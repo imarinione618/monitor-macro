@@ -9,7 +9,7 @@
   "unit": "ARS por litro",
   "method": "Mediana diaria del precio en surtidor (horario diurno) entre estaciones. Para cada día se toma, por estación, el último precio declarado con fecha de vigencia hasta el cierre del día (precio vigente, sin interpolar). Se excluye la estación si ese precio tiene más de 90 días, si es ≤ 0 o si cae fuera de ±50% de la mediana nacional del día para el producto. n = estaciones usadas; con menos de 3, el valor es null.",
   "source": "Secretaría de Energía, Res. 314/2016 (precios en surtidor), datos.energia.gob.ar",
-  "sourceUrl": "http://datos.energia.gob.ar/dataset/precios-en-surtidor",
+  "sourceUrl": "https://datos.energia.gob.ar/dataset/precios-en-surtidor",
   "breaks": [
    {
     "date": "2025-07-01",
@@ -16262,9 +16262,118 @@
    "date": "2026-11-23",
    "value": 2467,
    "n": 773
+  },
+  {
+   "date": "2026-11-24",
+   "value": 2467,
+   "n": 773
+  },
+  {
+   "date": "2026-11-25",
+   "value": 2467.5,
+   "n": 772
+  },
+  {
+   "date": "2026-11-26",
+   "value": 2467.5,
+   "n": 772
+  },
+  {
+   "date": "2026-11-27",
+   "value": 2468,
+   "n": 771
+  },
+  {
+   "date": "2026-11-28",
+   "value": 2468,
+   "n": 771
+  },
+  {
+   "date": "2026-11-29",
+   "value": 2468,
+   "n": 771
+  },
+  {
+   "date": "2026-11-30",
+   "value": 2468,
+   "n": 770
+  },
+  {
+   "date": "2026-12-01",
+   "value": 2468,
+   "n": 768
+  },
+  {
+   "date": "2026-12-02",
+   "value": 2468,
+   "n": 768
+  },
+  {
+   "date": "2026-12-03",
+   "value": 2468,
+   "n": 768
+  },
+  {
+   "date": "2026-12-04",
+   "value": 2468,
+   "n": 768
+  },
+  {
+   "date": "2026-12-05",
+   "value": 2468.5,
+   "n": 766
+  },
+  {
+   "date": "2026-12-06",
+   "value": 2468.5,
+   "n": 766
+  },
+  {
+   "date": "2026-12-07",
+   "value": 2469,
+   "n": 764
+  },
+  {
+   "date": "2026-12-08",
+   "value": 2469,
+   "n": 764
+  },
+  {
+   "date": "2026-12-09",
+   "value": 2469,
+   "n": 764
+  },
+  {
+   "date": "2026-12-10",
+   "value": 2469,
+   "n": 764
+  },
+  {
+   "date": "2026-12-11",
+   "value": 2469,
+   "n": 764
+  },
+  {
+   "date": "2026-12-12",
+   "value": 2469,
+   "n": 764
+  },
+  {
+   "date": "2026-12-13",
+   "value": 2469,
+   "n": 764
+  },
+  {
+   "date": "2026-12-14",
+   "value": 2469,
+   "n": 764
+  },
+  {
+   "date": "2026-12-15",
+   "value": 2469,
+   "n": 764
   }
  ],
- "retrievedAt": "2026-11-26T15:01:11.712Z",
- "stale": true,
- "error": "HTTP 404 al descargar precios-en-surtidor-resolucin-3142016.csv"
+ "retrievedAt": "2026-12-22T18:42:39.975Z",
+ "stale": false
 }

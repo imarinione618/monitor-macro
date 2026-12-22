@@ -2,7 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import {
-  EESS_PACKAGE_URL, EESS_VIGENTE_RESOURCE_ID, FUEL_DEFS, SURTIDOR_HISTORICO_URL, SURTIDOR_VIGENTES_URL, eessId, surtidorId,
+  EESS_PACKAGE_URL, EESS_VIGENTE_RESOURCE_IDS, FUEL_DEFS, SURTIDOR_HISTORICO_RESOURCE_IDS, SURTIDOR_HISTORICO_URL, SURTIDOR_PACKAGE_URL,
+  SURTIDOR_VIGENTES_RESOURCE_IDS, SURTIDOR_VIGENTES_URL, eessId, surtidorId,
 } from '../../src/combustibles/defs';
 import { diffObservations, refreshCombustibles } from '../../src/combustibles/refresh';
 import { readFuelManifest, readFuelSeries, readFuelStore, readSurtidorState } from '../../src/combustibles/store';
@@ -27,6 +28,9 @@ function history(until: string): Ev[] {
 }
 const latestPerKey = (events: Ev[]) => [...new Map(events.map(e => [`${e.station}|${e.product}`, e])).values()];
 
+// El portal cambia el nombre de archivo con cada carga: las URLs se toman de package_show.
+const VIG_URL = 'http://test/precios_en_surtidor_resolucion_3142016_238.csv';
+const HIST_URL = 'http://test/precios_historicos_291.csv';
 const ANNUAL_URL = 'http://test/eess-2023.csv';
 const EESS_VIG_URL = 'http://test/eess-vigente.csv';
 function eessRows(periods: string[], price: number): EessRow[] {
@@ -51,12 +55,16 @@ function server(initial: Record<string, Body>) {
 function baseRoutes(): Record<string, Body> {
   const hist = history('2024-03-05');
   return {
-    [SURTIDOR_HISTORICO_URL]: historicoCsv(hist),
-    [SURTIDOR_VIGENTES_URL]: vigentesCsv([...latestPerKey(hist), { station: 3, product: '2', price: 180, at: '2024-03-08 10:00' }]),
+    [SURTIDOR_PACKAGE_URL]: JSON.stringify({ success: true, result: { resources: [
+      { id: SURTIDOR_VIGENTES_RESOURCE_IDS[0], name: 'Precios en Surtidor - Resolución 314/2016', url: VIG_URL },
+      { id: SURTIDOR_HISTORICO_RESOURCE_IDS[0], name: 'Precios Historicos', url: HIST_URL },
+    ] } }),
+    [HIST_URL]: historicoCsv(hist),
+    [VIG_URL]: vigentesCsv([...latestPerKey(hist), { station: 3, product: '2', price: 180, at: '2024-03-08 10:00' }]),
     [EESS_PACKAGE_URL]: JSON.stringify({ success: true, result: { resources: [
       { id: 'anual', name: 'Precios EESS 2023', url: ANNUAL_URL },
       { id: 'viejo', name: 'Precios EESS 2015', url: 'http://test/eess-2015.csv' },
-      { id: EESS_VIGENTE_RESOURCE_ID, name: 'Precios EESS desde Diciembre2024', url: EESS_VIG_URL },
+      { id: EESS_VIGENTE_RESOURCE_IDS[0], name: 'Precios EESS 2025 ', url: EESS_VIG_URL },
     ] } }),
     [ANNUAL_URL]: eessAnualCsv(eessRows(['2023/11', '2023/12'], 500)),
     [EESS_VIG_URL]: eessVigenteCsv(eessRows(['2023/12', '2024/01'], 600)),
@@ -100,7 +108,7 @@ describe('refreshCombustibles', () => {
 
     // 2) Día siguiente: solo vigentes + estado. Llega tarde un cambio fechado el 6/3 → revisión.
     calls.length = 0;
-    routes.set(SURTIDOR_VIGENTES_URL, vigentesCsv([
+    routes.set(VIG_URL, vigentesCsv([
       ...latestPerKey(history('2024-03-05')),
       { station: 3, product: '2', price: 180, at: '2024-03-08 10:00' },
       { station: 1, product: '2', price: 230, at: '2024-03-06 09:00' },
@@ -108,7 +116,7 @@ describe('refreshCombustibles', () => {
     ]));
     const second = await refreshCombustibles({ ...opts, now: at('2024-03-11T15:00:00Z') });
     expect(second).toMatchObject({ ok: true, surtidor: { mode: 'vigentes', lastDay: '2024-03-09' }, eess: { skipped: true } });
-    expect(calls).toEqual([SURTIDOR_VIGENTES_URL]);
+    expect(calls).toEqual([SURTIDOR_PACKAGE_URL, VIG_URL]);
     const revisions = revisionsOf(dir);
     expect(revisions.find(r => r.id === SUPER && r.date === '2024-03-06')).toMatchObject({ oldValue: 179.5, newValue: 180.5, kind: 'revised', oldN: 6, newN: 6 });
     // Fechas nuevas (8 y 9/3) no son revisiones.
@@ -118,7 +126,7 @@ describe('refreshCombustibles', () => {
     expect(updated.observations[0]!.date).toBe('2018-01-01');
 
     // 3) Falla de la descarga: se conserva el último conjunto válido, marcado stale.
-    routes.set(SURTIDOR_VIGENTES_URL, () => new Response('error', { status: 500 }));
+    routes.set(VIG_URL, () => new Response('error', { status: 500 }));
     const failed = await refreshCombustibles({ ...opts, now: at('2024-03-12T15:00:00Z') });
     expect(failed.ok).toBe(false);
     expect(failed.surtidor.error).toMatch(/HTTP 500/);
@@ -136,12 +144,26 @@ describe('refreshCombustibles', () => {
     const { routes, fetcher } = server(baseRoutes());
     const opts = { dir, log: quiet, fetch: fetcher, retries: 0 };
     await refreshCombustibles({ ...opts, now: at('2024-03-10T15:00:00Z') });
-    routes.set(SURTIDOR_HISTORICO_URL, () => new Response('caído', { status: 503 }));
+    routes.set(HIST_URL, () => new Response('caído', { status: 503 }));
     const result = await refreshCombustibles({ ...opts, now: at('2024-03-18T15:00:00Z'), only: 'surtidor' });
     expect(result).toMatchObject({ ok: true, surtidor: { ok: true, mode: 'vigentes' } });
     const manifest = readFuelManifest(dir)!;
     expect(manifest.surtidor.error).toMatch(/Histórico no disponible/);
     expect(manifest.surtidor.lastHistoricoAt).toBe('2024-03-10T15:00:00.000Z');
+  });
+
+  it('si el catálogo de la Res. 314 no responde usa las URLs conocidas', async () => {
+    const dir = tmpDir();
+    const routes = baseRoutes();
+    routes[SURTIDOR_HISTORICO_URL] = routes[HIST_URL]!;
+    routes[SURTIDOR_VIGENTES_URL] = routes[VIG_URL]!;
+    delete routes[SURTIDOR_PACKAGE_URL];
+    const { calls, fetcher } = server(routes);
+    const logs: string[] = [];
+    const result = await refreshCombustibles({ dir, log: m => logs.push(m), fetch: fetcher, retries: 0, now: at('2024-03-10T15:00:00Z'), only: 'surtidor' });
+    expect(result).toMatchObject({ ok: true, surtidor: { ok: true, mode: 'historico', lastDay: '2024-03-07' } });
+    expect(calls).toEqual([SURTIDOR_PACKAGE_URL, SURTIDOR_HISTORICO_URL, SURTIDOR_VIGENTES_URL]);
+    expect(logs.some(l => /Catálogo Res. 314: HTTP 404; se usan las URLs conocidas/.test(l))).toBe(true);
   });
 
   it('rechaza una reconstrucción que pierde más del 20% de los datos y conserva la versión anterior', async () => {
@@ -150,7 +172,7 @@ describe('refreshCombustibles', () => {
     const opts = { dir, log: quiet, fetch: fetcher, retries: 0 };
     await refreshCombustibles({ ...opts, now: at('2024-03-10T15:00:00Z') });
     const before = readFuelSeries(SUPER, dir)!;
-    routes.set(SURTIDOR_HISTORICO_URL, historicoCsv(history('2024-03-05').filter(e => e.at >= '2023-06-01')));
+    routes.set(HIST_URL, historicoCsv(history('2024-03-05').filter(e => e.at >= '2023-06-01')));
     routes.set(EESS_VIG_URL, eessVigenteCsv(eessRows(['2024/01'], 600)).replace('canal_de_comercializacion', 'canal'));
     const result = await refreshCombustibles({ ...opts, now: at('2024-03-11T15:00:00Z'), full: true });
     expect(result.surtidor).toMatchObject({ ok: false });

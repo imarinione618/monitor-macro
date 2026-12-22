@@ -8,12 +8,14 @@ Secretaría de Energía, portal CKAN `datos.energia.gob.ar` (licencia CC-BY-4.0)
 
 | Fuente | Recurso | Tamaño | Actualización | Uso |
 |---|---|---|---|---|
-| Res. 314/2016 — precios en surtidor | [Precios vigentes](http://datos.energia.gob.ar/dataset/precios-en-surtidor) (`80ac25de…`) | ~9 MB, ~36.600 filas | ~cada hora | foto del último precio declarado por estación/producto/horario |
-| Res. 314/2016 | Precios históricos (`f8dda0d5…`) | ~780 MB, 3,38 M filas | 1 vez por día | registro de cada cambio de precio |
-| Res. 1104/04 — precios y volúmenes EESS | [Precios EESS desde Diciembre 2024](http://datos.energia.gob.ar/dataset/precios-eess---resolucion-1104-04) (`3cbdd364…`) | ~134 MB | mensual, ~1 mes de rezago | declaración jurada mensual por estación (incluye YPF) |
+| Res. 314/2016 — precios en surtidor | [Precios en Surtidor - Resolución 314/2016](https://datos.energia.gob.ar/dataset/precios-en-surtidor) (`3805dd67…`; antes `80ac25de…`) | ~9 MB, ~36.600 filas | declarado «cada hora»; tras la migración, irregular (última carga 16/12/2026) | foto del último precio declarado por estación/producto/horario |
+| Res. 314/2016 | Precios Historicos (`d73d28c3…`; antes `f8dda0d5…`) | ~790 MB, 3,38 M filas | 1 vez por día (última carga 26/11/2026) | registro de cada cambio de precio |
+| Res. 1104/04 — precios y volúmenes EESS | [Precios EESS 2025](https://datos.energia.gob.ar/dataset/precios-eess---resolucion-1104-04) (`8bce8a6b…`; antes «Precios EESS desde Diciembre 2024», `3cbdd364…`) | ~149 MB | mensual, ~1 mes de rezago | declaración jurada mensual por estación (incluye YPF), desde 2024/12 |
 | Res. 1104/04 | Precios EESS 2016 … 2024 (URLs tomadas de `package_show`) | ~60 MB c/u | estáticos | historia mensual |
 
-Formatos verificados (nov-2026):
+**URLs:** no se fijan. En cada corrida se consulta `package_show` de cada dataset (slugs `precios-en-surtidor` y `precios-eess---resolucion-1104-04`) y se elige cada recurso por ID conocido (`*_RESOURCE_IDS` en `defs.ts`, el más nuevo primero) o, si no aparece, por nombre (`src/combustibles/ckan.ts`): vigentes = «…surtidor…314…», histórico = «…historic…», EESS vigente = «Precios EESS desde …» o un «Precios EESS AAAA» posterior a `EESS_LAST_ANNUAL_YEAR` (2024), que nunca se toma como anual. Motivo: la migración del portal a CKAN 2.11 (fines de nov-2026) cambió IDs de dataset y recurso y agregó un sufijo numérico al nombre de archivo que cambia con cada carga (`precios_en_surtidor_resolucion_3142016_237.csv`); con URLs fijas la ingesta falló del 27/11 al 22/12/2026. Si el catálogo no responde se usan las URLs de respaldo de `defs.ts`.
+
+Formatos verificados (nov-2026; sin cambios tras la migración, dic-2026):
 
 - Vigentes: `fecha_vigencia` = `2026-11-02 13:23:00`; columnas `indice_tiempo, idempresa, cuit, empresa, …, provincia, region, idproducto, producto, idtipohorario, tipohorario, precio, fecha_vigencia, …`.
 - Histórico: `fecha_vigencia` = `01/04/2024 10:11` (dd/mm/aaaa hh:mm); sin `cuit/region/indice_tiempo`, con `anio, mes`. **No está ordenado por fecha.** El servidor ignora `Range`: se procesa en streaming, sin guardar el archivo.

@@ -9,7 +9,7 @@
   "unit": "ARS por litro",
   "method": "Promedio mensual del precio de surtidor ponderado por volumen vendido, canal «Al público», sobre las declaraciones juradas de cada estación. Se excluyen registros sin movimiento, con volumen ≤ 0 o faltante, precio ≤ 0 o faltante, precios fuera de ±50% de la mediana nacional del mes para el producto y volúmenes mayores a 50 veces la mediana nacional del mes (errores de unidad). n = registros usados; con menos de 3, el valor es null.",
   "source": "Secretaría de Energía, Res. 1104/04 (precios y volúmenes de EESS), datos.energia.gob.ar",
-  "sourceUrl": "http://datos.energia.gob.ar/dataset/precios-eess---resolucion-1104-04"
+  "sourceUrl": "https://datos.energia.gob.ar/dataset/precios-eess---resolucion-1104-04"
  },
  "observations": [
   {
@@ -554,22 +554,22 @@
   },
   {
    "date": "2025-01",
-   "value": 1440.0871593285185,
+   "value": 1440.087159328519,
    "n": 166
   },
   {
    "date": "2025-02",
-   "value": 1473.8413456767448,
+   "value": 1473.841345676745,
    "n": 168
   },
   {
    "date": "2025-03",
-   "value": 1497.9448795204723,
+   "value": 1497.9448795204726,
    "n": 168
   },
   {
    "date": "2025-04",
-   "value": 1526.9709574710937,
+   "value": 1526.970957471094,
    "n": 171
   },
   {
@@ -594,17 +594,17 @@
   },
   {
    "date": "2025-09",
-   "value": 1702.9290431580837,
+   "value": 1702.9290431580844,
    "n": 166
   },
   {
    "date": "2025-10",
-   "value": 1736.888481165676,
+   "value": 1736.8884811656762,
    "n": 166
   },
   {
    "date": "2025-11",
-   "value": 1860.031465561975,
+   "value": 1860.0314655619752,
    "n": 166
   },
   {
@@ -614,17 +614,17 @@
   },
   {
    "date": "2026-01",
-   "value": 1878.55863517903,
+   "value": 1878.5586351790294,
    "n": 166
   },
   {
    "date": "2026-02",
-   "value": 1939.257327208318,
+   "value": 1939.2573272083175,
    "n": 166
   },
   {
    "date": "2026-03",
-   "value": 2291.6167099540035,
+   "value": 2291.6167099540025,
    "n": 166
   },
   {
@@ -634,7 +634,7 @@
   },
   {
    "date": "2026-05",
-   "value": 2337.870335091093,
+   "value": 2337.8703350910937,
    "n": 165
   },
   {
@@ -644,12 +644,12 @@
   },
   {
    "date": "2026-07",
-   "value": 2348.8605969736436,
+   "value": 2348.860596973643,
    "n": 166
   },
   {
    "date": "2026-08",
-   "value": 2354.1397397782125,
+   "value": 2354.139739778213,
    "n": 165
   },
   {
@@ -659,11 +659,15 @@
   },
   {
    "date": "2026-10",
-   "value": 2436.214553318445,
-   "n": 143
+   "value": 2421.770610005696,
+   "n": 161
+  },
+  {
+   "date": "2026-11",
+   "value": 2430.0517104172786,
+   "n": 159
   }
  ],
- "retrievedAt": "2026-11-22T15:00:56.018Z",
- "stale": true,
- "error": "HTTP 404 al descargar precios-eess-2025-.csv"
+ "retrievedAt": "2026-12-22T18:40:13.867Z",
+ "stale": false
 }

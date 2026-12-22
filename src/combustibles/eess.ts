@@ -2,6 +2,7 @@
  * Res. 1104/04 — precios y volúmenes de estaciones de servicio (declaración jurada mensual).
  * Precio de surtidor promedio ponderado por volumen, canal «Al público», por producto y ámbito.
  */
+import { findResource, normalizeName, type CkanResource } from './ckan';
 import { parseDecimal, readCsv } from './csv';
 import { CABA_PROVINCE, EESS_CHANNEL, EESS_PRODUCT_NAMES, MIN_SAMPLE, PRODUCTS, VOLUME_OUTLIER_FACTOR, eessId } from './defs';
 import { median, withinBand } from './surtidor';
@@ -105,14 +106,25 @@ export function finalizeEess(acc: EessAccumulator): Map<string, FuelObservation[
   return out;
 }
 
-export interface CkanResource { id: string; name: string; url: string }
+export type { CkanResource };
 
-/** Archivos anuales «Precios EESS AAAA» (desde `firstYear`) y el vigente, a partir de package_show. */
-export function pickEessResources(resources: CkanResource[], firstYear: number, vigenteId: string): { annual: { year: number; url: string }[]; vigente: string | null } {
-  const annual = resources
-    .map(r => ({ m: /^Precios EESS (\d{4})\s*$/.exec(r.name.trim()), url: r.url }))
-    .filter(x => x.m && Number(x.m[1]) >= firstYear)
-    .map(x => ({ year: Number(x.m![1]), url: x.url }))
+/**
+ * Archivo vigente y anuales «Precios EESS AAAA» (desde `firstYear`), a partir de package_show.
+ * Vigente: por ID conocido; si no, el recurso «… desde …»; si no, el «Precios EESS AAAA» de mayor año
+ * posterior a `lastAnnualYear` (tras la migración del portal el vigente se llama «Precios EESS 2025 »).
+ * El vigente nunca se cuenta como anual.
+ */
+export function pickEessResources(resources: CkanResource[], firstYear: number, vigenteIds: readonly string[], lastAnnualYear: number): { annual: { year: number; url: string }[]; vigente: string | null } {
+  const yearly = resources
+    .map(r => ({ r, m: /^precios eess (\d{4})$/.exec(normalizeName(r.name)) }))
+    .filter(x => x.m)
+    .map(x => ({ r: x.r, year: Number(x.m![1]) }));
+  const vigente = findResource(resources, vigenteIds, n => n.startsWith('precios eess desde'))
+    ?? yearly.filter(x => x.year > lastAnnualYear).sort((a, b) => b.year - a.year)[0]?.r
+    ?? null;
+  const annual = yearly
+    .filter(x => x.year >= firstYear && x.r.id !== vigente?.id)
+    .map(x => ({ year: x.year, url: x.r.url }))
     .sort((a, b) => a.year - b.year);
-  return { annual, vigente: resources.find(r => r.id === vigenteId)?.url ?? null };
+  return { annual, vigente: vigente?.url ?? null };
 }
