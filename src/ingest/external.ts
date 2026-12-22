@@ -14,7 +14,7 @@ export interface FeedData {
   series: Record<string, Observation[]>;
 }
 
-export type FeedLoader = (feed: FeedConfig, opts: { fetch: typeof fetch; now: () => Date }) => Promise<FeedData>;
+export type FeedLoader = (feed: FeedConfig, opts: { fetch: typeof fetch; now: () => Date; full?: boolean }) => Promise<FeedData>;
 
 /** 'YYYY-MM-DD' (primer día del período) → período canónico según frecuencia. */
 export function periodFromIndex(date: string, frequency: Frequency): Period {
@@ -86,10 +86,22 @@ const idecbaLoader: FeedLoader = async (feed, { fetch: fetcher, now }) => {
   return { feed: feed.id, url: res.sourceUrl, retrievedAt: res.retrievedAt, series: res.series };
 };
 
+const bcraCambiarioLoader: FeedLoader = async (feed, { fetch: fetcher, now, full }) => {
+  if (!feed.endpoint) throw new IngestError('config', `Feed ${feed.id} sin endpoint de la API cambiaria`);
+  const [mod, { SERIES }] = await Promise.all([
+    import(/* @vite-ignore */ '../external/bcraCambiario') as Promise<typeof import('../external/bcraCambiario')>,
+    import('../core/registry'),
+  ]);
+  const keys = [...new Set(SERIES.flatMap((s) => (s.source.kind === 'external' && s.source.feed === feed.id ? [s.source.key] : [])))];
+  const res = await mod.fetchBcraCambiario(feed.endpoint, keys, { fetch: fetcher, now, full });
+  return { feed: feed.id, url: res.url, retrievedAt: res.retrievedAt, series: res.series };
+};
+
 export const DEFAULT_LOADERS: Record<FeedConfig['kind'], FeedLoader> = {
   sspm_csv: sspmLoader,
   idecba_ipcba: idecbaLoader,
   idecba_restaurantes: idecbaLoader,
+  bcra_cambiario: bcraCambiarioLoader,
 };
 
 export function feedConfig(id: string): FeedConfig {

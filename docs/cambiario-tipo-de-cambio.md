@@ -1,6 +1,6 @@
 # Cambiario → Tipo de cambio
 
-Pestaña `/cambiario` del dashboard (la pestaña `/cambiario/balance` es el Balance cambiario de datos.gob.ar). **Solo dashboard**: nada va a Google Sheets.
+Pestaña `/cambiario` del dashboard (la pestaña `/cambiario/balance` es el Balance cambiario, desde la API Indicadores Cambiarios del BCRA). **Solo dashboard**: nada va a Google Sheets.
 
 ## Fuentes y almacenamiento
 

@@ -775,7 +775,7 @@
   },
   {
    "period": "2019-02",
-   "value": 213.89999999999998
+   "value": 213.9
   },
   {
    "period": "2019-03",
@@ -811,7 +811,7 @@
   },
   {
    "period": "2019-11",
-   "value": 396.09999999999997
+   "value": 396.1
   },
   {
    "period": "2019-12",
@@ -919,7 +919,7 @@
   },
   {
    "period": "2022-02",
-   "value": 366.592718370341
+   "value": 366.5927
   },
   {
    "period": "2022-03",
@@ -943,7 +943,7 @@
   },
   {
    "period": "2022-08",
-   "value": 452.291917441497
+   "value": 452.2919
   },
   {
    "period": "2022-09",
@@ -955,7 +955,7 @@
   },
   {
    "period": "2022-11",
-   "value": 532.451753138907
+   "value": 532.4517
   },
   {
    "period": "2022-12",
@@ -991,7 +991,7 @@
   },
   {
    "period": "2023-08",
-   "value": 777.315808574767
+   "value": 777.3158
   },
   {
    "period": "2023-09",
@@ -1063,7 +1063,7 @@
   },
   {
    "period": "2025-02",
-   "value": 593.367412450774
+   "value": 593.3674
   },
   {
    "period": "2025-03",
@@ -1136,14 +1136,18 @@
   {
    "period": "2026-08",
    "value": 808.4
+  },
+  {
+   "period": "2026-09",
+   "value": 0
   }
  ],
  "meta": {
   "firstPeriod": "2003-01",
-  "lastPeriod": "2026-08",
-  "retrievedAt": "2026-12-22T15:10:58.559Z",
-  "runId": "20261222T151055Z-ed59",
-  "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/182/distribution/182.1/download/balance-cambiario.csv",
+  "lastPeriod": "2026-09",
+  "retrievedAt": "2026-12-22T17:42:14.132Z",
+  "runId": "20261222T174212Z-9659",
+  "query": "https://api.bcra.gob.ar/indicadorescambiarios/v1/balance",
   "publishedAt": null,
   "stale": false
  }

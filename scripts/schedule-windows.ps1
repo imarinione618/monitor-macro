@@ -5,11 +5,12 @@
   misma tarea, nunca crea duplicados.
 
 .EXAMPLE
-  powershell -ExecutionPolicy Bypass -File scripts/schedule-windows.ps1 -Time 08:30
+  powershell -ExecutionPolicy Bypass -File scripts/schedule-windows.ps1 -Time 13:30
   powershell -ExecutionPolicy Bypass -File scripts/schedule-windows.ps1 -Unregister
   powershell -ExecutionPolicy Bypass -File scripts/schedule-windows.ps1 -Status
 
 .NOTES
+  - 13:30 por defecto: el CSV del IPC online se genera ≈12:55.
   - La hora es la hora local del equipo. Verificá que la zona horaria de Windows sea
     "(UTC-03:00) Buenos Aires" (Argentina no aplica horario de verano).
   - LIMITACIÓN: la tarea solo corre si el equipo está encendido y con sesión iniciada
@@ -18,7 +19,7 @@
     encender. Para actualización con el equipo apagado, ver docs/despliegue.md (GitHub Actions).
 #>
 param(
-  [string]$Time = $(if ($env:REFRESH_DAILY_TIME) { $env:REFRESH_DAILY_TIME } else { '08:30' }),
+  [string]$Time = $(if ($env:REFRESH_DAILY_TIME) { $env:REFRESH_DAILY_TIME } else { '13:30' }),
   [switch]$Unregister,
   [switch]$Status
 )
@@ -54,5 +55,5 @@ $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -MultipleInstances 
 
 # Register-ScheduledTask -Force reemplaza la definición existente: idempotente.
 Register-ScheduledTask -TaskName $TaskName -Action $action -Trigger $trigger -Settings $settings `
-  -Description 'Monitor macro Argentina: ingesta API INDEC + sincronización Google Sheets' -Force | Out-Null
+  -Description 'Monitor macro Argentina: ingesta INDEC/BCRA/externas + IPC online y publicación del dashboard' -Force | Out-Null
 Write-Output "Tarea '$TaskName' registrada: diaria a las $Time (hora local). Ver estado con -Status."

@@ -3,43 +3,43 @@
  "observations": [
   {
    "period": "2016-09",
-   "value": 0.726104
+   "value": 0.7261
   },
   {
    "period": "2016-10",
-   "value": 0.9939770000000001
+   "value": 0.9982
   },
   {
    "period": "2016-11",
-   "value": 1.0059799999999999
+   "value": 1.006
   },
   {
    "period": "2016-12",
-   "value": 0.8878189999999999
+   "value": 0.8878
   },
   {
    "period": "2017-01",
-   "value": 0.6099060000000001
+   "value": 0.6204
   },
   {
    "period": "2017-02",
-   "value": 0.542937
+   "value": 0.5429
   },
   {
    "period": "2017-03",
-   "value": 0.569219
+   "value": 0.5692
   },
   {
    "period": "2017-04",
-   "value": 0.35180599999999995
+   "value": 0.3518
   },
   {
    "period": "2017-05",
-   "value": 0.29032100000000005
+   "value": 0.2903
   },
   {
    "period": "2017-06",
-   "value": 0.29002799999999995
+   "value": 0.29
   },
   {
    "period": "2017-07",
@@ -155,79 +155,79 @@
   },
   {
    "period": "2019-11",
-   "value": 1
+   "value": 1.4116
   },
   {
    "period": "2019-12",
-   "value": 1
+   "value": 1.2614
   },
   {
    "period": "2020-01",
-   "value": 3
+   "value": 3.1545
   },
   {
    "period": "2020-02",
-   "value": 2
+   "value": 1.589
   },
   {
    "period": "2020-03",
-   "value": 3
+   "value": 2.6407
   },
   {
    "period": "2020-04",
-   "value": 2
+   "value": 2.1099
   },
   {
    "period": "2020-05",
-   "value": 1
+   "value": 1.1941
   },
   {
    "period": "2020-06",
-   "value": 0
+   "value": 0.2128
   },
   {
    "period": "2020-07",
-   "value": 1
+   "value": 0.6408
   },
   {
    "period": "2020-08",
-   "value": 1
+   "value": 0.824
   },
   {
    "period": "2020-09",
-   "value": 1
+   "value": 1.425
   },
   {
    "period": "2020-10",
-   "value": 2
+   "value": 1.5124
   },
   {
    "period": "2020-11",
-   "value": 1.611951
+   "value": 1.612
   },
   {
    "period": "2020-12",
-   "value": 2.296892
+   "value": 2.2969
   },
   {
    "period": "2021-01",
-   "value": 1.9660300000000002
+   "value": 1.966
   },
   {
    "period": "2021-02",
-   "value": 1.204919
+   "value": 1.2049
   },
   {
    "period": "2021-03",
-   "value": 1.069562
+   "value": 1.0696
   },
   {
    "period": "2021-04",
-   "value": 1.350291
+   "value": 1.3503
   },
   {
    "period": "2021-05",
-   "value": 1.981966
+   "value": 1.982
   },
   {
    "period": "2021-06",
@@ -480,14 +480,18 @@
   {
    "period": "2026-08",
    "value": 157.6622
+  },
+  {
+   "period": "2026-09",
+   "value": 188.2183
   }
  ],
  "meta": {
   "firstPeriod": "2016-09",
-  "lastPeriod": "2026-08",
-  "retrievedAt": "2026-12-22T15:10:58.967Z",
-  "runId": "20261222T151055Z-ed59",
-  "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/185/distribution/185.1/download/cobros-pagos-bienes-servicios.csv",
+  "lastPeriod": "2026-09",
+  "retrievedAt": "2026-12-22T17:42:14.938Z",
+  "runId": "20261222T174212Z-9659",
+  "query": "https://api.bcra.gob.ar/indicadorescambiarios/v1/mercado",
   "publishedAt": null,
   "stale": false
  }

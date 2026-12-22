@@ -1,19 +1,19 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-09_
+_Última actualización: 2026-12-22_
 
 ## Operativo y verificado contra servicios reales
 
 | Componente | Estado |
 |---|---|
 | **Ingesta API INDEC** | 14 datasets. 142 series (137 de la API + 5 derivadas); 3 series del IPI minero incorporadas y verificadas el 2026-11-04. |
-| **Google Sheets** | 4 documentos creados en Mi unidad (OAuth de usuario). Idempotencia, preservación de pestañas y gráficos manuales y propagación de revisiones verificadas en los documentos reales. |
+| **Google Sheets** | **Fuera de uso desde 2026-12-22** (decisión del usuario: no los usa). La actualización diaria ya no corre `sheets:sync`; los 4 documentos quedan con los datos de su última sincronización. El código (`src/sheets/`, `npm run sheets:*`) sigue en el repositorio. |
 | **Dashboard** | Sitio estático (`out/`) con datos reales; secciones con pestañas en Monetario (tres) y Cambiario (tipo de cambio y balance cambiario); subruta y escaneo de secretos OK. Publicación mediante GitHub Pages. |
 | **BCRA / Monetario** | 85 series oficiales, 440.224 observaciones reales; ingesta y catálogo independientes de Sheets. Incluye Otros198 y cálculos con componentes vigentes para resúmenes discontinuados en mayo. |
 | **Validación** | Más de 50 cifras contrastadas con informes del INDEC y con variaciones publicadas por la API: coinciden dentro del redondeo. Hallazgos A1, A3, A4 y B2 corregidos; A2 documentado. Ver `docs/validacion.md`. |
 | **Pruebas** | 663 pruebas aprobadas y 6 omitidas en CI (run 41902449530, 2026-11-04): core, ingest, monetary, sheets, web, validation; build estático y TypeScript OK. |
 
-### Documentos de Google Sheets
+### Documentos de Google Sheets (fuera de uso)
 Los 4 documentos (Actividad, Mercado laboral, Precios, Comercio exterior) están en Mi unidad del usuario. Sus IDs y links están en `config/sheets.local.json`, archivo local que no se publica.
 
 ### Dashboard publicado
@@ -118,18 +118,42 @@ Publicación inicial completada el 2026-11-04:
 - Refactor: `refreshCaucion` usa el actualizador genérico `src/monetary/standalone.ts`, compartido con ITCRM y CCL. Monetario excluye las series `fx` (su HTML no crece). `/cambiario` pesa ~1 MB.
 - Validación: 1.704 pruebas aprobadas (nuevas en `tests/monetary/fx.test.ts`). TypeScript y build estático OK. Páginas renderizadas en Edge headless e inspeccionadas.
 
+### Balance cambiario desde la API del BCRA — 2026-12-22
+
+- La pestaña **Cambiario → Balance cambiario** deja de leer los CSV 182.1/184.1/185.1 de datos.gob.ar y pasa a la **API Indicadores Cambiarios v1 del BCRA** (`https://api.bcra.gob.ar/indicadorescambiarios/v1`, [documentación](https://www.bcra.gob.ar/documentacion-apis/?fileName=indicadorescambiarios-v1)). Menos rezago: balance y servicios por tipo hasta **sep-2026** y cobros/pagos de bienes por sector hasta **oct-2026** (datos.gob.ar llegaba a ago-2026).
+- Tres feeds (`bcra.balance_cambiario`, `bcra.mc_sectores`, `bcra.mc_conceptos`) con cargador propio (`src/external/bcraCambiario.ts`): un pedido por mes y árbol; mes no publicado = todos los montos en 0 (o `[]` en sectores). Caché en `data/cache/bcra-cambiario` (fuera de git): se vuelven a pedir los últimos 24 meses si el caché tiene más de 12 h; el resto, solo con `--full`. Historia completa (desde 2003) en ~30 s.
+- **IDs sin cambios** (127 series); cambia `source.key`: suma con signo de códigos de la API (p. ej. capital y financiera = `2003+3014`; pagos del árbol «sectores» = `-0/1003`). El maestro de sectores responde HTTP 500: el código de cada sector se mapeó contra el CSV 184.1 (coincidencia exacta en toda la historia; «Otros del SPNF» = sectores 22 + 29).
+- **Diferencias con el CSV anterior** (la API trae la versión vigente del BCRA): sectores idénticos; en el balance, revisiones históricas sobre todo en 2003–2012 y reclasificaciones entre conceptos financieros (canje / otros movimientos / FAE del sector financiero, y en 2024-07, 2025-01 y 2025-07 entre «otras operaciones del sector público» e intereses) con totales de reservas iguales. «Pagos de servicios: total» ahora es la suma de la apertura por tipo (difiere de los egresos de servicios del balance; nota en la serie). Los ~11.600 registros de revisión de este cambio de fuente (casi todos redondeo a 4 decimales) se quitaron de `revisions.jsonl`.
+- Identidades verificadas con la API (`tests/validation/cambiario-identities.test.ts`); la cuenta financiera tiene hasta 5,2 millones de USD de redondeo (jul-2022). Tests del cliente en `tests/external/bcra-cambiario.test.ts` con respuestas reales mínimas.
+- El encabezado informa estos feeds dentro de «BCRA».
+
+### IPC online propio (alimentos, GBA) en Precios — 2026-12-22
+
+- Dos gráficos nuevos arriba de todo en **Precios**, réplica de la hoja GBA de `Visualización.xlsx` (repositorio «IPC online»): **variación semanal** y **media móvil de 30 días vs. INDEC m/m (cierre de mes)**. Ventanas 13/26/52 semanas/todo (26 por defecto), tabla, CSV, PNG y SVG.
+- Datos: `serie_diaria_gba.csv` del pipeline del IPC online (tarea «IPC online diario», 12:00; el CSV queda listo ≈12:55). `npm run ipconline:refresh` lo copia a `data/ipc-online/gba.json` (todas las columnas), registra revisiones en `revisions.jsonl` y conserva el último dato si el CSV falta, tiene otro formato, retrocede o perdió historia. Carpeta de origen: `IPC_ONLINE_DIR` en `.env` (por defecto, la ruta de OneDrive del usuario). **Solo dashboard.**
+- Cálculos en `src/core/transforms.ts` (`weeklyAverages`, `weeklyChange`, `movingAverageChange`): semanas del mes 1–7, 8–14, 15–21, 22–28, 29–fin; promedio de los días con dato. Coinciden con el Excel en todas las semanas comparables. Diferencia deliberada: la media móvil exige la ventana anterior de 30 días completa (el Excel calculaba ago Sem 1 con ventana parcial); la primera barra es ago-26 Sem 5.
+- Referencia INDEC: serie nueva `precios.ipc.div.alimentos.gba` (API INDEC, familia `ipc_divisiones_regiones`). m/m ago–nov 2026: 1,42 / 2,23 / 1,87 / 0,21 % (el Excel tenía oct y nov redondeados a 1,9 y 0,2).
+- Agregado a `scripts/update.ps1` (código de salida 6 si falla), `scripts/update.mjs`, al disparador de Pages (`data/ipc-online/**`), a Fuentes y al encabezado («IPC online»).
+- Horario: la tarea del monitor pasó de 12:00 a **13:30** (2026-12-22) para tomar el CSV del día.
+
+### Sin Google Sheets, IPC por categorías corregido y tarea a las 13:30 — 2026-12-22
+
+- **Google Sheets fuera de uso:** `sheets:sync` se quitó de `scripts/update.ps1` (también el parámetro `-SkipSheets`; el código de salida 2 queda sin uso), de `scripts/update.mjs` y de la plantilla `deploy/github-actions/update.yml` (sin secrets de Google). El conector sigue en el repositorio, inactivo.
+- **IPC núcleo, regulados y estacionales (nacional):** la tarea del 22/12 terminó con «fallas de ingesta» porque el INDEC renombró el clasificador `Estacional, Núcleo y Regulados` → `Estacionales, Núcleo y Regulados` (historia completa dic-16 a nov-26 con el nombre nuevo; códigos N/R/E y descripciones sin cambios). Selectores corregidos en `src/core/registry/precios.ts` (los IDs no cambian) y en la fixture real `tests/fixtures/real/ipc-nacional.json`. `data:check -- --dataset ipc_nacional`: 26/26 OK. `data:refresh -- --dataset ipc_nacional`: +nov-26 en las tres series, sin revisiones del histórico.
+- **Tarea de Windows** «MonitorMacroAR - Actualizacion» reprogramada a las **13:30** (`scripts/schedule-windows.ps1 -Time 13:30`, ahora también el valor por defecto). Próxima: 2026-12-23 13:30.
+
 ## Actualización programada
 - **Incidente BCRA 2026-11-20/24 (corregido el 24/11):** `monetary:refresh` falló todos los días desde el 20/11 (último dato BCRA: 17-19/11; la tarea terminó con código 4) por dos cambios de la API v4 en el catálogo `/monetarias`:
   1. `metadata.resultset.count` pasó a informar las filas **restantes desde el offset** (4037 → 1037 → 37) en vez del total; el cliente exigía el mismo `count` en cada página («Paginación del catálogo BCRA inconsistente»). Ahora acepta ambas semánticas, ancladas al total de la primera página. El endpoint de observaciones sigue informando el total.
   2. El catálogo creció a 4037 variables; 115 nuevas (IDs 1951–4020) traen `ultFechaInformada: null`. Antes una sola fila con fechas inválidas invalidaba todo el catálogo; ahora las fechas se validan solo para las series que se usan (`refresh.ts`). Ninguna de las 85 series propias está afectada.
   - Corrida manual 24/11: BCRA 85/85 (326 revisiones acumuladas), INDEC sin caché 434/434 con 21 períodos nuevos (EMAE sep-2026, publicado después de la corrida de las 12:00) y 996 revisiones (re-estimación del EMAE desestacionalizado/tendencia-ciclo), Sheets OK. Tests en `tests/monetary/ingest.test.ts`.
 - **Manual 2026-11-17:** el 16/11 fallaron IDECBA (IPCBA y restaurantes, `fetch failed` en ambos intentos) y Combustibles (surtidor Res. 314, `fetch failed`); se conservaron los últimos datos. Corrida manual completa (`scripts/update.ps1`) el 17/11 a las 09:41: 307/307 series OK, BCRA 85/85, surtidor actualizado hasta 13/11, Sheets OK, push OK — **Fin OK**.
-- **Activa y verificada:** tarea de Windows "MonitorMacroAR - Actualizacion", diaria a las **12:00** (hora de Buenos Aires).
-  - Hace ingesta, sincroniza Sheets y publica: commit y push de `data/store`, y GitHub Actions regenera el dashboard. La ingesta y Sheets se probaron con un disparo manual el 2026-11-04 a las 11:49: 13/13 datasets, 139/139 series, Sheets OK, resultado 0. La publicación se verificó por separado con el primer despliegue enlazado arriba.
+- **Activa y verificada:** tarea de Windows "MonitorMacroAR - Actualizacion", diaria a las **13:30** (hora de Buenos Aires; 12:00 hasta el 2026-12-22).
+  - Hace la ingesta (INDEC, externas, BCRA, combustibles, IPC online) y publica: commit y push de `data/` (desde 2026-12-22 ya no sincroniza Sheets), y GitHub Actions regenera el dashboard. La ingesta y Sheets se probaron con un disparo manual el 2026-11-04 a las 11:49: 13/13 datasets, 139/139 series, Sheets OK, resultado 0. La publicación se verificó por separado con el primer despliegue enlazado arriba.
   - La tarea apunta a la nueva carpeta local. Próxima ejecución confirmada al finalizar la publicación: 2026-11-05 a las 12:00.
   - Si un push falla, la siguiente corrida vuelve a intentar los commits pendientes aunque no haya datos nuevos. Los errores de preparación del commit no se ocultan con un push exitoso. Se verificaron 5 escenarios simulados de publicación y fallo sin modificar datos ni Sheets reales.
   - Log en `data/runs/update-AAAA-MM-DD.log`. Estado: `scripts/schedule-windows.ps1 -Status`.
-  - **Solo corre con el equipo encendido.** Si estaba apagado a las 12:00, corre al encenderlo.
+  - **Solo corre con el equipo encendido.** Si estaba apagado a las 13:30, corre al encenderlo.
 - **Incidente 2026-11-10/11:**
   - 10/11: la ingesta INDEC terminó con un crash nativo de Node (código -1073740791) al arrancar. Quedó un lock vencido, que la corrida siguiente reemplazó sola.
   - 11/11: la API respondió HTTP 503 PGRST002 (caché de esquema de PostgREST caída) con `Retry-After: 0`. El cliente tomaba ese 0 literal y agotaba los 4 reintentos en milisegundos.
@@ -140,7 +164,7 @@ Publicación inicial completada el 2026-11-04:
 - **Publicación tolerante a fallas (2026-11-11):**
   - Una ingesta fallida ya no frena el deploy de GitHub Pages. El test de invariantes solo avisa.
   - En el workflow, `scripts/check-freshness.ts` emite un `::warning::` por cada fuente con fallas.
-  - El encabezado del dashboard muestra la última consulta exitosa **por fuente**: INDEC, datos.gob.ar, IDECBA, BCRA, A3 Mercados y Combustibles. Si el último intento falló, la fuente aparece en rojo con ⚠ (`src/web/server/freshness.ts`).
+  - El encabezado del dashboard muestra la última consulta exitosa **por fuente**: INDEC, datos.gob.ar, IDECBA, BCRA (incluye el balance cambiario), A3 Mercados, Combustibles e IPC online. Si el último intento falló, la fuente aparece en rojo con ⚠ (`src/web/server/freshness.ts`).
 - **Lista para activar (no activa):** GitHub Actions (`deploy/github-actions/update.yml`) para actualizar con el equipo apagado. Ver `docs/despliegue.md`.
 
 ## Cambios del dashboard — 2026-11-04
@@ -155,7 +179,7 @@ Publicación inicial completada el 2026-11-04:
 - Validación: 614 pruebas aprobadas; build estático con subruta y chequeo de tipos correctos; 15 verificaciones posteriores de exportación sin secretos y layout de Sheets aprobadas. Tabla de 24 meses, gráfico y colores comprobados en navegador local.
 
 ## Decisiones pendientes del usuario
-1. **Actualización con el equipo apagado:** mover la ingesta y Sheets a GitHub Actions (`deploy/github-actions/update.yml`) si hace falta. Implica guardar el token del INDEC y el de Google como secrets del repositorio.
+1. **Actualización con el equipo apagado:** mover la ingesta a GitHub Actions (`deploy/github-actions/update.yml`) si hace falta. Implica guardar el token del INDEC como secret del repositorio; el IPC online propio seguiría dependiendo de este equipo.
 2. **Rubros de exportación:** integrar la serie mensual del ICA de datos.gob.ar (fuente INDEC, coincide exactamente con las planillas del INDEC) para tener PP/MOA/MOI/CyE con lo confidencial asignado.
 
 ## Ubicación

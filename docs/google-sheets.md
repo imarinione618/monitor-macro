@@ -1,5 +1,7 @@
 # Google Sheets — configuración y funcionamiento
 
+> **Fuera de uso desde 2026-12-22** (decisión del usuario): la actualización diaria ya no corre `sheets:sync` y los documentos dejaron de actualizarse. El código y este documento quedan como referencia.
+
 El conector (`src/sheets/`) escribe 4 documentos a partir del store normalizado (`data/store/`):
 
 | Tema | Documento | Gráfico de ejemplo |

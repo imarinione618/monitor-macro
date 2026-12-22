@@ -50,6 +50,6 @@ El ratio préstamos/depósitos privados requiere misma moneda, sector, cobertura
 
 `npm run monetary:refresh` actualiza solo BCRA. Consulta catálogo, valida esquema, descarga paginada con caché de6horas/reintentos y conserva cada último conjunto válido ante error. Revisa dos años en cada actualización; cada30días o con `--full` reconcilia la historia completa. Registra valores revisados, observaciones históricas agregadas y retiradas. Una pérdida superior al20% requiere revisión y conserva el conjunto anterior. El lock BCRA es independiente de INDEC.
 
-`npm run update` y la tarea Windows existente ejecutan ambas fuentes aun si falla una. La sincronización Sheets anterior permanece limitada a INDEC. El script Windows publica ambos directorios de datos; GitHub Pages reconstruye el dashboard. En esta ampliación no se ejecutó ninguna escritura a Sheets ni se alteró la planilla de referencia.
+`npm run update` y la tarea Windows existente ejecutan ambas fuentes aun si falla una. Google Sheets ya no se sincroniza (2026-12-22). El script Windows publica ambos directorios de datos; GitHub Pages reconstruye el dashboard. En esta ampliación no se ejecutó ninguna escritura a Sheets ni se alteró la planilla de referencia.
 
 Gráficos, tablas y CSV comparten un modelo de datos. PNG y SVG incorporan convención, unidad, rango, fuente y parcialidad, con fondo blanco. El CSV conserva precisión sin redondear y agrega fecha efectiva, marca parcial y conteo de observaciones por serie.

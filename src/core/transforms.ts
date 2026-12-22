@@ -335,3 +335,92 @@ export function atConstantPrices(nominal: Observation[], deflator: Observation[]
     return { period: o.period, value: o.value === null || dv === null || db === null || dv === 0 ? null : (o.value * db) / dv };
   });
 }
+
+// ------------------------------------------------------------------ series diarias (IPC online propio)
+// Réplica del libro «Visualización.xlsx» del IPC online (hoja GBA). Fechas ISO 'AAAA-MM-DD';
+// faltantes = null (no se interpolan). Resultados en fracción (0,01 = 1 %), sin redondear.
+
+export interface DailyPoint { date: string; value: number | null }
+
+const DAY_MS = 86_400_000;
+const dayNumber = (date: string) => Date.UTC(Number(date.slice(0, 4)), Number(date.slice(5, 7)) - 1, Number(date.slice(8, 10))) / DAY_MS;
+const daysInMonth = (year: number, month: number) => new Date(Date.UTC(year, month, 0)).getUTCDate();
+
+/** Semana del mes como en el Excel: INT((DÍA − 1) / 7) + 1 → días 1–7 = 1, …, 29–31 = 5. */
+export function weekOfMonth(date: string): number {
+  return Math.floor((Number(date.slice(8, 10)) - 1) / 7) + 1;
+}
+
+export interface WeekAverage {
+  /** Mes calendario de la semana ('AAAA-MM'). */
+  month: Period;
+  week: number;
+  /** Primer y último día calendario de la semana (la semana 5 es corta: 29 al fin de mes). */
+  from: string;
+  to: string;
+  /** Promedio simple de los días con dato (AVERAGEIFS); null si no hay ninguno. */
+  avg: number | null;
+  days: number;
+  /** Último día con dato de la semana. */
+  lastDate: string | null;
+  /** false si la semana todavía no terminó al último dato disponible (semana en curso). */
+  complete: boolean;
+}
+
+/** Promedios por semana del mes, desde la semana del primer dato hasta la del último, sin saltear semanas. */
+export function weeklyAverages(points: DailyPoint[]): WeekAverage[] {
+  const valid = points.filter((p) => p.value !== null).sort((a, b) => (a.date < b.date ? -1 : 1));
+  if (!valid.length) return [];
+  const lastData = valid.at(-1)!.date;
+  const buckets = new Map<string, { sum: number; n: number; last: string }>();
+  for (const p of valid) {
+    const k = `${p.date.slice(0, 7)}|${weekOfMonth(p.date)}`;
+    const b = buckets.get(k) ?? { sum: 0, n: 0, last: p.date };
+    b.sum += p.value!; b.n++; b.last = p.date;
+    buckets.set(k, b);
+  }
+  const out: WeekAverage[] = [];
+  let y = Number(valid[0]!.date.slice(0, 4)), m = Number(valid[0]!.date.slice(5, 7));
+  const ey = Number(lastData.slice(0, 4)), em = Number(lastData.slice(5, 7));
+  while (y < ey || (y === ey && m <= em)) {
+    const month = makePeriod(y, m, 'M');
+    const dim = daysInMonth(y, m);
+    for (let w = 1; (w - 1) * 7 < dim; w++) {
+      const from = `${month}-${String((w - 1) * 7 + 1).padStart(2, '0')}`;
+      const to = `${month}-${String(Math.min(w * 7, dim)).padStart(2, '0')}`;
+      if (from > lastData) break;
+      if (to < valid[0]!.date) continue;
+      const b = buckets.get(`${month}|${w}`);
+      out.push({ month, week: w, from, to, avg: b ? b.sum / b.n : null, days: b?.n ?? 0, lastDate: b?.last ?? null, complete: to <= lastData });
+    }
+    if (++m > 12) { m = 1; y++; }
+  }
+  return out;
+}
+
+/** Variación semanal: promedio de la semana / promedio de la semana anterior (calendario) − 1. */
+export function weeklyChange(weeks: WeekAverage[]): (number | null)[] {
+  return weeks.map((w, i) => {
+    const prev = weeks[i - 1];
+    return i === 0 || w.avg === null || !prev || prev.avg === null || prev.avg === 0 ? null : w.avg / prev.avg - 1;
+  });
+}
+
+/**
+ * Variación de la media móvil de `windowDays` días corridos al día `end`:
+ * promedio de (end − N, end] / promedio de (end − 2N, end − N] − 1 (fórmula de la columna P del Excel).
+ * Exige que la serie cubra la ventana anterior completa (primer dato ≤ end − 2N + 1); si no, null.
+ */
+export function movingAverageChange(points: DailyPoint[], end: string, windowDays = 30): number | null {
+  const e = dayNumber(end);
+  const valid = points.filter((p) => p.value !== null);
+  if (!valid.length || dayNumber(valid.reduce((a, p) => (p.date < a ? p.date : a), valid[0]!.date)) > e - 2 * windowDays + 1) return null;
+  let s1 = 0, n1 = 0, s0 = 0, n0 = 0;
+  for (const p of valid) {
+    const d = dayNumber(p.date);
+    if (d > e - windowDays && d <= e) { s1 += p.value!; n1++; }
+    else if (d > e - 2 * windowDays && d <= e - windowDays) { s0 += p.value!; n0++; }
+  }
+  if (!n1 || !n0 || s0 === 0) return null;
+  return (s1 / n1) / (s0 / n0) - 1;
+}

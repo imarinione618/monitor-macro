@@ -403,7 +403,7 @@ export async function runRefresh(opts: RefreshOptions): Promise<RefreshSummary> 
       const loader = opts.feedLoaders?.[feed.kind] ?? DEFAULT_LOADERS[feed.kind];
       let loaded;
       try {
-        loaded = await loader(feed, { fetch: opts.fetch ?? fetch, now });
+        loaded = await loader(feed, { fetch: opts.fetch ?? fetch, now, full: opts.full });
       } catch (e) {
         const err = toIngestError(e);
         status.error = { kind: err.kind, message: err.message };

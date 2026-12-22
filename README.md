@@ -2,7 +2,7 @@
 
 Sistema de monitoreo macroeconómico de Argentina con **datos oficiales del INDEC y BCRA**, con dos productos:
 
-1. **Cuatro Google Sheets por tema**, base para gráficos de presentaciones: *Argentina — Actividad*, *Mercado laboral*, *Precios* y *Comercio exterior*.
+1. **Cuatro Google Sheets por tema** (*Actividad*, *Mercado laboral*, *Precios*, *Comercio exterior*): **fuera de uso desde 2026-12-22**, ya no se sincronizan. El conector sigue en `src/sheets/`.
 2. **Un dashboard web** (Next.js + ECharts), publicado como sitio estático en **https://imarinione618.github.io/monitor-macro/**. Se genera desde los datos normalizados: no depende de Google Sheets ni expone el token del INDEC al navegador.
 
 ```
@@ -51,7 +51,7 @@ npm run sheets:sync         # crea (1.ª vez) o actualiza los 4 documentos
 | `npm run data:discover` | Releva dimensiones reales de cada endpoint → `docs/catalogo-dimensiones.md` |
 | `npm run sheets:auth` | Autorización OAuth de Google (una vez) |
 | `npm run sheets:sync` | Sincroniza los 4 Google Sheets. `-- --dry-run`: vista previa local en `data/sheets-preview/`. `-- --topic=precios` |
-| `npm run update` | Ingesta INDEC + BCRA independientes, y sincronización Sheets existente solo para INDEC |
+| `npm run update` | Ingestas INDEC, BCRA, combustibles e IPC online, independientes (sin Google Sheets) |
 | `npm run dev` | Dashboard en modo desarrollo (lee los datos en cada recarga) |
 | `npm run build` / `npm start` | Genera el sitio estático en `out/` / lo sirve en http://localhost:3000 |
 | `npm run test` | Pruebas (vitest) |
@@ -67,8 +67,8 @@ El dashboard se publica en **https://imarinione618.github.io/monitor-macro/**.
 
 ## Actualización automática
 
-- **Manual:** `powershell -ExecutionPolicy Bypass -File scripts/update.ps1`. Hace ingesta, Sheets y publicación (commit y push de `data/store`) y deja un log en `data/runs/`. `npm run update` hace solo ingesta y Sheets.
-- **Diaria en este equipo:** `powershell -ExecutionPolicy Bypass -File scripts/schedule-windows.ps1 -Time 08:30`. Registra una tarea en el Programador de tareas; es idempotente. Para ver el estado: `-Status`; para quitarla: `-Unregister`.
+- **Manual:** `powershell -ExecutionPolicy Bypass -File scripts/update.ps1`. Hace la ingesta y la publicación (commit y push de `data/`) y deja un log en `data/runs/`. `npm run update` hace solo la ingesta.
+- **Diaria en este equipo:** `powershell -ExecutionPolicy Bypass -File scripts/schedule-windows.ps1 -Time 13:30` (13:30 para tomar el IPC online del día). Registra una tarea en el Programador de tareas; es idempotente. Para ver el estado: `-Status`; para quitarla: `-Unregister`.
   - **Solo corre con el equipo encendido.** Si a esa hora estaba apagado, corre al encenderlo.
 - **Con el equipo apagado:** plantilla de GitHub Actions en `deploy/github-actions/update.yml`. Ver `docs/despliegue.md`.
 

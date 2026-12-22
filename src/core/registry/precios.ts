@@ -70,9 +70,9 @@ export const PRECIOS: SeriesDef[] = [
   // ---------------- Categorías: núcleo, regulados, estacionales; bienes y servicios (nacional)
   ...(
     [
-      ['Estacional, Núcleo y Regulados', 'N', 'nucleo', 'Núcleo', 1],
-      ['Estacional, Núcleo y Regulados', 'R', 'regulados', 'Regulados', 1],
-      ['Estacional, Núcleo y Regulados', 'E', 'estacionales', 'Estacionales', 1],
+      ['Estacionales, Núcleo y Regulados', 'N', 'nucleo', 'Núcleo', 1],
+      ['Estacionales, Núcleo y Regulados', 'R', 'regulados', 'Regulados', 1],
+      ['Estacionales, Núcleo y Regulados', 'E', 'estacionales', 'Estacionales', 1],
       ['Bienes y servicios', 'B', 'bienes', 'Bienes', 2],
       ['Bienes y servicios', 'S', 'servicios', 'Servicios', 2],
     ] as const
@@ -107,6 +107,22 @@ export const PRECIOS: SeriesDef[] = [
       notes: [IPC_NOTE, 'Las ponderaciones e incidencias por división no se derivan multiplicando ponderador × variación: usar las incidencias publicadas.'],
     }),
   ),
+  // ---------------- Divisiones COICOP por región (comparación con el IPC online propio, GBA)
+  {
+    ...ipcBase,
+    id: 'precios.ipc.div.alimentos.gba',
+    family: 'ipc_divisiones_regiones',
+    name: 'IPC — Alimentos y bebidas no alcohólicas, GBA',
+    shortName: 'Alimentos y bebidas (GBA)',
+    geography: 'GBA',
+    priority: 2,
+    source: {
+      kind: 'api',
+      dataset: 'ipc_nacional',
+      selector: { clasificador: 'COICOP Argentina 2019', nivel: 'División', codigo: '01', region: 'GBA', tipo_de_indicador: 'Indice' },
+    },
+    notes: [IPC_NOTE, 'Región GBA (Ciudad de Buenos Aires y 24 partidos del conurbano). Se usa como referencia del IPC online propio de alimentos (GBA).'],
+  },
   // ---------------- Mayoristas (SIPM)
   ...(
     [

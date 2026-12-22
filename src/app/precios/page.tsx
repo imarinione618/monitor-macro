@@ -9,6 +9,11 @@ import { readFuelStore } from '@/combustibles/store';
 import { FuelPanel } from '@/web/components/FuelPanel';
 import { IpcWaterfallPanel } from '@/web/components/IpcWaterfallPanel';
 import { buildIpcContributions, buildIpcDivisionContributions, contributionId, DIVISION_TOTAL_ID, IPC_CONTRIBUTIONS } from '@/web/lib/ipcContributions';
+import { applyTransform } from '@/core/transforms';
+import { ipcOnlineSeries } from '@/ipconline/data';
+import { readIpcOnlineSafe } from '@/ipconline/store';
+import { IpcOnlinePanel } from '@/web/components/IpcOnlinePanel';
+import { buildIpcOnlineRows } from '@/web/lib/ipcOnlineChart';
 
 // Sitio estático: se genera con los datos del store al momento del build (npm run build).
 export const dynamic = 'force-static';
@@ -17,6 +22,7 @@ export const metadata: Metadata = { title: 'Precios' };
 /** Series de una familia, excluyendo variaciones publicadas (no se re-transforman). */
 const ids = (family: string) => SERIES.filter((s) => s.family === family && s.measure !== 'published_change').map((s) => s.id);
 const NG = 'precios.ipc.ng.nacional';
+const IPC_ONLINE_INDEC_REF = 'precios.ipc.div.alimentos.gba';
 
 export default function PreciosPage() {
   const state = getStoreState();
@@ -37,14 +43,45 @@ export default function PreciosPage() {
 
   const fuel = readFuelStore().series;
 
+  // IPC online propio (alimentos, GBA): filas semanales calculadas en el build; INDEC GBA alimentos como referencia mensual.
+  const ipcOnline = readIpcOnlineSafe();
+  const indecAlimGba = getClientSeriesList([IPC_ONLINE_INDEC_REF])[0];
+  const indecMoM = indecAlimGba && !indecAlimGba.missing ? applyTransform(indecAlimGba.observations, 'M', 'pct_prev') : [];
+  const ipcOnlineRows = ipcOnline.data ? buildIpcOnlineRows(ipcOnlineSeries(ipcOnline.data), indecMoM) : [];
+  const ipcOnlineLast = ipcOnline.data?.dates.at(-1) ?? null;
+  const ipcOnlineStale = ipcOnline.status && !ipcOnline.status.ok ? `La última lectura del CSV falló (${ipcOnline.status.error}); se muestran los datos anteriores.` : undefined;
+
   return (
     <>
       <PageIntro title="Precios">
         <p>
-          IPC (base dic-2016=100), precios mayoristas (SIPM), costo de la construcción (ICC, GBA) y canastas básicas en pesos. La variación mensual de la serie
-          original es la medida oficial de inflación.
+          IPC online propio de alimentos (GBA, diario), IPC (base dic-2016=100), precios mayoristas (SIPM), costo de la construcción (ICC, GBA) y canastas básicas en
+          pesos. La variación mensual de la serie original del IPC del INDEC es la medida oficial de inflación.
         </p>
       </PageIntro>
+
+      {ipcOnlineRows.length > 0 && (
+        <>
+          <IpcOnlinePanel
+            kind="weekly"
+            title="IPC online — Alimentos y bebidas no alcohólicas: variación semanal, GBA"
+            description="Índice diario propio de precios online de alimentos y bebidas no alcohólicas (GBA). Variación del promedio de cada semana del mes respecto de la semana anterior. Es una estimación propia de alta frecuencia: no es el IPC oficial."
+            rows={ipcOnlineRows}
+            lastDate={ipcOnlineLast}
+            retrievedAt={ipcOnline.data?.retrievedAt ?? null}
+            stale={ipcOnlineStale}
+          />
+          <IpcOnlinePanel
+            kind="ma30"
+            title="IPC online — Alimentos y bebidas no alcohólicas: media móvil 30 días vs. INDEC, GBA"
+            description="Barras: variación del promedio de los últimos 30 días corridos respecto de los 30 anteriores, al último día de cada semana. Puntos: variación mensual del IPC del INDEC, Alimentos y bebidas no alcohólicas (GBA), ubicada en la última semana de cada mes."
+            rows={ipcOnlineRows}
+            lastDate={ipcOnlineLast}
+            retrievedAt={ipcOnline.data?.retrievedAt ?? null}
+            stale={ipcOnlineStale}
+          />
+        </>
+      )}
 
       <ChartPanel
         title="IPC — Nivel general por región"
