@@ -1059,46 +1059,50 @@
   },
   {
    "period": "2026-01",
-   "value": 141.47169308705827
+   "value": 141.54000206113665
   },
   {
    "period": "2026-02",
-   "value": 139.26564123425237
+   "value": 139.11841563484865
   },
   {
    "period": "2026-03",
-   "value": 139.69155017375127
+   "value": 139.7704667990766
   },
   {
    "period": "2026-04",
-   "value": 120.72397309444152
+   "value": 121.16676102377428
   },
   {
    "period": "2026-05",
-   "value": 116.44690166060919
+   "value": 116.88358205792568
   },
   {
    "period": "2026-06",
-   "value": 118.34372125728387
+   "value": 118.65527550147632
   },
   {
    "period": "2026-07",
-   "value": 131.83739549851896
+   "value": 131.80988587560182
   },
   {
    "period": "2026-08",
-   "value": 124.98773777703927
+   "value": 125.57630447293295
   },
   {
    "period": "2026-09",
-   "value": 120.26874992176921
+   "value": 120.2345739334778
+  },
+  {
+   "period": "2026-10",
+   "value": 128.84648758051304
   }
  ],
  "meta": {
   "firstPeriod": "2004-01",
-  "lastPeriod": "2026-09",
-  "retrievedAt": "2026-12-21T15:11:03.492Z",
-  "runId": "20261221T151103Z-7b73",
+  "lastPeriod": "2026-10",
+  "retrievedAt": "2026-12-22T15:10:55.440Z",
+  "runId": "20261222T151055Z-ed59",
   "dataset": "estimador-mensual-de-actividad-economica-sectores",
   "query": "https://api.indec.gob.ar/v1/estimador-mensual-de-actividad-economica-sectores?order=anio%2Cmes%2Ccodigo%2Cdescripcion%2Cperiodo%2Ctipo_de_indicador",
   "publishedAt": null,

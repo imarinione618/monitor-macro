@@ -1141,8 +1141,8 @@
  "meta": {
   "firstPeriod": "2003-01",
   "lastPeriod": "2026-08",
-  "retrievedAt": "2026-12-21T15:11:06.862Z",
-  "runId": "20261221T151103Z-7b73",
+  "retrievedAt": "2026-12-22T15:10:58.559Z",
+  "runId": "20261222T151055Z-ed59",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/182/distribution/182.1/download/balance-cambiario.csv",
   "publishedAt": null,
   "stale": false

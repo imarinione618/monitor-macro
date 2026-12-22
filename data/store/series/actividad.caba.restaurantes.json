@@ -600,8 +600,8 @@
  "meta": {
   "firstPeriod": "2015-03",
   "lastPeriod": "2026-11",
-  "retrievedAt": "2026-12-21T15:11:06.817Z",
-  "runId": "20261221T151103Z-7b73",
+  "retrievedAt": "2026-12-22T15:10:58.525Z",
+  "runId": "20261222T151055Z-ed59",
   "query": "https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/10/EE_indice_actividad_restaurante.xlsx",
   "publishedAt": null,
   "stale": false

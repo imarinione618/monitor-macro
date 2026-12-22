@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/11",
   "methodology": "Es la tasa de interés promedio ponderada por monto correspondiente a préstamos entre entidades bancarias privadas por operaciones de préstamos de efectivo hasta 15 días de plazo, a tasa de interés fija distinta de cero",
   "firstDate": "1999-01-05",
-  "lastDate": "2026-12-17"
+  "lastDate": "2026-12-18"
  },
  "observations": [
   {
@@ -27344,9 +27344,13 @@
   },
   {
    "date": "2026-12-17",
-   "value": 23.2
+   "value": 23.18
+  },
+  {
+   "date": "2026-12-18",
+   "value": 22.32
   }
  ],
- "retrievedAt": "2026-12-21T15:11:08.722Z",
+ "retrievedAt": "2026-12-22T15:11:00.095Z",
  "stale": false
 }

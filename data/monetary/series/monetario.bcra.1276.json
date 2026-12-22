@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1276",
   "methodology": "Préstamos de efectivo comprendidos en las definiciones de las cuentas: adelantos en cuenta corriente, otros adelantos, documentos a sola firma, documentos descontados, documentos comprados, hipotecarios, prendarios, personales, o a titulares del sistema de tarjetas de crédito, créditos documentarios y otros préstamos.  Las operaciones corresponden a moneda local, asociadas a cuentas SISCEN N°:  44 a 54. Para conocer la correspondencia conceptual entre las cuentas del sistema SISCEN y las definidas en el plan de cuentas mínimo vigente, se recomiendo consultar la tabla SISCEN-T0010 CORRESPONDENCIA DE CUENTAS, disponible en http://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Tabt0010.xlsla página web del BCRA",
   "firstDate": "1996-04-01",
-  "lastDate": "2026-12-16",
+  "lastDate": "2026-12-17",
   "regimeNotes": [
    "Cobertura distinta de los préstamos privados netos de intereses documentados del Informe Monetario Diario; no sumar ni formar ratios cruzados sin conciliación."
   ]
@@ -30127,7 +30127,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 116886877
+   "value": 116887430
   },
   {
    "date": "2026-11-02",
@@ -30211,7 +30211,7 @@
   },
   {
    "date": "2026-12-04",
-   "value": 119617493
+   "value": 119629450
   },
   {
    "date": "2026-12-09",
@@ -30219,25 +30219,29 @@
   },
   {
    "date": "2026-12-10",
-   "value": 120084722
+   "value": 120092242
   },
   {
    "date": "2026-12-11",
-   "value": 119539865
+   "value": 119672574
   },
   {
    "date": "2026-12-14",
-   "value": 119577853
+   "value": 119582446
   },
   {
    "date": "2026-12-15",
-   "value": 120521138
+   "value": 120315999
   },
   {
    "date": "2026-12-16",
-   "value": 120476866
+   "value": 120471384
+  },
+  {
+   "date": "2026-12-17",
+   "value": 120938945
   }
  ],
- "retrievedAt": "2026-12-21T15:11:08.722Z",
+ "retrievedAt": "2026-12-22T15:11:00.095Z",
  "stale": false
 }

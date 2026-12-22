@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/98",
   "methodology": "Depósitos de efectivo del sector privado no financiero en entidades financieras no incluidos en otros rubros. ",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-15"
+  "lastDate": "2026-12-16"
  },
  "observations": [
   {
@@ -23476,7 +23476,7 @@
   },
   {
    "date": "2026-12-04",
-   "value": 2886746
+   "value": 2886700
   },
   {
    "date": "2026-12-09",
@@ -23488,7 +23488,7 @@
   },
   {
    "date": "2026-12-11",
-   "value": 2792945
+   "value": 2790238
   },
   {
    "date": "2026-12-14",
@@ -23496,9 +23496,13 @@
   },
   {
    "date": "2026-12-15",
-   "value": 2281173
+   "value": 2281166
+  },
+  {
+   "date": "2026-12-16",
+   "value": 2326232
   }
  ],
- "retrievedAt": "2026-12-21T15:11:08.722Z",
+ "retrievedAt": "2026-12-22T15:11:00.095Z",
  "stale": false
 }
