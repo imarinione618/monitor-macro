@@ -1053,8 +1053,8 @@
  "meta": {
   "firstPeriod": "2005-01",
   "lastPeriod": "2026-10",
-  "retrievedAt": "2026-12-23T13:06:38.423Z",
-  "runId": "20261223T130638Z-abe5",
+  "retrievedAt": "2026-12-23T16:30:04.346Z",
+  "runId": "20261223T163004Z-4652",
   "dataset": "estimador-mensual-de-actividad-economica-nivel-general",
   "query": "https://api.indec.gob.ar/v1/estimador-mensual-de-actividad-economica-nivel-general?order=tipo_de_indicador_descripcion%2Canio%2Cmes%2Cperiodo%2Ctipo_de_indicador",
   "publishedAt": null,
