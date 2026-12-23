@@ -1145,8 +1145,8 @@
  "meta": {
   "firstPeriod": "2003-01",
   "lastPeriod": "2026-09",
-  "retrievedAt": "2026-12-22T17:42:14.938Z",
-  "runId": "20261222T174212Z-9659",
+  "retrievedAt": "2026-12-23T13:08:28.225Z",
+  "runId": "20261223T130638Z-abe5",
   "query": "https://api.bcra.gob.ar/indicadorescambiarios/v1/mercado",
   "publishedAt": null,
   "stale": false

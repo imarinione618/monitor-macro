@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1196",
   "methodology": "Tasa de interés promedio ponderada por saldos en cuentas corrientes remuneradas y cajas de ahorro con tasas de interés positivas de empresas prestadoras de servicios financieros en el  total de entidades informantes en SISCEN-0002. Se consideran personas jurídicas prestadoras de servicios financieros, exclusivamente, a fondos comunes de inversión, las compañías de seguros y sociedades autorizadas para actuar como fiduciario financiero.",
   "firstDate": "2018-01-02",
-  "lastDate": "2026-12-18",
+  "lastDate": "2026-12-21",
   "regimeNotes": [
    "Correspondencia Remu confirmada por Tasas!H3 de la referencia (ID1196). No es una tasa de política ni una tasa genérica de billeteras."
   ]
@@ -8695,7 +8695,7 @@
   },
   {
    "date": "2026-12-14",
-   "value": 15.43
+   "value": 15.45
   },
   {
    "date": "2026-12-15",
@@ -8712,8 +8712,12 @@
   {
    "date": "2026-12-18",
    "value": 14.69
+  },
+  {
+   "date": "2026-12-21",
+   "value": 14.71
   }
  ],
- "retrievedAt": "2026-12-22T15:11:00.095Z",
+ "retrievedAt": "2026-12-23T13:08:31.419Z",
  "stale": false
 }
