@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/5",
   "methodology": "Tipo de cambio de referencia que publica el BCRA según la Comunicación A 3500, representativo del segmento mayorista del mercado de cambios. Solo días hábiles.",
   "firstDate": "2002-03-04",
-  "lastDate": "2026-12-22"
+  "lastDate": "2026-12-24"
  },
  "observations": [
   {
@@ -24325,8 +24325,16 @@
   {
    "date": "2026-12-22",
    "value": 1627.707
+  },
+  {
+   "date": "2026-12-23",
+   "value": 1629.2208
+  },
+  {
+   "date": "2026-12-24",
+   "value": 1629.9277
   }
  ],
- "retrievedAt": "2026-12-23T16:30:10.727Z",
+ "retrievedAt": "2026-12-26T15:02:35.340Z",
  "stale": false
 }

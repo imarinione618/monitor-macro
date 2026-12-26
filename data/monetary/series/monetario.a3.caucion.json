@@ -2064,5 +2064,6 @@
   }
  ],
  "retrievedAt": "2026-12-23T16:30:12.495Z",
- "stale": false
+ "stale": true,
+ "error": "fetch failed"
 }

@@ -485,8 +485,8 @@
  "meta": {
   "firstPeriod": "2016-12",
   "lastPeriod": "2026-11",
-  "retrievedAt": "2026-12-23T16:30:05.000Z",
-  "runId": "20261223T163004Z-4652",
+  "retrievedAt": "2026-12-26T15:01:52.716Z",
+  "runId": "20261226T150141Z-ef04",
   "dataset": "ipc_nacional",
   "query": "https://api.indec.gob.ar/v1/ipc_nacional?nivel=in.(%22Nivel%20General%22%2C%22Categor%C3%ADa%22%2C%22Divisi%C3%B3n%22)&tipo_de_indicador=in.(Indice%2Cv_m)&order=clasificador%2Cnivel%2Ccodigo%2Cdescripcion%2Cperiodo%2Canio%2Cmes%2Cindicador%2Ctipo_de_indicador%2Ctipo_de_indicador_descripcion%2Cregion%2Cunidad_de_medida",
   "publishedAt": null,

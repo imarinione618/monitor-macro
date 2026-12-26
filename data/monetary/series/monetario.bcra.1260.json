@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1260",
   "methodology": "Letras y notas de liquidez emitidas por el BCRA. Referencia normativa: Comunicaciones \"A\" 6426 y \"A\" 7460. Sin saldo en circulación desde el 13/03/24.",
   "firstDate": "2018-01-02",
-  "lastDate": "2026-12-18",
+  "lastDate": "2026-12-22",
   "eligibleInstrument": true,
   "balanceSide": "liability",
   "issuer": "BCRA",
@@ -8715,8 +8715,16 @@
   {
    "date": "2026-12-18",
    "value": 0
+  },
+  {
+   "date": "2026-12-21",
+   "value": 0
+  },
+  {
+   "date": "2026-12-22",
+   "value": 0
   }
  ],
- "retrievedAt": "2026-12-23T16:30:10.727Z",
+ "retrievedAt": "2026-12-26T15:02:35.340Z",
  "stale": false
 }

@@ -1969,8 +1969,8 @@
  "meta": {
   "firstPeriod": "1986-01",
   "lastPeriod": "2026-11",
-  "retrievedAt": "2026-12-23T16:30:05.488Z",
-  "runId": "20261223T163004Z-4652",
+  "retrievedAt": "2026-12-26T15:02:09.442Z",
+  "runId": "20261226T150141Z-ef04",
   "dataset": "comercio_exterior_exportacion_bienes",
   "query": "https://api.indec.gob.ar/v1/comercio_exterior_exportacion_bienes?select=Anio%2CMes%2CPeriodo%2Crubro_cod%2Csubrubro_cod%2Cpais_cod%2Cvalor_FOB%2Cvalor_FOB_null&Periodo=gte.202412&order=Anio%2CMes%2CPeriodo%2Crubro_cod%2Csubrubro_cod%2Cpais_cod",
   "publishedAt": null,
