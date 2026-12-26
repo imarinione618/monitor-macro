@@ -1149,8 +1149,8 @@
  "meta": {
   "firstPeriod": "2003-01",
   "lastPeriod": "2026-10",
-  "retrievedAt": "2026-12-26T15:02:31.739Z",
-  "runId": "20261226T150141Z-ef04",
+  "retrievedAt": "2026-12-26T16:30:07.077Z",
+  "runId": "20261226T163003Z-1770",
   "query": "https://api.bcra.gob.ar/indicadorescambiarios/v1/sectores",
   "publishedAt": null,
   "stale": false

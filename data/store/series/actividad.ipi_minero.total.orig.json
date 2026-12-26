@@ -477,8 +477,8 @@
  "meta": {
   "firstPeriod": "2017-01",
   "lastPeriod": "2026-10",
-  "retrievedAt": "2026-12-26T15:01:49.874Z",
-  "runId": "20261226T150141Z-ef04",
+  "retrievedAt": "2026-12-26T16:30:03.480Z",
+  "runId": "20261226T163003Z-1770",
   "dataset": "ipi_minero",
   "query": "https://api.indec.gob.ar/v1/ipi_minero?tipo_de_indicador=eq.%C3%8Dndice&order=periodo%2Canio%2Cmes%2Cindicador%2Ccuadro_web%2Ccodigo_ClaNAE_2010%2Ccodigo_CPC_2_1%2Cserie%2Cdescripcion%2Ctipo_de_indicador%2Cunidad_de_medida",
   "publishedAt": null,

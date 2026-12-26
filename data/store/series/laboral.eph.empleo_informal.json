@@ -58,8 +58,8 @@
  "meta": {
   "firstPeriod": "2023-Q4",
   "lastPeriod": "2026-Q3",
-  "retrievedAt": "2026-12-26T15:01:52.297Z",
-  "runId": "20261226T150141Z-ef04",
+  "retrievedAt": "2026-12-26T16:30:03.547Z",
+  "runId": "20261226T163003Z-1770",
   "dataset": "mercado_trabajo_eph",
   "query": "https://api.indec.gob.ar/v1/mercado_trabajo_eph?order=area_geografica_nom%2Cperiodo",
   "publishedAt": null,
