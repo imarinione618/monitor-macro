@@ -449,8 +449,8 @@
  "meta": {
   "firstPeriod": "2017-07",
   "lastPeriod": "2026-09",
-  "retrievedAt": "2026-12-27T16:30:50.421Z",
-  "runId": "20261227T163004Z-0cd6",
+  "retrievedAt": "2026-12-28T16:30:48.552Z",
+  "runId": "20261228T163004Z-09fb",
   "query": "https://api.bcra.gob.ar/indicadorescambiarios/v1/balance",
   "publishedAt": null,
   "stale": false
