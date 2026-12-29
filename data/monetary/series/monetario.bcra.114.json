@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/114",
   "methodology": "Préstamos de efectivo acordados a personas físicas sin garantía hipotecaria o prendaria. No incluye los derivados de adelantos en cuenta (corriente u otras a la vista) o de la compra de documentos, ni los instrumentados bajo la modalidad de documentos a sola firma, o documentos descontados o créditos documentarios, ni los saldos deudores por el uso de tarjetas de crédito.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-21"
+  "lastDate": "2026-12-22"
  },
  "observations": [
   {
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 22537474
+   "value": 22536885
   },
   {
    "date": "2026-11-02",
@@ -23460,7 +23460,7 @@
   },
   {
    "date": "2026-11-30",
-   "value": 22858817
+   "value": 22867845
   },
   {
    "date": "2026-12-01",
@@ -23504,7 +23504,7 @@
   },
   {
    "date": "2026-12-17",
-   "value": 23129022
+   "value": 23129025
   },
   {
    "date": "2026-12-18",
@@ -23512,9 +23512,13 @@
   },
   {
    "date": "2026-12-21",
-   "value": 23047899
+   "value": 23048028
+  },
+  {
+   "date": "2026-12-22",
+   "value": 23003109
   }
  ],
- "retrievedAt": "2026-12-28T16:30:54.679Z",
+ "retrievedAt": "2026-12-29T16:30:55.226Z",
  "stale": false
 }

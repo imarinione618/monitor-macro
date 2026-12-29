@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/112",
   "methodology": "Préstamos de efectivo garantizados con hipoteca en primer grado. Incluye los préstamos instrumentados de acuerdo con el \"Manual de originación y administración de préstamos inmobiliarios - Estandarización de préstamos hipotecarios sobre la vivienda\"",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-21"
+  "lastDate": "2026-12-22"
  },
  "observations": [
   {
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 9596259
+   "value": 9596337
   },
   {
    "date": "2026-11-02",
@@ -23460,7 +23460,7 @@
   },
   {
    "date": "2026-11-30",
-   "value": 10071915
+   "value": 10072219
   },
   {
    "date": "2026-12-01",
@@ -23512,9 +23512,13 @@
   },
   {
    "date": "2026-12-21",
-   "value": 10488340
+   "value": 10488367
+  },
+  {
+   "date": "2026-12-22",
+   "value": 10531433
   }
  ],
- "retrievedAt": "2026-12-28T16:30:54.679Z",
+ "retrievedAt": "2026-12-29T16:30:55.226Z",
  "stale": false
 }

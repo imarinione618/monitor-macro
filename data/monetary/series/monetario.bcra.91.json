@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/91",
   "methodology": "Suma de total depósitos en efectivo (incluye Certificados de depósitos reprogramados), neto del Uso de Fondo Unificado de Cuentas Oficiales.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-21"
+  "lastDate": "2026-12-22"
  },
  "observations": [
   {
@@ -23392,7 +23392,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 171592025
+   "value": 171585912
   },
   {
    "date": "2026-11-02",
@@ -23460,7 +23460,7 @@
   },
   {
    "date": "2026-11-30",
-   "value": 177278616
+   "value": 177295734
   },
   {
    "date": "2026-12-01",
@@ -23500,21 +23500,25 @@
   },
   {
    "date": "2026-12-16",
-   "value": 176056723
+   "value": 176056922
   },
   {
    "date": "2026-12-17",
-   "value": 177651049
+   "value": 177654025
   },
   {
    "date": "2026-12-18",
-   "value": 177635421
+   "value": 177638449
   },
   {
    "date": "2026-12-21",
-   "value": 176281685
+   "value": 176294273
+  },
+  {
+   "date": "2026-12-22",
+   "value": 177985191
   }
  ],
- "retrievedAt": "2026-12-28T16:30:54.679Z",
+ "retrievedAt": "2026-12-29T16:30:55.226Z",
  "stale": false
 }

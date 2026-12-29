@@ -369,8 +369,8 @@
  "meta": {
   "firstPeriod": "2004-Q1",
   "lastPeriod": "2026-Q3",
-  "retrievedAt": "2026-12-28T16:30:46.705Z",
-  "runId": "20261228T163004Z-09fb",
+  "retrievedAt": "2026-12-29T16:30:47.266Z",
+  "runId": "20261229T163004Z-a7f2",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/3/distribution/3.2/download/oferta-demanda-globales-datos-desestacionalizados-valores-trimestral-base-2004.csv",
   "publishedAt": null,
   "stale": false
