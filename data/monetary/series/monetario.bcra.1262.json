@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1262",
   "methodology": "Stock de pases pasivos para el BCRA hasta el 14 de julio de 2025.",
   "firstDate": "1996-01-02",
-  "lastDate": "2026-12-23",
+  "lastDate": "2026-12-24",
   "eligibleInstrument": true,
   "balanceSide": "liability",
   "issuer": "BCRA",
@@ -30519,8 +30519,12 @@
   {
    "date": "2026-12-23",
    "value": 0
+  },
+  {
+   "date": "2026-12-24",
+   "value": 0
   }
  ],
- "retrievedAt": "2026-12-29T16:30:55.226Z",
+ "retrievedAt": "2026-12-30T16:30:59.823Z",
  "stale": false
 }

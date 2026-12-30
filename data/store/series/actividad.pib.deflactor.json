@@ -369,8 +369,8 @@
  "meta": {
   "firstPeriod": "2004-Q1",
   "lastPeriod": "2026-Q3",
-  "retrievedAt": "2026-12-29T16:30:47.396Z",
-  "runId": "20261229T163004Z-a7f2",
+  "retrievedAt": "2026-12-30T16:30:48.819Z",
+  "runId": "20261230T163005Z-c608",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/25/distribution/25.2/download/indice-precios-implicitos-oferta-demanda-globales-valores-trimestrales-base-2004.csv",
   "publishedAt": null,
   "stale": false

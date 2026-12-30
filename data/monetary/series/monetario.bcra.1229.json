@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1229",
   "methodology": "Saldo de depositos  en efectivo del sector público no financiero constituidos bajo la forma de cuenta corriente, cuentas a la vista, caja de ahorros, plazo fijo, inversiones a plazo, saldos inmovilizados y otros.",
   "firstDate": "2003-01-02",
-  "lastDate": "2026-12-22"
+  "lastDate": "2026-12-24"
  },
  "observations": [
   {
@@ -23388,7 +23388,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 41173432
+   "value": 41169037
   },
   {
    "date": "2026-11-02",
@@ -23456,7 +23456,7 @@
   },
   {
    "date": "2026-11-30",
-   "value": 44841278
+   "value": 44848179
   },
   {
    "date": "2026-12-01",
@@ -23500,7 +23500,7 @@
   },
   {
    "date": "2026-12-17",
-   "value": 43114530
+   "value": 43114520
   },
   {
    "date": "2026-12-18",
@@ -23508,13 +23508,21 @@
   },
   {
    "date": "2026-12-21",
-   "value": 40729703
+   "value": 40734283
   },
   {
    "date": "2026-12-22",
-   "value": 41035754
+   "value": 41051274
+  },
+  {
+   "date": "2026-12-23",
+   "value": 41355902
+  },
+  {
+   "date": "2026-12-24",
+   "value": 41355902
   }
  ],
- "retrievedAt": "2026-12-29T16:30:55.226Z",
+ "retrievedAt": "2026-12-30T16:30:59.823Z",
  "stale": false
 }

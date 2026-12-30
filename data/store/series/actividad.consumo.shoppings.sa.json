@@ -477,8 +477,8 @@
  "meta": {
   "firstPeriod": "2017-01",
   "lastPeriod": "2026-10",
-  "retrievedAt": "2026-12-29T16:30:47.740Z",
-  "runId": "20261229T163004Z-a7f2",
+  "retrievedAt": "2026-12-30T16:30:49.468Z",
+  "runId": "20261230T163005Z-c608",
   "query": "https://infra.datos.gob.ar/catalog/sspm/dataset/458/distribution/458.1/download/ventas-totales-nacionales-centros-compras-valores-mensuales.csv",
   "publishedAt": null,
   "stale": false

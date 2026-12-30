@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1234",
   "methodology": "Agregado monetario amplio, comprende circulante en poder del público más total de depósitos en pesos de los sectores público y privado no financieros. En 2003 y 2004 también incluye cuasimonedas.",
   "firstDate": "2003-01-02",
-  "lastDate": "2026-12-22",
+  "lastDate": "2026-12-24",
   "monthlyCompanionId": "monetario.bcra.1624"
  },
  "observations": [
@@ -23389,7 +23389,7 @@
   },
   {
    "date": "2026-10-30",
-   "value": 198483877.7972
+   "value": 198477621.7972
   },
   {
    "date": "2026-11-02",
@@ -23457,7 +23457,7 @@
   },
   {
    "date": "2026-11-30",
-   "value": 204977571.6739
+   "value": 205006547.6739
   },
   {
    "date": "2026-12-01",
@@ -23497,25 +23497,33 @@
   },
   {
    "date": "2026-12-16",
-   "value": 204754537.6144
+   "value": 204754736.6144
   },
   {
    "date": "2026-12-17",
-   "value": 206648169.3998
+   "value": 206641062.3998
   },
   {
    "date": "2026-12-18",
-   "value": 206966950.3998
+   "value": 206969978.3998
   },
   {
    "date": "2026-12-21",
-   "value": 206092355.6538
+   "value": 206105023.6538
   },
   {
    "date": "2026-12-22",
-   "value": 207922569.797
+   "value": 208058911.797
+  },
+  {
+   "date": "2026-12-23",
+   "value": 209841058.057
+  },
+  {
+   "date": "2026-12-24",
+   "value": 210001638.557
   }
  ],
- "retrievedAt": "2026-12-29T16:30:55.226Z",
+ "retrievedAt": "2026-12-30T16:30:59.823Z",
  "stale": false
 }

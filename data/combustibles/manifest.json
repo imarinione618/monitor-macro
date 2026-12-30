@@ -1,82 +1,82 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-29T16:31:08.152Z",
- "lastAttemptAt": "2026-12-29T16:31:08.152Z",
+ "updatedAt": "2026-12-30T16:31:24.625Z",
+ "lastAttemptAt": "2026-12-30T16:31:24.625Z",
  "surtidor": {
-  "lastHistoricoAt": "2026-12-22T18:40:13.867Z",
-  "lastVigentesAt": "2026-12-29T16:31:08.152Z",
-  "lastEventAt": "2026-12-16 08:30",
-  "lastDay": "2026-12-15",
-  "mode": "vigentes"
+  "lastHistoricoAt": "2026-12-30T16:31:24.625Z",
+  "lastVigentesAt": "2026-12-30T16:31:24.625Z",
+  "lastEventAt": "2026-12-28 14:01",
+  "lastDay": "2026-12-27",
+  "mode": "historico"
  },
  "eess": {
-  "lastVigenteAt": "2026-12-22T18:40:13.867Z",
+  "lastVigenteAt": "2026-12-30T16:31:24.625Z",
   "lastAnnualAt": "2026-11-06T17:03:26.197Z",
   "lastPeriod": "2026-11"
  },
  "series": {
   "combustibles.surtidor.super.nacional": {
-   "count": 3271,
+   "count": 3283,
    "firstDate": "2018-01-01",
-   "lastDate": "2026-12-15",
-   "lastValue": 2239,
-   "retrievedAt": "2026-12-29T16:31:08.152Z",
+   "lastDate": "2026-12-27",
+   "lastValue": 2237,
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.surtidor.super.caba": {
-   "count": 3271,
+   "count": 3283,
    "firstDate": "2018-01-01",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-27",
    "lastValue": 2189,
-   "retrievedAt": "2026-12-29T16:31:08.152Z",
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.surtidor.premium.nacional": {
-   "count": 3271,
+   "count": 3283,
    "firstDate": "2018-01-01",
-   "lastDate": "2026-12-15",
-   "lastValue": 2499,
-   "retrievedAt": "2026-12-29T16:31:08.152Z",
+   "lastDate": "2026-12-27",
+   "lastValue": 2494.5,
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.surtidor.premium.caba": {
-   "count": 3271,
+   "count": 3283,
    "firstDate": "2018-01-01",
-   "lastDate": "2026-12-15",
-   "lastValue": 2489,
-   "retrievedAt": "2026-12-29T16:31:08.152Z",
+   "lastDate": "2026-12-27",
+   "lastValue": 2479,
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.surtidor.gasoil_g2.nacional": {
-   "count": 3271,
+   "count": 3283,
    "firstDate": "2018-01-01",
-   "lastDate": "2026-12-15",
-   "lastValue": 2469,
-   "retrievedAt": "2026-12-29T16:31:08.152Z",
+   "lastDate": "2026-12-27",
+   "lastValue": 2459,
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.surtidor.gasoil_g2.caba": {
-   "count": 3271,
+   "count": 3283,
    "firstDate": "2018-01-01",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-27",
    "lastValue": 2379,
-   "retrievedAt": "2026-12-29T16:31:08.152Z",
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.surtidor.gasoil_g3.nacional": {
-   "count": 3271,
+   "count": 3283,
    "firstDate": "2018-01-01",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-27",
    "lastValue": 2719,
-   "retrievedAt": "2026-12-29T16:31:08.152Z",
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.surtidor.gasoil_g3.caba": {
-   "count": 3271,
+   "count": 3283,
    "firstDate": "2018-01-01",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-27",
    "lastValue": 2689,
-   "retrievedAt": "2026-12-29T16:31:08.152Z",
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.eess.super.nacional": {
@@ -84,7 +84,7 @@
    "firstDate": "2016-01",
    "lastDate": "2026-11",
    "lastValue": 2186.763170635089,
-   "retrievedAt": "2026-12-22T18:40:13.867Z",
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.eess.super.caba": {
@@ -92,7 +92,7 @@
    "firstDate": "2016-01",
    "lastDate": "2026-11",
    "lastValue": 2155.99061075643,
-   "retrievedAt": "2026-12-22T18:40:13.867Z",
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.eess.premium.nacional": {
@@ -100,7 +100,7 @@
    "firstDate": "2016-01",
    "lastDate": "2026-11",
    "lastValue": 2426.168341062699,
-   "retrievedAt": "2026-12-22T18:40:13.867Z",
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.eess.premium.caba": {
@@ -108,7 +108,7 @@
    "firstDate": "2016-01",
    "lastDate": "2026-11",
    "lastValue": 2430.0517104172786,
-   "retrievedAt": "2026-12-22T18:40:13.867Z",
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.eess.gasoil_g2.nacional": {
@@ -116,7 +116,7 @@
    "firstDate": "2016-01",
    "lastDate": "2026-11",
    "lastValue": 2433.245686719688,
-   "retrievedAt": "2026-12-22T18:40:13.867Z",
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.eess.gasoil_g2.caba": {
@@ -124,7 +124,7 @@
    "firstDate": "2016-01",
    "lastDate": "2026-11",
    "lastValue": 2326.6121619645355,
-   "retrievedAt": "2026-12-22T18:40:13.867Z",
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.eess.gasoil_g3.nacional": {
@@ -132,7 +132,7 @@
    "firstDate": "2016-01",
    "lastDate": "2026-11",
    "lastValue": 2663.730827199534,
-   "retrievedAt": "2026-12-22T18:40:13.867Z",
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   },
   "combustibles.eess.gasoil_g3.caba": {
@@ -140,7 +140,7 @@
    "firstDate": "2016-01",
    "lastDate": "2026-11",
    "lastValue": 2621.44947629281,
-   "retrievedAt": "2026-12-22T18:40:13.867Z",
+   "retrievedAt": "2026-12-30T16:31:24.625Z",
    "stale": false
   }
  }
