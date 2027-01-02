@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/86",
   "methodology": "Depósitos de efectivo constituidos bajo el sistema de caja de ahorros. Incluye depósitos de efectivo en cuentas de ahorro vinculado a préstamos, en cuentas especiales para círculos cerrados, en la cuenta Fondo de desempleo, en cuentas abiertas bajo el sistema de usuras pupilares, en cuentas especiales para la acreditación de remuneraciones, en cuentas corrientes especiales para personas jurídicas y en las Cuentas especiales a las que se refiere la Ley 27.260 - Régimen de 27.260 - Régimen de sinceramiento fiscal – LIBRO II - Título I – Artículo 38, inciso c), Art. 41 y Art. 42, incisos b) y c) y Art. 41 y Art. 44 y Ley 27.613.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-23"
+  "lastDate": "2026-12-24"
  },
  "observations": [
   {
@@ -23396,15 +23396,15 @@
   },
   {
    "date": "2026-11-02",
-   "value": 33554149
+   "value": 33554145
   },
   {
    "date": "2026-11-03",
-   "value": 33466115
+   "value": 33460721
   },
   {
    "date": "2026-11-04",
-   "value": 33931898
+   "value": 33931829
   },
   {
    "date": "2026-11-05",
@@ -23412,43 +23412,43 @@
   },
   {
    "date": "2026-11-11",
-   "value": 31478969
+   "value": 31477682
   },
   {
    "date": "2026-11-12",
-   "value": 31530997
+   "value": 31533320
   },
   {
    "date": "2026-11-13",
-   "value": 31707119
+   "value": 31707131
   },
   {
    "date": "2026-11-16",
-   "value": 30206432
+   "value": 30195720
   },
   {
    "date": "2026-11-17",
-   "value": 30085286
+   "value": 30085351
   },
   {
    "date": "2026-11-18",
-   "value": 30686218
+   "value": 30686236
   },
   {
    "date": "2026-11-19",
-   "value": 30184000
+   "value": 30184023
   },
   {
    "date": "2026-11-20",
-   "value": 30233660
+   "value": 30232347
   },
   {
    "date": "2026-11-24",
-   "value": 29642011
+   "value": 29642005
   },
   {
    "date": "2026-11-25",
-   "value": 30285131
+   "value": 30285269
   },
   {
    "date": "2026-11-26",
@@ -23456,11 +23456,11 @@
   },
   {
    "date": "2026-11-27",
-   "value": 33274708
+   "value": 33274711
   },
   {
    "date": "2026-11-30",
-   "value": 35502567
+   "value": 35501975
   },
   {
    "date": "2026-12-01",
@@ -23500,7 +23500,7 @@
   },
   {
    "date": "2026-12-16",
-   "value": 33912257
+   "value": 33912293
   },
   {
    "date": "2026-12-17",
@@ -23512,7 +23512,7 @@
   },
   {
    "date": "2026-12-21",
-   "value": 37446029
+   "value": 37470581
   },
   {
    "date": "2026-12-22",
@@ -23520,9 +23520,13 @@
   },
   {
    "date": "2026-12-23",
-   "value": 39174846
+   "value": 39174895
+  },
+  {
+   "date": "2026-12-24",
+   "value": 39533921
   }
  ],
- "retrievedAt": "2026-12-30T16:30:59.823Z",
+ "retrievedAt": "2027-01-02T15:01:30.006Z",
  "stale": false
 }

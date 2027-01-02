@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/198",
   "methodology": "Otros pasivos del BCRA",
   "firstDate": "2025-07-15",
-  "lastDate": "2026-12-28",
+  "lastDate": "2026-12-29",
   "issuer": "BCRA",
   "balanceSide": "liability",
   "eligibleInstrument": true
@@ -1424,8 +1424,12 @@
   {
    "date": "2026-12-28",
    "value": -200291.6286
+  },
+  {
+   "date": "2026-12-29",
+   "value": -164651.6
   }
  ],
- "retrievedAt": "2026-12-30T16:30:59.823Z",
+ "retrievedAt": "2027-01-02T15:01:30.006Z",
  "stale": false
 }

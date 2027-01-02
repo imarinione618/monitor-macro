@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/87",
   "methodology": "Plazo fijo totales + Inversiones a plazo constante + Inv. con opción de cancelación anticipada + Inv. con renovación por plazo determinado -Depositos CEDROS- Plazo fijo con clausula Cer (UVA)- Inv. UVA con opción de cancelación anticipada UVA sector público - Inv.UVA con opción de canc anticipada Sector privado",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-23"
+  "lastDate": "2026-12-24"
  },
  "observations": [
   {
@@ -23396,59 +23396,59 @@
   },
   {
    "date": "2026-11-02",
-   "value": 95193062.97
+   "value": 95661195.97
   },
   {
    "date": "2026-11-03",
-   "value": 95730277.665
+   "value": 95724925.665
   },
   {
    "date": "2026-11-04",
-   "value": 95493903.567
+   "value": 95494061.567
   },
   {
    "date": "2026-11-05",
-   "value": 95674855.049
+   "value": 95657853.049
   },
   {
    "date": "2026-11-11",
-   "value": 94316465.556
+   "value": 94299573.556
   },
   {
    "date": "2026-11-12",
-   "value": 94533231.097
+   "value": 94516332.097
   },
   {
    "date": "2026-11-13",
-   "value": 95295728.446
+   "value": 95278830.446
   },
   {
    "date": "2026-11-16",
-   "value": 95846445.063
+   "value": 95951185.063
   },
   {
    "date": "2026-11-17",
-   "value": 98225032.287
+   "value": 98224596.287
   },
   {
    "date": "2026-11-18",
-   "value": 98251975.163
+   "value": 98359546.163
   },
   {
    "date": "2026-11-19",
-   "value": 98953757.722
+   "value": 98953868.722
   },
   {
    "date": "2026-11-20",
-   "value": 99270969.715
+   "value": 99271001.715
   },
   {
    "date": "2026-11-24",
-   "value": 97799137.16
+   "value": 97799248.16
   },
   {
    "date": "2026-11-25",
-   "value": 97486977.085
+   "value": 97487097.085
   },
   {
    "date": "2026-11-26",
@@ -23456,11 +23456,11 @@
   },
   {
    "date": "2026-11-27",
-   "value": 98739250.062
+   "value": 98739374.062
   },
   {
    "date": "2026-11-30",
-   "value": 96132375.805
+   "value": 96132355.805
   },
   {
    "date": "2026-12-01",
@@ -23500,7 +23500,7 @@
   },
   {
    "date": "2026-12-16",
-   "value": 96526036.461
+   "value": 96517687.461
   },
   {
    "date": "2026-12-17",
@@ -23520,9 +23520,13 @@
   },
   {
    "date": "2026-12-23",
-   "value": 95065697.573
+   "value": 95065944.573
+  },
+  {
+   "date": "2026-12-24",
+   "value": 95034061.234
   }
  ],
- "retrievedAt": "2026-12-30T16:30:59.823Z",
+ "retrievedAt": "2027-01-02T15:01:30.006Z",
  "stale": false
 }

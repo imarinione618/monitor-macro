@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1457",
   "methodology": "Depósitos de efectivo constituidos bajo la forma de cuenta corriente bancaria. . Los depósitos son en moneda local y corresponden al sector público no financiero . Cuentas SISCEN asociadas: 140 . Para conocer la correspondencia conceptual entre las cuentas y atributos del sistema SISCEN y las definidas en el plan de cuentas de las entidades financieras se recomienda consultar la tabla SISCEN-T0010 CORRESPONDENCIA DE CUENTAS, disponible en http://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Tabt0010.xlshttp://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Tabt0010.xls",
   "firstDate": "1996-01-02",
-  "lastDate": "2026-12-24"
+  "lastDate": "2026-12-28"
  },
  "observations": [
   {
@@ -30384,15 +30384,15 @@
   },
   {
    "date": "2026-11-02",
-   "value": 24571170
+   "value": 24571345
   },
   {
    "date": "2026-11-03",
-   "value": 24177561
+   "value": 24177579
   },
   {
    "date": "2026-11-04",
-   "value": 23768081
+   "value": 23768095
   },
   {
    "date": "2026-11-05",
@@ -30400,43 +30400,43 @@
   },
   {
    "date": "2026-11-11",
-   "value": 23293152
+   "value": 23293429
   },
   {
    "date": "2026-11-12",
-   "value": 25092453
+   "value": 25086346
   },
   {
    "date": "2026-11-13",
-   "value": 26251489
+   "value": 26251571
   },
   {
    "date": "2026-11-16",
-   "value": 28182325
+   "value": 28025509
   },
   {
    "date": "2026-11-17",
-   "value": 26480519
+   "value": 26458384
   },
   {
    "date": "2026-11-18",
-   "value": 27614095
+   "value": 27591892
   },
   {
    "date": "2026-11-19",
-   "value": 28390338
+   "value": 28390405
   },
   {
    "date": "2026-11-20",
-   "value": 28035030
+   "value": 28036311
   },
   {
    "date": "2026-11-24",
-   "value": 29076530
+   "value": 29076574
   },
   {
    "date": "2026-11-25",
-   "value": 30108511
+   "value": 30109153
   },
   {
    "date": "2026-11-26",
@@ -30444,11 +30444,11 @@
   },
   {
    "date": "2026-11-27",
-   "value": 29274940
+   "value": 29274959
   },
   {
    "date": "2026-11-30",
-   "value": 28293344
+   "value": 28292530
   },
   {
    "date": "2026-12-01",
@@ -30500,7 +30500,7 @@
   },
   {
    "date": "2026-12-21",
-   "value": 26794240
+   "value": 26794270
   },
   {
    "date": "2026-12-22",
@@ -30508,13 +30508,17 @@
   },
   {
    "date": "2026-12-23",
-   "value": 27296519
+   "value": 27311021
   },
   {
    "date": "2026-12-24",
-   "value": 29297535
+   "value": 29308223
+  },
+  {
+   "date": "2026-12-28",
+   "value": 28072152
   }
  ],
- "retrievedAt": "2026-12-30T16:30:59.823Z",
+ "retrievedAt": "2027-01-02T15:01:30.006Z",
  "stale": false
 }

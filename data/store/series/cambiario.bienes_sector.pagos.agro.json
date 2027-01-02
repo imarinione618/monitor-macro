@@ -1144,13 +1144,17 @@
   {
    "period": "2026-10",
    "value": 53.2672743207
+  },
+  {
+   "period": "2026-11",
+   "value": 37.3367544598
   }
  ],
  "meta": {
   "firstPeriod": "2003-01",
-  "lastPeriod": "2026-10",
-  "retrievedAt": "2026-12-30T16:30:52.722Z",
-  "runId": "20261230T163005Z-c608",
+  "lastPeriod": "2026-11",
+  "retrievedAt": "2027-01-02T15:01:26.696Z",
+  "runId": "20270102T150041Z-cd81",
   "query": "https://api.bcra.gob.ar/indicadorescambiarios/v1/sectores",
   "publishedAt": null,
   "stale": false

@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/13",
   "methodology": "Tasa de interés promedio ponderada por saldos pactada por el otorgamiento de préstamos a empresas del sector privado, no prestadoras de servicios financieros ni PyMEs, bajo la forma de adelantos en cuenta corriente con acuerdo, de 1 a 7 días de plazo, y de diez millones de pesos o más, en moneda nacional, según lo informado por la totalidad de entidades financieras a través del requerimiento informativo SISCEN-0018 en la cuenta SISCEN 44 (adelantos en cuenta corriente).",
   "firstDate": "2009-01-02",
-  "lastDate": "2026-12-28"
+  "lastDate": "2026-12-29"
  },
  "observations": [
   {
@@ -15744,7 +15744,7 @@
   },
   {
    "date": "2025-02-13",
-   "value": 35.58
+   "value": 35.59
   },
   {
    "date": "2025-02-14",
@@ -16260,7 +16260,7 @@
   },
   {
    "date": "2025-08-29",
-   "value": 77.72
+   "value": 77.73
   },
   {
    "date": "2025-09-01",
@@ -16280,11 +16280,11 @@
   },
   {
    "date": "2025-09-05",
-   "value": 66.25
+   "value": 66.26
   },
   {
    "date": "2025-09-08",
-   "value": 73.77
+   "value": 73.78
   },
   {
    "date": "2025-09-09",
@@ -16560,7 +16560,7 @@
   },
   {
    "date": "2025-12-19",
-   "value": 25.46
+   "value": 25.45
   },
   {
    "date": "2025-12-22",
@@ -16568,7 +16568,7 @@
   },
   {
    "date": "2025-12-23",
-   "value": 29.27
+   "value": 29.26
   },
   {
    "date": "2025-12-26",
@@ -16576,11 +16576,11 @@
   },
   {
    "date": "2025-12-29",
-   "value": 33.76
+   "value": 33.77
   },
   {
    "date": "2025-12-30",
-   "value": 59.35
+   "value": 60.6
   },
   {
    "date": "2026-01-02",
@@ -17504,7 +17504,7 @@
   },
   {
    "date": "2026-12-17",
-   "value": 30.33
+   "value": 30.35
   },
   {
    "date": "2026-12-18",
@@ -17529,8 +17529,12 @@
   {
    "date": "2026-12-28",
    "value": 28.89
+  },
+  {
+   "date": "2026-12-29",
+   "value": 29.27
   }
  ],
- "retrievedAt": "2026-12-30T16:30:59.823Z",
+ "retrievedAt": "2027-01-02T15:01:30.006Z",
  "stale": false
 }

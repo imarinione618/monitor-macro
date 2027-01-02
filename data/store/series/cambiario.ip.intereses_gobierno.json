@@ -1119,7 +1119,7 @@
   },
   {
    "period": "2026-04",
-   "value": 0
+   "value": 268.6
   },
   {
    "period": "2026-05",
@@ -1140,13 +1140,21 @@
   {
    "period": "2026-09",
    "value": 38
+  },
+  {
+   "period": "2026-10",
+   "value": 29.9
+  },
+  {
+   "period": "2026-11",
+   "value": 172.4
   }
  ],
  "meta": {
   "firstPeriod": "2003-01",
-  "lastPeriod": "2026-09",
-  "retrievedAt": "2026-12-30T16:30:51.096Z",
-  "runId": "20261230T163005Z-c608",
+  "lastPeriod": "2026-11",
+  "retrievedAt": "2027-01-02T15:01:25.601Z",
+  "runId": "20270102T150041Z-cd81",
   "query": "https://api.bcra.gob.ar/indicadorescambiarios/v1/balance",
   "publishedAt": null,
   "stale": false

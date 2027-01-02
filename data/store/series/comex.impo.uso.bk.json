@@ -1969,10 +1969,10 @@
  "meta": {
   "firstPeriod": "1986-01",
   "lastPeriod": "2026-11",
-  "retrievedAt": "2026-12-30T16:30:41.754Z",
-  "runId": "20261230T163005Z-c608",
+  "retrievedAt": "2027-01-02T15:01:17.320Z",
+  "runId": "20270102T150041Z-cd81",
   "dataset": "comercio_exterior_importacion_bienes",
-  "query": "https://api.indec.gob.ar/v1/comercio_exterior_importacion_bienes?select=Anio%2CMes%2CPeriodo%2Cuso_economico_cod%2Cgce_cod%2Cpais_cod%2Cvalor_CIF%2Cvalor_CIF_null&Periodo=gte.202412&order=Anio%2CMes%2CPeriodo%2Cuso_economico_cod%2Cgce_cod%2Cpais_cod",
+  "query": "https://api.indec.gob.ar/v1/comercio_exterior_importacion_bienes?select=Anio%2CMes%2CPeriodo%2Cuso_economico_cod%2Cgce_cod%2Cpais_cod%2Cvalor_CIF%2Cvalor_CIF_null&Periodo=gte.202501&order=Anio%2CMes%2CPeriodo%2Cuso_economico_cod%2Cgce_cod%2Cpais_cod",
   "publishedAt": null,
   "suppressedRows": 0,
   "stale": false

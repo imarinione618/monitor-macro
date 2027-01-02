@@ -19,7 +19,7 @@
   "sourceUrl": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/100",
   "methodology": "Suma de total depósitos en efectivo (incluye Certificados de depósitos reprogramados) del sector privado no financiero en entidades financieras.",
   "firstDate": "2002-12-31",
-  "lastDate": "2026-12-23"
+  "lastDate": "2026-12-24"
  },
  "observations": [
   {
@@ -23396,59 +23396,59 @@
   },
   {
    "date": "2026-11-02",
-   "value": 129010018
+   "value": 129008345
   },
   {
    "date": "2026-11-03",
-   "value": 129022380
+   "value": 129029136
   },
   {
    "date": "2026-11-04",
-   "value": 129721579
+   "value": 129722511
   },
   {
    "date": "2026-11-05",
-   "value": 131598054
+   "value": 131598334
   },
   {
    "date": "2026-11-11",
-   "value": 128702572
+   "value": 128703980
   },
   {
    "date": "2026-11-12",
-   "value": 129005861
+   "value": 129006274
   },
   {
    "date": "2026-11-13",
-   "value": 128800925
+   "value": 128801183
   },
   {
    "date": "2026-11-16",
-   "value": 126378804
+   "value": 126375963
   },
   {
    "date": "2026-11-17",
-   "value": 126379882
+   "value": 126379294
   },
   {
    "date": "2026-11-18",
-   "value": 126408160
+   "value": 126408189
   },
   {
    "date": "2026-11-19",
-   "value": 126323119
+   "value": 126323245
   },
   {
    "date": "2026-11-20",
-   "value": 126848841
+   "value": 126915077
   },
   {
    "date": "2026-11-24",
-   "value": 126677503
+   "value": 126705453
   },
   {
    "date": "2026-11-25",
-   "value": 127261198
+   "value": 127254965
   },
   {
    "date": "2026-11-26",
@@ -23456,11 +23456,11 @@
   },
   {
    "date": "2026-11-27",
-   "value": 129887164
+   "value": 129887852
   },
   {
    "date": "2026-11-30",
-   "value": 132447915
+   "value": 132430278
   },
   {
    "date": "2026-12-01",
@@ -23500,7 +23500,7 @@
   },
   {
    "date": "2026-12-16",
-   "value": 132384590
+   "value": 132338614
   },
   {
    "date": "2026-12-17",
@@ -23512,7 +23512,7 @@
   },
   {
    "date": "2026-12-21",
-   "value": 135559903
+   "value": 135569284
   },
   {
    "date": "2026-12-22",
@@ -23520,9 +23520,13 @@
   },
   {
    "date": "2026-12-23",
-   "value": 138306900
+   "value": 138311560
+  },
+  {
+   "date": "2026-12-24",
+   "value": 138122091
   }
  ],
- "retrievedAt": "2026-12-30T16:30:59.823Z",
+ "retrievedAt": "2027-01-02T15:01:30.006Z",
  "stale": false
 }

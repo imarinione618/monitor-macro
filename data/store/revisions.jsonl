@@ -9323,3 +9323,9 @@
 {"seriesId":"actividad.consumo.shoppings.tc","period":"2026-09","oldValue":90.3300972054838,"newValue":91.9735385540047,"detectedAt":"2026-12-29T16:30:47.740Z","runId":"20261229T163004Z-a7f2","kind":"revised"}
 {"seriesId":"actividad.consumo_nominal.shoppings","period":"2026-09","oldValue":582213.7408951799,"newValue":582489.7710561799,"detectedAt":"2026-12-29T16:30:47.740Z","runId":"20261229T163004Z-a7f2","kind":"revised"}
 {"seriesId":"actividad.consumo_constante.shoppings","period":"2026-09","oldValue":5798.869423541872,"newValue":5800.777076712781,"detectedAt":"2026-12-29T16:30:47.740Z","runId":"20261229T163004Z-a7f2","kind":"revised"}
+{"seriesId":"cambiario.resultado.cuenta_corriente","period":"2026-04","oldValue":1583.5999,"newValue":1314.9999,"detectedAt":"2027-01-02T15:01:25.601Z","runId":"20270102T150041Z-cd81","kind":"revised"}
+{"seriesId":"cambiario.resultado.capital_financiera","period":"2026-04","oldValue":798.2853,"newValue":1066.8853,"detectedAt":"2027-01-02T15:01:25.601Z","runId":"20270102T150041Z-cd81","kind":"revised"}
+{"seriesId":"cambiario.cc.ingreso_primario","period":"2026-04","oldValue":-698.0522,"newValue":-966.6522,"detectedAt":"2027-01-02T15:01:25.601Z","runId":"20270102T150041Z-cd81","kind":"revised"}
+{"seriesId":"cambiario.ip.intereses","period":"2026-04","oldValue":-324.3772,"newValue":-592.9772,"detectedAt":"2027-01-02T15:01:25.601Z","runId":"20270102T150041Z-cd81","kind":"revised"}
+{"seriesId":"cambiario.ip.intereses_gobierno","period":"2026-04","oldValue":0,"newValue":268.6,"detectedAt":"2027-01-02T15:01:25.601Z","runId":"20270102T150041Z-cd81","kind":"revised"}
+{"seriesId":"cambiario.cf.otros","period":"2026-04","oldValue":-859.2375,"newValue":-590.6375,"detectedAt":"2027-01-02T15:01:25.601Z","runId":"20270102T150041Z-cd81","kind":"revised"}

@@ -180,8 +180,8 @@
  "meta": {
   "firstPeriod": "2016-Q2",
   "lastPeriod": "2026-Q3",
-  "retrievedAt": "2026-12-30T16:30:15.324Z",
-  "runId": "20261230T163005Z-c608",
+  "retrievedAt": "2027-01-02T15:00:52.063Z",
+  "runId": "20270102T150041Z-cd81",
   "dataset": "mercado_trabajo_eph",
   "query": "https://api.indec.gob.ar/v1/mercado_trabajo_eph?order=area_geografica_nom%2Cperiodo",
   "publishedAt": null,
